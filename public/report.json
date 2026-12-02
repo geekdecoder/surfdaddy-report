@@ -1,121 +1,118 @@
 {
- "date": "2026-12-01",
- "slot": "evening",
- "title": "Sunset Session",
- "edition": "Sunset Session",
+ "date": "2026-12-02",
+ "title": "Market Surf Report",
+ "edition": "Dawn Patrol Edition",
  "is_sample": false,
- "updated": "Dec 1, 5:10 PM CT",
+ "updated": "Dec 2, 5:55 AM CT",
  "conditions": {
-  "rating": "Good",
-  "headline": "Chip Swell Rolls In as December Paddles Out Strong",
-  "summary": "Stocks rose for a third straight day as chip and AI names led a rebound from a rough November, with the Nasdaq up 1.3 percent. Oil jumped about 5 percent and the 10-year yield climbed back above 5 percent as traders braced for a Fed hike next week."
+  "rating": "Fair",
+  "headline": "Choppy sets: chip waves break as yields swell past 5%",
+  "summary": "Nasdaq futures are down about 1% as AI chip stocks give back Tuesday's rally, while Dow futures edge higher. The 10-year yield holds above 5% and oil stays firm on Strait of Hormuz shipping worries."
  },
  "tape": [
   {
-   "label": "S&P 500",
-   "value": "+0.8%",
+   "label": "S&P fut",
+   "value": "-0.3%",
+   "dir": "down"
+  },
+  {
+   "label": "Nasdaq fut",
+   "value": "-1.1%",
+   "dir": "down"
+  },
+  {
+   "label": "Dow fut",
+   "value": "+0.3%",
    "dir": "up"
   },
   {
-   "label": "Nasdaq",
-   "value": "+1.3%",
-   "dir": "up"
-  },
-  {
-   "label": "Dow",
-   "value": "+0.2%",
-   "dir": "up"
-  },
-  {
-   "label": "Russell 2000",
-   "value": "+0.5%",
-   "dir": "up"
+   "label": "Russell fut",
+   "value": "-0.1%",
+   "dir": "down"
   },
   {
    "label": "10-yr",
-   "value": "5.05%",
+   "value": "5.07%",
    "dir": "up"
   },
   {
    "label": "Dollar",
-   "value": "~104.6",
-   "dir": "flat"
+   "value": "104.7",
+   "dir": "up"
   },
   {
    "label": "Crude",
-   "value": "+5%",
+   "value": "$87.2 (+1%)",
    "dir": "up"
   },
   {
    "label": "Gold",
-   "value": "~$3,635",
-   "dir": "flat"
+   "value": "$3,617 (-0.3%)",
+   "dir": "down"
   },
   {
    "label": "Bitcoin",
-   "value": "~$61K",
+   "value": "$59.9K (+0.4%)",
    "dir": "up"
   },
   {
    "label": "VIX",
-   "value": "19.39",
-   "dir": "down"
+   "value": "19.3",
+   "dir": "flat"
   }
  ],
  "sections": [
   {
-   "id": "close",
-   "surf": "The Final Set",
-   "title": "Closing Bell",
+   "id": "swell",
+   "surf": "The Swell",
+   "title": "Futures & Overnight",
    "items": [
-    "The S&P 500 rose 0.8% to 7,404, its third straight gain.",
-    "The Nasdaq Composite jumped 1.3% to 24,800, and the Dow added 0.2% to 50,935.",
-    "The Russell 2000 rose 0.5% to 2,766.",
-    "Chip and AI infrastructure stocks led the rebound after a brutal November; the chip fund SMH gained about 4%.",
-    "Tech was the best sector, up about 2.3%, with industrials and communication services also strong.",
-    "Health care was the weakest sector, down about 1.4%, and consumer staples slipped.",
-    "The VIX fear gauge fell about 12% to 19.39."
+    "As of about 4:10 AM CT, Nasdaq-100 futures were down about 1.1%, S&P 500 futures down about 0.3% and Dow futures up about 0.3%; Russell 2000 futures were off about 0.1% in early, thin trade.",
+    "Tuesday's session was strong: the S&P 500 rose 0.8%, the Nasdaq Composite 1.3% and the Dow 0.2%.",
+    "The 10-year Treasury yield is near 5.07% after jumping about 11 basis points Tuesday on strong ISM manufacturing and job openings data.",
+    "The dollar index is near 104.7, close to a 21-month high, after rising about 0.3% Tuesday.",
+    "WTI crude is up about 1% near $87 and Brent near $95.90 after reported tanker attacks near the Strait of Hormuz; gold is slightly lower near $3,617.",
+    "Bitcoin is little changed near $59,900, and the VIX closed Tuesday at 19.26, a three-week low.",
+    "Asia was mixed: Japan's Nikkei and South Korea's Kospi rose while Hong Kong's Hang Seng fell; Europe closed up about 0.8% Tuesday as eurozone inflation cooled to 3.7%."
    ]
   },
   {
    "id": "wind",
    "surf": "Wind & Weather",
-   "title": "Macro & Fed",
+   "title": "Macro & Economic Calendar",
    "items": [
-    "The ISM manufacturing index came in at 55.4 for November, a bit above the 55.0 expected and still firmly in expansion.",
-    "October job openings rose to about 7.74 million, above the roughly 7.5 million expected and the most since May 2024.",
-    "The strong data pushed the 10-year Treasury yield back above 5%, to about 5.05%, up roughly 12 basis points.",
-    "Traders have fully priced a quarter-point Fed rate hike at the December 8-9 meeting.",
-    "US crude jumped about 5% to near $86.60 on renewed worries about escalation in the US-Iran conflict and Strait of Hormuz supply.",
-    "Bitcoin bounced back above $60,000 after its worst month since 2022."
-   ]
-  },
-  {
-   "id": "lineup",
-   "surf": "The Lineup",
-   "title": "Biggest Movers",
-   "items": [
-    "BE (Bloom Energy): +18.1% — a report said SpaceX plans to use its fuel cells at a large AI computing site in Texas.",
-    "CBRS (Cerebras): +17.3% — signed a multiyear deal with Nvidia.",
-    "HUT (Hut 8): +15.2% — signed an 18-year, $7.2 billion AI data center lease.",
-    "VRT (Vertiv): +7.5% — rode the AI data center trade.",
-    "DELL (Dell): about +7% — investors focused on AI server demand.",
-    "HOOD (Robinhood): +6.5% — announced plans for weekend stock trading starting in January.",
-    "PCVX (Vaxcyte): -23.1% — infant trial results for its VAX-31 vaccine missed a benchmark on four strains.",
-    "RBRK (Rubrik): -13.6% — beat estimates but guided fourth-quarter revenue below the third quarter."
+    "7:15 AM CT: ADP private payrolls for November; forecasts cluster around 75,000 to 80,000 jobs (prior 86,000).",
+    "9:30 AM CT: EIA weekly crude oil inventories, closely watched with oil prices elevated.",
+    "Fed: markets have nearly fully priced a quarter-point rate hike at next week's meeting, and odds of a half-point hike have risen to about 10% (CME FedWatch).",
+    "Main story: strong labor demand and firm energy prices are pushing rates higher for longer, with Friday's November jobs report the week's big test.",
+    "Coming up: ISM services and jobless claims Thursday; payrolls, unemployment and Michigan sentiment Friday."
    ]
   },
   {
    "id": "tide",
    "surf": "Tide Chart",
-   "title": "Earnings Today & Tonight",
+   "title": "Earnings",
    "items": [
-    "Rubrik fell 13.6% despite a beat and raised full-year outlook, on soft fourth-quarter guidance.",
-    "NIO fell 7.3% after forecasting fourth-quarter deliveries down about 17% to 19% from a year ago.",
-    "Copart fell 5.4% after earnings per share slipped to 35 cents from 41 cents a year earlier.",
-    "After the close, Marvell posted record revenue of $3.16 billion, up 52%, and guided above estimates, but shares slipped about 4% after hours.",
-    "Okta beat on earnings and revenue but gave light guidance; shares fell about 8% to 9% after hours.",
-    "Credo and MongoDB each fell roughly 6% to 8% after hours despite strong results."
+    "Marvell Technology beat estimates and raised its fiscal 2028 revenue target, but shares are down about 8% pre-market on a softer near-term outlook and worries about its planned Lumentum deal.",
+    "GitLab beat estimates and raised its outlook as net new annual recurring revenue grew 56%; shares are up more than 25% pre-market.",
+    "MongoDB beat estimates and raised its full-year outlook, yet shares are down more than 11% pre-market.",
+    "Macy's reports before the open today.",
+    "After the close: Salesforce, Snowflake and Five Below, with AI demand and outlooks in focus for the software names."
+   ]
+  },
+  {
+   "id": "lineup",
+   "surf": "The Lineup",
+   "title": "Stocks in the News",
+   "items": [
+    "GTLB (GitLab): +25% or more — earnings beat and raised outlook on accelerating growth.",
+    "RKT (Rocket Companies): +6.5% — set to join the S&P 500 before the open on December 4.",
+    "MDB (MongoDB): -11% — slides despite a beat and raised guidance.",
+    "MRVL (Marvell Technology): -8.4% — softer outlook and Lumentum acquisition concerns.",
+    "AMD (Advanced Micro Devices): -4% — gives back part of Tuesday's 8% jump; expects memory costs to cut PC shipments in 2027.",
+    "MU (Micron Technology): -3.7% — cools off after a nearly 6% gain Tuesday.",
+    "NVDA (Nvidia): -2.4% — lawmakers keep pressing CEO Jensen Huang ahead of Thursday's Senate Banking testimony.",
+    "CRWV, NBIS, IREN (neocloud stocks): about -5% each as the AI infrastructure trade cools."
    ]
   },
   {
@@ -123,78 +120,64 @@
    "surf": "Beach Talk",
    "title": "Business News",
    "items": [
-    "Nvidia unveiled Kyber Galaxy, a space computing system designed with SpaceX.",
-    "President Trump floated a possible US government stake in Nvidia, lifting chip names like Applied Materials, Arm and Intel.",
-    "Nvidia CEO Jensen Huang testified privately before the House Foreign Affairs Committee, with a public hearing set for Thursday.",
-    "Trump Media rose 15% after repaying all $883.5 million of its convertible notes.",
-    "Robinhood's weekend trading plan adds to the push toward around-the-clock stock markets."
+    "Berkshire Hathaway announced that Warren Buffett, its longtime leader, died Tuesday at age 96.",
+    "Reported tanker attacks near the Strait of Hormuz lifted oil more than $4 a barrel Tuesday and keep energy markets on edge.",
+    "Nvidia's CEO faces continued congressional scrutiny over national security questions and testifies before the Senate Banking Committee Thursday.",
+    "Ford is recalling more than 704,000 US vehicles over a possible carbon monoxide leak.",
+    "Inditex, owner of Zara, reported a strong start to its peak holiday trading season."
    ]
   },
   {
-   "id": "tomorrow",
-   "surf": "Tomorrow's Forecast",
-   "title": "On Deck",
+   "id": "watch",
+   "surf": "Sets to Watch",
+   "title": "What to Watch Today",
    "items": [
-    "7:15 AM CT: ADP private payrolls for November, with about 80,000 jobs expected.",
-    "Before the open: Signet Jewelers and Macy's report.",
-    "After the close: Salesforce and Snowflake report.",
-    "The Fed is in its quiet period ahead of the December 8-9 meeting, so no Fed speakers.",
-    "Coming up: ISM services Thursday at 9:00 AM CT and the November jobs report Friday at 7:30 AM CT."
+    "7:15 AM CT ADP payrolls: a hot number could push the 10-year yield further above 5%.",
+    "Chip stocks at the 8:30 AM CT open: whether buyers step in after Tuesday's big AI rally fades.",
+    "After the close: Salesforce and Snowflake results as a read on AI software demand."
    ]
   }
  ],
- "script": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Tuesday, December first, twenty twenty-six, and this is your Sunset Session, the full wrap of today's market. The sun is sliding into the water, the last set is rolling in, and it was a good one. Gus the wonder dog spent the afternoon chasing sand crabs, and now he's ready for the wrap. Give the beach a howdy, Gus! Alright, let's check the final set. The S and P five hundred rose eight tenths of a percent to seven thousand four hundred four. The Nasdaq hung ten, up one point three percent to twenty four thousand eight hundred. The Dow added two tenths of a percent to fifty thousand nine hundred thirty five. Small caps in the Russell two thousand rose half a percent. Chip and A I stocks carried the board after a rough November. Nvidia, the Kahuna of the chip lineup, gained about three percent. Tech was the best sector, and health care was the weakest. The fear gauge, the V I X, dropped about twelve percent to nineteen. Now the wind and weather. The I S M manufacturing index came in at fifty five point four, a touch better than expected. Job openings rose to about seven point seven four million, also above forecasts. The ten year Treasury yield climbed about twelve basis points to roughly five point zero five percent. Traders now fully expect a quarter point rate hike at next week's Fed meeting. Oil got gnarly, jumping about five percent to near eighty six dollars and sixty cents on worries about the US and Iran conflict. Bitcoin bounced back above sixty thousand dollars. Let's look at the lineup. Bloom Energy rode the biggest wave of the day, up eighteen percent after a report that SpaceX plans to use its fuel cells at a big A I site in Texas. Gus, that wave earns a biscuit! Here you go, buddy! Cerebras gained seventeen percent on a multiyear deal with Nvidia. Hut eight jumped fifteen percent on a seven point two billion dollar data center lease. Vertiv and Dell each rose about seven percent, and Robinhood gained six and a half percent on plans for weekend trading. On the wipeout side, Vaxcyte sank twenty three percent on mixed vaccine trial results, and Rubrik dropped almost fourteen percent on soft guidance. Over on the tide chart, Marvell reported record revenue of three point one six billion dollars after the bell and guided higher, but the stock slipped about four percent after hours. Okta beat but gave light guidance and fell about eight percent late. Beach talk tonight: Nvidia unveiled a space computing system built with SpaceX, and President Trump floated the idea of a government stake in Nvidia. Tomorrow's forecast: the A D P jobs report hits at seven fifteen A M Central. Signet Jewelers and Macy's report before the open, and Salesforce and Snowflake report after the close. The Fed is in its quiet period before next week's meeting. Catch me on the Dawn Patrol tomorrow morning. And hey, if you've got a stock, an E T F or a futures contract on your mind, type it into the Check a Wave box on the page, and Surf Daddy will call the wave for you. I'm stoked on this rebound, but the soul surfers know one good day doesn't make a season. Wax your board and get some rest. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
+ "script": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Wednesday, December second, twenty twenty-six, and this is your Market Surf Report. Riding shotgun on the cabana deck this morning is my co-anchor, Gus the wonder dog, nose up and sniffing the sea breeze. Give the lineup a big hello, Gus! Let's check the swell on this Dawn Patrol. Conditions are choppy. Nasdaq one hundred futures are down about one percent as chip stocks give back Tuesday's big rally. S and P five hundred futures are down about three tenths of a percent. Dow futures are up about a quarter percent, and Russell two thousand futures are just a touch lower in early, thin trade. That follows a strong Tuesday, when the S and P gained eight tenths of a percent and the Nasdaq rose more than one percent. Now the wind. The ten year Treasury yield is holding near five point oh seven percent, after jumping about eleven basis points yesterday on strong factory and job openings data. That's a gnarly level, dudes. The dollar is near a twenty one month high. Crude oil is up about one percent near eighty seven dollars, after reported tanker attacks near the Strait of Hormuz. Gold is a little lower, and Bitcoin is flat near sixty thousand dollars. Markets now see a quarter point Fed rate hike next week as nearly a done deal. Today at seven fifteen A M Central we get the A D P private payrolls report, with forecasts near eighty thousand jobs. Then oil inventories at nine thirty A M Central. On the tide chart, GitLab crushed its quarter and raised its outlook, and the stock is up more than twenty five percent before the bell. Cowabunga, what a ride! That calls for a treat, Gus! Here you go, buddy! Marvell beat too, but its outlook was softer and the stock is down about eight percent. MongoDB beat and raised, yet it's down about eleven percent. Total wipeout on a good report. Macy's reports this morning, and Salesforce, Snowflake and Five Below report after the close. In the lineup, Rocket Companies is up about six and a half percent on news it joins the S and P five hundred. A M D, Micron, Nvidia and Broadcom are all lower as the A I trade cools off. Nvidia's chief faces the Senate Banking Committee on Thursday. Beach talk. Berkshire Hathaway says Warren Buffett died Tuesday at ninety six. He was the ultimate soul surfer of investing, patient and in it for the long ride. Rest easy. Sets to watch: the payrolls number, whether yields push higher, and how chip stocks hold up at the open. Got a stock, an E T F or a futures contract on your mind? Type it into the Check a Wave box on the page, and Surf Daddy will call the wave for you. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
  "sources": [
   {
-   "title": "Motley Fool: Stock Market Today, Dec. 1",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+   "title": "Reuters via WNCY: Nasdaq futures slip as AI rebound loses momentum",
+   "url": "https://wncy.com/2026/12/02/nasdaq-futures-slip-as-ai-rebound-loses-momentum/"
   },
   {
-   "title": "US Markets Closing Report, Dec 1",
-   "url": "https://thelibraryestate.com/united-states-markets-closing-report-nasdaq-leads-a-higher-close-as-chip-and-ai-names-surge-and-oil-jumps-dec-1-2026/"
+   "title": "Stocktwits: Stock futures turn mixed as AI stocks retreat",
+   "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-turn-mixed-as-ai-stocks-retreat-mu-mrvl-nvda-amd-in-focus/cN5TWXmR9p3"
   },
   {
-   "title": "The Private Banker: Yields back above 5%, oil jumps",
-   "url": "https://leprivatebanker.com/2026/12/01/stocks-extend-rebound-as-ai-shares-revive-while-10-year-yield-climbs-back-above-5-and-oil-jumps-about-5/"
+   "title": "Saxo Market Quick Take, 2 Dec 2026",
+   "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---chipmakers-extend-the-rally-as-tanker-attacks-lift-oil---2-december-2026-02122026"
   },
   {
-   "title": "Stock Titan: Stock Market Today Live, Dec 1",
-   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026"
+   "title": "PreMarket Daily: Marvell's soft outlook and $95 oil",
+   "url": "https://premarketdaily.com/2026/12/02/marvells-soft-outlook-and-95-oil-put-nasdaq-futures-on-the-defensive/"
   },
   {
-   "title": "Unusual Whales: Market close, Dec 1",
-   "url": "https://unusualwhales.com/news/stock-market-close-nvidia-chip-rebound-third-day-2026-12-01"
+   "title": "IC Markets: U.S. futures steady, 2 Dec 2026",
+   "url": "https://www.ic.com/blog/u-s-futures-steady-as-ai-stocks-drive-market-gains-2nd-december-2026-ic/"
   },
   {
-   "title": "VIX closes at 19.39",
-   "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-closes-at-19-39-as-ai-rally-eases-volatility/70573773"
+   "title": "FinScans: Dollar and 10-year yield",
+   "url": "https://finscans.com/news/2026/12/02/dollar-rallies-to-104692-and-10-year-yield-hits-5032-on"
   },
   {
-   "title": "FinScans: USD Index near 104.60",
-   "url": "https://finscans.com/news/2026/12/01/usd-index-holds-near-10460-as-markets-await-us-pmi-and"
+   "title": "Investing.com: Key economic data, week of Nov 30–Dec 4",
+   "url": "https://investing.com/news/stock-market-news/key-economic-data-to-watch-the-week-of-nov-30dec-4-2026-93CH-5056669"
   },
   {
-   "title": "GazeWire: Bitcoin and yields",
-   "url": "https://gazewire.com/economy/bitcoin-retreats-from-61-4k-as-oil-surge-lifts-treasury-yields"
+   "title": "ADM Investor Services: The Day Ahead, 2 Dec 2026",
+   "url": "https://admisi.com/macroeconomics-the-day-ahead-for-2-december-2026"
   },
   {
-   "title": "Seeking Alpha: Biggest movers Tuesday",
-   "url": "https://seekingalpha.com/news/4677760-biggest-stock-movers-tuesday-vicr-mpt-and-more"
-  },
-  {
-   "title": "Marvell posts record quarter, slips after hours",
-   "url": "https://conservativedailynews.com/2026/12/marvell-posts-a-record-3-16-billion-quarter-but-its-stock-slips-after-hours/"
-  },
-  {
-   "title": "Univest: US week ahead calendar",
-   "url": "https://univest.in/blogs/us-markets-week-ahead-30-november-4-december-2026-ism-adp-jobs-report-fed-8-9-december-hike-odds-ist-timings-india-impact"
-  },
-  {
-   "title": "Newsquawk: Earnings estimates Dec 2",
-   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-us-earnings-estimates---2nd-december-2026-crm-snow"
+   "title": "Yahoo Finance: GitLab surges on earnings beat and raised outlook",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/gitlab-surges-25-earnings-beat-221221777.html"
   }
  ],
- "script_source": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Tuesday, December first, twenty twenty-six, and this is your Sunset Session, the full wrap of today's market. The sun is sliding into the water, the last set is rolling in, and it was a good one. Gus the wonder dog spent the afternoon chasing sand crabs, and now he's ready for the wrap. Give the beach a howdy, Gus! [BARK] Alright, let's check the final set. The S and P five hundred rose eight tenths of a percent to seven thousand four hundred four. The Nasdaq hung ten, up one point three percent to twenty four thousand eight hundred. The Dow added two tenths of a percent to fifty thousand nine hundred thirty five. Small caps in the Russell two thousand rose half a percent. Chip and A I stocks carried the board after a rough November. Nvidia, the Kahuna of the chip lineup, gained about three percent. Tech was the best sector, and health care was the weakest. The fear gauge, the V I X, dropped about twelve percent to nineteen. Now the wind and weather. The I S M manufacturing index came in at fifty five point four, a touch better than expected. Job openings rose to about seven point seven four million, also above forecasts. The ten year Treasury yield climbed about twelve basis points to roughly five point zero five percent. Traders now fully expect a quarter point rate hike at next week's Fed meeting. Oil got gnarly, jumping about five percent to near eighty six dollars and sixty cents on worries about the US and Iran conflict. Bitcoin bounced back above sixty thousand dollars. Let's look at the lineup. Bloom Energy rode the biggest wave of the day, up eighteen percent after a report that SpaceX plans to use its fuel cells at a big A I site in Texas. Gus, that wave earns a biscuit! Here you go, buddy! [SNACK] Cerebras gained seventeen percent on a multiyear deal with Nvidia. Hut eight jumped fifteen percent on a seven point two billion dollar data center lease. Vertiv and Dell each rose about seven percent, and Robinhood gained six and a half percent on plans for weekend trading. On the wipeout side, Vaxcyte sank twenty three percent on mixed vaccine trial results, and Rubrik dropped almost fourteen percent on soft guidance. Over on the tide chart, Marvell reported record revenue of three point one six billion dollars after the bell and guided higher, but the stock slipped about four percent after hours. Okta beat but gave light guidance and fell about eight percent late. Beach talk tonight: Nvidia unveiled a space computing system built with SpaceX, and President Trump floated the idea of a government stake in Nvidia. Tomorrow's forecast: the A D P jobs report hits at seven fifteen A M Central. Signet Jewelers and Macy's report before the open, and Salesforce and Snowflake report after the close. The Fed is in its quiet period before next week's meeting. Catch me on the Dawn Patrol tomorrow morning. And hey, if you've got a stock, an E T F or a futures contract on your mind, type it into the Check a Wave box on the page, and Surf Daddy will call the wave for you. I'm stoked on this rebound, but the soul surfers know one good day doesn't make a season. Wax your board and get some rest. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
+ "script_source": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Wednesday, December second, twenty twenty-six, and this is your Market Surf Report. Riding shotgun on the cabana deck this morning is my co-anchor, Gus the wonder dog, nose up and sniffing the sea breeze. Give the lineup a big hello, Gus! [BARK]\n\nLet's check the swell on this Dawn Patrol. Conditions are choppy. Nasdaq one hundred futures are down about one percent as chip stocks give back Tuesday's big rally. S and P five hundred futures are down about three tenths of a percent. Dow futures are up about a quarter percent, and Russell two thousand futures are just a touch lower in early, thin trade. That follows a strong Tuesday, when the S and P gained eight tenths of a percent and the Nasdaq rose more than one percent.\n\nNow the wind. The ten year Treasury yield is holding near five point oh seven percent, after jumping about eleven basis points yesterday on strong factory and job openings data. That's a gnarly level, dudes. The dollar is near a twenty one month high. Crude oil is up about one percent near eighty seven dollars, after reported tanker attacks near the Strait of Hormuz. Gold is a little lower, and Bitcoin is flat near sixty thousand dollars. Markets now see a quarter point Fed rate hike next week as nearly a done deal. Today at seven fifteen A M Central we get the A D P private payrolls report, with forecasts near eighty thousand jobs. Then oil inventories at nine thirty A M Central.\n\nOn the tide chart, GitLab crushed its quarter and raised its outlook, and the stock is up more than twenty five percent before the bell. Cowabunga, what a ride! That calls for a treat, Gus! Here you go, buddy! [SNACK] Marvell beat too, but its outlook was softer and the stock is down about eight percent. MongoDB beat and raised, yet it's down about eleven percent. Total wipeout on a good report. Macy's reports this morning, and Salesforce, Snowflake and Five Below report after the close.\n\nIn the lineup, Rocket Companies is up about six and a half percent on news it joins the S and P five hundred. A M D, Micron, Nvidia and Broadcom are all lower as the A I trade cools off. Nvidia's chief faces the Senate Banking Committee on Thursday.\n\nBeach talk. Berkshire Hathaway says Warren Buffett died Tuesday at ninety six. He was the ultimate soul surfer of investing, patient and in it for the long ride. Rest easy.\n\nSets to watch: the payrolls number, whether yields push higher, and how chip stocks hold up at the open.\n\nGot a stock, an E T F or a futures contract on your mind? Type it into the Check a Wave box on the page, and Surf Daddy will call the wave for you.\n\nThis is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
  "audio": "report.mp3",
  "captions": [
   {
@@ -211,253 +194,241 @@
   },
   {
    "start": 11.57,
-   "end": 19.67,
-   "text": "It's Tuesday, December first, twenty twenty-six, and this is your Sunset Session, the full wrap of today's market.",
+   "end": 17.69,
+   "text": "It's Wednesday, December second, twenty twenty-six, and this is your Market Surf Report.",
    "speaker": "surf"
   },
   {
-   "start": 19.95,
-   "end": 25.74,
-   "text": "The sun is sliding into the water, the last set is rolling in, and it was a good one.",
+   "start": 17.97,
+   "end": 26.48,
+   "text": "Riding shotgun on the cabana deck this morning is my co-anchor, Gus the wonder dog, nose up and sniffing the sea breeze.",
    "speaker": "surf"
   },
   {
-   "start": 26.02,
-   "end": 32.37,
-   "text": "Gus the wonder dog spent the afternoon chasing sand crabs, and now he's ready for the wrap.",
+   "start": 26.76,
+   "end": 29.07,
+   "text": "Give the lineup a big hello, Gus!",
    "speaker": "surf"
   },
   {
-   "start": 32.65,
-   "end": 34.51,
-   "text": "Give the beach a howdy, Gus!",
-   "speaker": "surf"
-  },
-  {
-   "start": 34.79,
-   "end": 35.34,
+   "start": 29.35,
+   "end": 29.9,
    "text": "Woof! Woof!",
    "speaker": "gus"
   },
   {
-   "start": 35.62,
-   "end": 38.05,
-   "text": "Alright, let's check the final set.",
+   "start": 30.18,
+   "end": 32.91,
+   "text": "Let's check the swell on this Dawn Patrol.",
    "speaker": "surf"
   },
   {
-   "start": 38.33,
-   "end": 44.94,
-   "text": "The S and P five hundred rose eight tenths of a percent to seven thousand four hundred four.",
+   "start": 33.19,
+   "end": 34.98,
+   "text": "Conditions are choppy.",
    "speaker": "surf"
   },
   {
-   "start": 45.22,
-   "end": 51.13,
-   "text": "The Nasdaq hung ten, up one point three percent to twenty four thousand eight hundred.",
+   "start": 35.26,
+   "end": 42.53,
+   "text": "Nasdaq one hundred futures are down about one percent as chip stocks give back Tuesday's big rally.",
    "speaker": "surf"
   },
   {
-   "start": 51.41,
-   "end": 56.85,
-   "text": "The Dow added two tenths of a percent to fifty thousand nine hundred thirty five.",
+   "start": 42.81,
+   "end": 48.1,
+   "text": "S and P five hundred futures are down about three tenths of a percent.",
    "speaker": "surf"
   },
   {
-   "start": 57.13,
-   "end": 60.95,
-   "text": "Small caps in the Russell two thousand rose half a percent.",
+   "start": 48.38,
+   "end": 57.39,
+   "text": "Dow futures are up about a quarter percent, and Russell two thousand futures are just a touch lower in early, thin trade.",
    "speaker": "surf"
   },
   {
-   "start": 61.23,
-   "end": 65.31,
-   "text": "Chip and A I stocks carried the board after a rough November.",
+   "start": 57.67,
+   "end": 66.33,
+   "text": "That follows a strong Tuesday, when the S and P gained eight tenths of a percent and the Nasdaq rose more than one percent.",
    "speaker": "surf"
   },
   {
-   "start": 65.59,
-   "end": 70.26,
-   "text": "Nvidia, the Kahuna of the chip lineup, gained about three percent.",
+   "start": 66.61,
+   "end": 67.91,
+   "text": "Now the wind.",
    "speaker": "surf"
   },
   {
-   "start": 70.54,
-   "end": 73.97,
-   "text": "Tech was the best sector, and health care was the weakest.",
+   "start": 68.19,
+   "end": 80.41,
+   "text": "The ten year Treasury yield is holding near five point oh seven percent, after jumping about eleven basis points yesterday on strong factory and job openings data.",
    "speaker": "surf"
   },
   {
-   "start": 74.25,
-   "end": 79.25,
-   "text": "The fear gauge, the V I X, dropped about twelve percent to nineteen.",
+   "start": 80.69,
+   "end": 82.72,
+   "text": "That's a gnarly level, dudes.",
    "speaker": "surf"
   },
   {
-   "start": 79.53,
-   "end": 81.3,
-   "text": "Now the wind and weather.",
+   "start": 83.0,
+   "end": 85.73,
+   "text": "The dollar is near a twenty one month high.",
    "speaker": "surf"
   },
   {
-   "start": 81.58,
-   "end": 88.79,
-   "text": "The I S M manufacturing index came in at fifty five point four, a touch better than expected.",
+   "start": 86.01,
+   "end": 93.9,
+   "text": "Crude oil is up about one percent near eighty seven dollars, after reported tanker attacks near the Strait of Hormuz.",
    "speaker": "surf"
   },
   {
-   "start": 89.07,
-   "end": 95.32,
-   "text": "Job openings rose to about seven point seven four million, also above forecasts.",
+   "start": 94.18,
+   "end": 99.18,
+   "text": "Gold is a little lower, and Bitcoin is flat near sixty thousand dollars.",
    "speaker": "surf"
   },
   {
-   "start": 95.6,
-   "end": 102.74,
-   "text": "The ten year Treasury yield climbed about twelve basis points to roughly five point zero five percent.",
+   "start": 99.46,
+   "end": 105.11,
+   "text": "Markets now see a quarter point Fed rate hike next week as nearly a done deal.",
    "speaker": "surf"
   },
   {
-   "start": 103.02,
-   "end": 108.19,
-   "text": "Traders now fully expect a quarter point rate hike at next week's Fed meeting.",
+   "start": 105.39,
+   "end": 114.78,
+   "text": "Today at seven fifteen A M Central we get the A D P private payrolls report, with forecasts near eighty thousand jobs.",
    "speaker": "surf"
   },
   {
-   "start": 108.47,
-   "end": 118.3,
-   "text": "Oil got gnarly, jumping about five percent to near eighty six dollars and sixty cents on worries about the US and Iran conflict.",
+   "start": 115.06,
+   "end": 118.56,
+   "text": "Then oil inventories at nine thirty A M Central.",
    "speaker": "surf"
   },
   {
-   "start": 118.58,
-   "end": 121.87,
-   "text": "Bitcoin bounced back above sixty thousand dollars.",
+   "start": 118.84,
+   "end": 127.97,
+   "text": "On the tide chart, GitLab crushed its quarter and raised its outlook, and the stock is up more than twenty five percent before the bell.",
    "speaker": "surf"
   },
   {
-   "start": 122.15,
-   "end": 123.77,
-   "text": "Let's look at the lineup.",
+   "start": 128.25,
+   "end": 130.12,
+   "text": "Cowabunga, what a ride!",
    "speaker": "surf"
   },
   {
-   "start": 124.05,
-   "end": 135.82,
-   "text": "Bloom Energy rode the biggest wave of the day, up eighteen percent after a report that SpaceX plans to use its fuel cells at a big A I site in Texas.",
+   "start": 130.4,
+   "end": 132.34,
+   "text": "That calls for a treat, Gus!",
    "speaker": "surf"
   },
   {
-   "start": 136.1,
-   "end": 138.26,
-   "text": "Gus, that wave earns a biscuit!",
-   "speaker": "surf"
-  },
-  {
-   "start": 138.54,
-   "end": 139.99,
+   "start": 132.62,
+   "end": 134.08,
    "text": "Here you go, buddy!",
    "speaker": "surf"
   },
   {
-   "start": 140.27,
-   "end": 142.24,
+   "start": 134.36,
+   "end": 136.33,
    "text": "Woof! Crunch, crunch, crunch.",
    "speaker": "snack"
   },
   {
-   "start": 142.52,
-   "end": 147.41,
-   "text": "Cerebras gained seventeen percent on a multiyear deal with Nvidia.",
+   "start": 136.61,
+   "end": 142.43,
+   "text": "Marvell beat too, but its outlook was softer and the stock is down about eight percent.",
    "speaker": "surf"
   },
   {
-   "start": 147.69,
-   "end": 153.55,
-   "text": "Hut eight jumped fifteen percent on a seven point two billion dollar data center lease.",
+   "start": 142.71,
+   "end": 147.45,
+   "text": "MongoDB beat and raised, yet it's down about eleven percent.",
    "speaker": "surf"
   },
   {
-   "start": 153.83,
-   "end": 162.28,
-   "text": "Vertiv and Dell each rose about seven percent, and Robinhood gained six and a half percent on plans for weekend trading.",
+   "start": 147.73,
+   "end": 150.2,
+   "text": "Total wipeout on a good report.",
    "speaker": "surf"
   },
   {
-   "start": 162.56,
-   "end": 173.38,
-   "text": "On the wipeout side, Vaxcyte sank twenty three percent on mixed vaccine trial results, and Rubrik dropped almost fourteen percent on soft guidance.",
+   "start": 150.48,
+   "end": 157.46,
+   "text": "Macy's reports this morning, and Salesforce, Snowflake and Five Below report after the close.",
    "speaker": "surf"
   },
   {
-   "start": 173.66,
-   "end": 186.78,
-   "text": "Over on the tide chart, Marvell reported record revenue of three point one six billion dollars after the bell and guided higher, but the stock slipped about four percent after hours.",
+   "start": 157.74,
+   "end": 165.82,
+   "text": "In the lineup, Rocket Companies is up about six and a half percent on news it joins the S and P five hundred.",
    "speaker": "surf"
   },
   {
-   "start": 187.06,
-   "end": 191.66,
-   "text": "Okta beat but gave light guidance and fell about eight percent late.",
+   "start": 166.1,
+   "end": 172.5,
+   "text": "A M D, Micron, Nvidia and Broadcom are all lower as the A I trade cools off.",
    "speaker": "surf"
   },
   {
-   "start": 191.94,
-   "end": 203.31,
-   "text": "Beach talk tonight: Nvidia unveiled a space computing system built with SpaceX, and President Trump floated the idea of a government stake in Nvidia.",
+   "start": 172.78,
+   "end": 177.22,
+   "text": "Nvidia's chief faces the Senate Banking Committee on Thursday.",
    "speaker": "surf"
   },
   {
-   "start": 203.59,
-   "end": 209.93,
-   "text": "Tomorrow's forecast: the A D P jobs report hits at seven fifteen A M Central.",
+   "start": 177.5,
+   "end": 178.67,
+   "text": "Beach talk.",
    "speaker": "surf"
   },
   {
-   "start": 210.21,
-   "end": 217.55,
-   "text": "Signet Jewelers and Macy's report before the open, and Salesforce and Snowflake report after the close.",
+   "start": 178.95,
+   "end": 183.52,
+   "text": "Berkshire Hathaway says Warren Buffett died Tuesday at ninety six.",
    "speaker": "surf"
   },
   {
-   "start": 217.83,
-   "end": 221.65,
-   "text": "The Fed is in its quiet period before next week's meeting.",
+   "start": 183.8,
+   "end": 189.47,
+   "text": "He was the ultimate soul surfer of investing, patient and in it for the long ride.",
    "speaker": "surf"
   },
   {
-   "start": 221.93,
-   "end": 225.06,
-   "text": "Catch me on the Dawn Patrol tomorrow morning.",
+   "start": 189.75,
+   "end": 190.88,
+   "text": "Rest easy.",
    "speaker": "surf"
   },
   {
-   "start": 225.34,
-   "end": 237.82,
-   "text": "And hey, if you've got a stock, an E T F or a futures contract on your mind, type it into the Check a Wave box on the page, and Surf Daddy will call the wave for you.",
+   "start": 191.16,
+   "end": 198.39,
+   "text": "Sets to watch: the payrolls number, whether yields push higher, and how chip stocks hold up at the open.",
    "speaker": "surf"
   },
   {
-   "start": 238.1,
-   "end": 244.14,
-   "text": "I'm stoked on this rebound, but the soul surfers know one good day doesn't make a season.",
+   "start": 198.67,
+   "end": 203.18,
+   "text": "Got a stock, an E T F or a futures contract on your mind?",
    "speaker": "surf"
   },
   {
-   "start": 244.42,
-   "end": 246.64,
-   "text": "Wax your board and get some rest.",
+   "start": 203.46,
+   "end": 209.92,
+   "text": "Type it into the Check a Wave box on the page, and Surf Daddy will call the wave for you.",
    "speaker": "surf"
   },
   {
-   "start": 246.92,
-   "end": 249.52,
+   "start": 210.2,
+   "end": 212.8,
    "text": "This is information, not advice.",
    "speaker": "surf"
   },
   {
-   "start": 249.8,
-   "end": 255.01,
+   "start": 213.08,
+   "end": 218.29,
    "text": "This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
    "speaker": "surf"
   }
