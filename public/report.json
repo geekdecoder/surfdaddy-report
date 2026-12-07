@@ -1,35 +1,34 @@
 {
- "date": "2026-12-04",
- "slot": "evening",
- "title": "Sunset Session",
- "edition": "Sunset Session",
+ "date": "2026-12-07",
+ "title": "Market Surf Report",
+ "edition": "Dawn Patrol Edition · Week Ahead",
  "is_sample": false,
- "updated": "Dec 4, 5:05 PM CT",
+ "updated": "Dec 7, 5:55 AM CT",
  "conditions": {
-  "rating": "Poor",
-  "headline": "Chip Wipeout: AI Swell Collapses as Payrolls Go Negative",
-  "summary": "A report that OpenAI's revenue is running below plan sank chip and AI stocks, dragging the Nasdaq down 2.4 percent and the S&P 500 down 1.5 percent. November payrolls unexpectedly shrank, pulling Treasury yields lower, while bitcoin broke below $50,000."
+  "rating": "Fair",
+  "headline": "Choppy Chip Swell Before a Fed-Sized Set",
+  "summary": "Futures are mixed, with the Nasdaq lagging as Nvidia slides on a delayed filing. Traders are bracing for a likely Fed rate hike Wednesday and CPI on Thursday."
  },
  "tape": [
   {
-   "label": "S&P 500",
-   "value": "-1.5%",
+   "label": "S&P fut",
+   "value": "-0.1%",
    "dir": "down"
   },
   {
-   "label": "Nasdaq",
-   "value": "-2.4%",
+   "label": "Nasdaq fut",
+   "value": "-0.5%",
    "dir": "down"
   },
   {
-   "label": "Dow",
-   "value": "-0.8%",
-   "dir": "down"
+   "label": "Dow fut",
+   "value": "+0.2%",
+   "dir": "up"
   },
   {
-   "label": "Russell 2000",
-   "value": "-0.2%",
-   "dir": "down"
+   "label": "Russell fut",
+   "value": "+0.1%",
+   "dir": "up"
   },
   {
    "label": "10-yr",
@@ -38,81 +37,80 @@
   },
   {
    "label": "Dollar",
-   "value": "-0.2%",
+   "value": "104.7",
    "dir": "down"
   },
   {
    "label": "Crude",
-   "value": "-1.6%",
-   "dir": "down"
-  },
-  {
-   "label": "Gold",
-   "value": "+1.2%",
+   "value": "$83.8 +0.8%",
    "dir": "up"
   },
   {
+   "label": "Gold",
+   "value": "~$3,780",
+   "dir": "flat"
+  },
+  {
    "label": "Bitcoin",
-   "value": "$47.8K",
-   "dir": "down"
+   "value": "~$48K",
+   "dir": "up"
   },
   {
    "label": "VIX",
-   "value": "21.7",
+   "value": "22.1",
    "dir": "up"
   }
  ],
  "sections": [
   {
-   "id": "close",
-   "surf": "The Final Set",
-   "title": "Closing Bell",
+   "id": "swell",
+   "surf": "The Swell",
+   "title": "Futures & Overnight",
    "items": [
-    "S&P 500 fell 1.47% to 7,297; the Nasdaq Composite dropped 2.37% to 24,187; the Dow lost 0.77% to 50,761; the Russell 2000 slipped 0.21% to 2,773.",
-    "A newspaper report that OpenAI's annualized revenue is running near $50 billion, about 20% below its internal target, hit AI and chip stocks hard.",
-    "Losses grew through the day: the S&P 500 was down 0.6% at the open and roughly doubled that by late morning.",
-    "Semiconductors led the way down, with the iShares Semiconductor ETF off 6.6%; tech was the worst sector while health care gained about 1%.",
-    "Breadth was far better than the headline: small caps held up and most US stocks were higher at midday. The VIX jumped 17% to 21.7."
+    "S&P 500 futures are down about 0.1% and Nasdaq-100 futures about 0.5%, while Dow futures are up about 0.2% and Russell 2000 futures about 0.1% (early pre-market quotes).",
+    "The 10-year Treasury yield is near 5.0%, slightly lower after Friday's weak jobs report; the dollar index eased to around 104.7.",
+    "WTI crude is near $84 and Brent near $92.50, recovering Friday's losses after attacks on tankers in the Gulf.",
+    "Gold is near $3,780 an ounce after pulling back from an overnight high of about $3,823.",
+    "Bitcoin is back near $48,000 after a weekend dip close to $41,000; the VIX is around 22.",
+    "Asia was mostly lower: Taiwan's Taiex fell more than 5% as chip stocks sold off, the Nikkei slipped about 0.5% and the Hang Seng was roughly flat.",
+    "Europe is roughly flat, with the Stoxx 600 near unchanged as tech weakness offsets gains in energy and banks."
    ]
   },
   {
    "id": "wind",
    "surf": "Wind & Weather",
-   "title": "Macro & Fed",
+   "title": "Macro & Economic Calendar",
    "items": [
-    "November payrolls fell by 6,000 versus forecasts near +90,000, and September and October were revised down by a combined 78,000.",
-    "Unemployment dipped to 4.0% (4.1% expected) as participation fell; average hourly earnings rose 0.2% for the month, below the 0.3% forecast.",
-    "The 10-year Treasury yield eased about 5 basis points to 5.02%, and the dollar index slipped about 0.2% but stayed near a 21-month high.",
-    "Futures still lean heavily toward a quarter-point Fed rate hike at Wednesday's meeting, though some strategists say the weak jobs data muddies the case.",
-    "University of Michigan sentiment rose to 55.7 from 51.5, and one-year inflation expectations eased to 3.5%.",
-    "WTI crude fell 1.6% to about $83; gold rose 1.2% to about $3,816; bitcoin slid below $50,000 to around $47,800 amid quantum-security worries."
-   ]
-  },
-  {
-   "id": "lineup",
-   "surf": "The Lineup",
-   "title": "Biggest Movers",
-   "items": [
-    "S (SentinelOne): +20% — revenue up 22%, a raised outlook and a $300 million buyback.",
-    "ALVO (Alvotech): +19% — three FDA biosimilar approvals.",
-    "DOCU (Docusign): +15% — revenue up nearly 10% and raised full-year guidance.",
-    "CRWV (CoreWeave): -12% — the AI cloud names led the selloff after the OpenAI revenue report.",
-    "ORCL (Oracle): -9.5% — hit its lowest level in more than three years on OpenAI exposure worries.",
-    "NVDA (Nvidia): -7.8% — the OpenAI report, reports of another delayed quarterly filing and a Senate hearing weighed.",
-    "AMD and AVGO (Broadcom): -8.0% and -7.8% — swept up in the chip selloff.",
-    "FRHC (Freedom Holding): -25% — the SEC filed fraud charges; the company says the claims lack merit."
+    "The Fed meets Tuesday and Wednesday, and markets price a 25 basis point hike on Wednesday, which would be the second under Chair Kevin Warsh.",
+    "Friday's November jobs report showed payrolls down 6,000 versus expectations of a gain near 90,000, with unemployment at 4.0%.",
+    "10:00 AM CT: New York Fed consumer inflation expectations survey (prior one-year reading 3.9%).",
+    "Noon CT: $58 billion 3-year Treasury note auction.",
+    "About 2:00 PM CT: October consumer credit (forecast about $14 billion)."
    ]
   },
   {
    "id": "tide",
    "surf": "Tide Chart",
-   "title": "Earnings Today & Tonight",
+   "title": "Earnings",
    "items": [
-    "SentinelOne, which reported Thursday evening, rallied about 20% on strong results and a buyback.",
-    "Docusign jumped 15% and ServiceTitan rose about 8% after beating on revenue growth.",
-    "PagerDuty gained about 6% on a raised outlook; ChargePoint rose about 11% on its first positive adjusted EBITDA quarter.",
-    "UiPath fell 8.5% on a cautious fourth-quarter outlook, and Guidewire dropped about 8% despite topping its own forecast.",
-    "Friday's after-hours calendar was light; the next big reports are lululemon on Tuesday and Broadcom after Wednesday's close."
+    "No major reports came out before today's open; it is a light start to a heavy earnings week.",
+    "Toll Brothers reports after today's close, with consensus near $4.88 per share.",
+    "Last week's software standouts DocuSign and ServiceTitan rallied after raising guidance."
+   ]
+  },
+  {
+   "id": "lineup",
+   "surf": "The Lineup",
+   "title": "Stocks in the News",
+   "items": [
+    "Modexus Solutions: about +42% (early quotes vary) — Bloomberg reported Samsung is in advanced talks to buy the data center cooling firm for about $15 billion; Samsung says nothing is decided.",
+    "NVDA (Nvidia): -3.5% to -4% — it delayed its quarterly 10-Q filing and flagged a material weakness in internal controls, after a 7.8% drop Friday.",
+    "LNG (Cheniere Energy): +2.8% — it will join the S&P 500 effective December 21.",
+    "MU (Micron) and SNDK (Sandisk): down 3% to 4% — memory chip stocks follow Nvidia and Taiwan lower.",
+    "GOOGL (Alphabet): +1.2% — big cloud spenders are holding up better than chipmakers.",
+    "MSFT (Microsoft): +0.8% — bouncing after an 8.7% drop last week.",
+    "ADBE (Adobe): +1% — ahead of its results Wednesday after the close.",
+    "FRHC (Freedom Holding): -4.2% — extending losses after SEC fraud charges against the company and its CEO."
    ]
   },
   {
@@ -120,66 +118,99 @@
    "surf": "Beach Talk",
    "title": "Business News",
    "items": [
-    "OpenAI's reported revenue shortfall raised fresh questions about AI spending, given its roughly $750 billion in computing commitments.",
-    "Warren Buffett died this week at 96; his roughly $157 billion fortune, nearly all in Berkshire stock, is headed to four family foundations.",
-    "SpaceX and Tesla have formed special committees to explore an all-stock merger that could value the combined company above $3 trillion.",
-    "A US security agency urged businesses to speed up post-quantum cryptography, adding to pressure on bitcoin.",
-    "In Europe, the FTSE 100 briefly topped 11,000 for the first time."
+    "Nasdaq and NYSE Arca launched 23-hour weekday trading for US stocks and ETFs, starting with this week's session.",
+    "Blue Origin closed a $10 billion funding round at a $140 billion valuation.",
+    "LG Energy Solution suspended operations worldwide after a cyberattack, and cybersecurity stocks such as Palo Alto Networks and CrowdStrike extended gains.",
+    "Reports that OpenAI missed an internal revenue target are adding to doubts about AI spending returns.",
+    "In Europe, wind turbine maker Vestas fell about 15% after a blade failure."
    ]
   },
   {
-   "id": "tomorrow",
-   "surf": "Tomorrow's Forecast",
-   "title": "On Deck",
+   "id": "watch",
+   "surf": "Sets to Watch",
+   "title": "What to Watch Today",
    "items": [
-    "Monday: no major US economic data; a 3-year Treasury auction; Eupraxia releases Phase 2b trial results at 5:30 AM CT.",
-    "Tuesday: October trade balance and revised productivity at 7:30 AM CT; the Fed's two-day meeting begins; lululemon reports.",
-    "Wednesday: Fed rate decision and projections at 1:00 PM CT, with Chair Kevin Warsh's press conference after; Broadcom reports after the close.",
-    "Thursday: November CPI at 7:30 AM CT.",
-    "Fed officials are in their quiet period before the meeting, so no Fed speakers are scheduled."
+    "8:30 AM CT open: whether Nvidia and the chip group find buyers after Friday's slide.",
+    "10:00 AM CT: NY Fed inflation expectations, a read on price worries before Wednesday's Fed call.",
+    "Oil near $84 and the 10-year yield near 5% as the Fed meeting approaches."
+   ]
+  },
+  {
+   "id": "week-earnings",
+   "surf": "This Week's Swell",
+   "title": "Earnings This Week",
+   "items": [
+    "Mon: Toll Brothers (TOL), after close — orders and pricing with mortgage rates above 7%.",
+    "Tue: AutoZone (AZO), before open — auto parts demand and margins.",
+    "Tue: Synopsys (SNPS), after close — chip design software demand amid AI chip jitters.",
+    "Tue: Lululemon (LULU), after close — first report under new CEO Heidi O'Neill; it guided to a 10% to 11% revenue decline.",
+    "Wed: Chewy (CHWY) and Campbell's (CPB), before open — consumer spending on pets and groceries.",
+    "Wed: Broadcom (AVGO), after close — it guided to about $34.8 billion in revenue, with $21.7 billion from AI chips.",
+    "Wed: Adobe (ADBE), after close — first report under new CEO Anil Chakravarthy; AI product traction.",
+    "Thu: Ciena (CIEN), before open — optical networking demand from AI data centers.",
+    "Thu: Costco (COST), after close — November sales rose 12.7%; first report since its special dividend.",
+    "GameStop (GME) is expected this week, but its date is not confirmed."
+   ]
+  },
+  {
+   "id": "week-economy",
+   "surf": "Weekly Forecast",
+   "title": "Economic Calendar This Week",
+   "items": [
+    "Mon 10:00 AM CT: NY Fed consumer inflation expectations; noon CT: 3-year note auction; 2:00 PM CT: consumer credit.",
+    "Tue 7:30 AM CT: Q3 productivity and unit labor costs (revised) and October trade balance; noon CT: 10-year note auction. FOMC meeting begins.",
+    "Wed 9:00 AM CT: November existing-home sales — consensus about 3.6 to 3.7 million annualized.",
+    "Wed 1:00 PM CT: Fed decision and new projections — a 25 basis point hike to 4.00%–4.25% is widely expected; Chair Warsh press conference about 1:30 PM CT.",
+    "Thu 7:30 AM CT: November CPI — consensus about -0.1% m/m headline and +0.3% m/m core (about 3.7% and 2.9% y/y), plus weekly jobless claims; noon CT: 30-year bond auction.",
+    "Fri: Federal government funding runs through December 11; a lapse would begin December 12 if Congress does not act. The Fed quiet period ends, so speakers can return.",
+    "Overseas: Australia's central bank decides Monday evening CT; the Bank of Canada (expected to hike) Wednesday; the Swiss National Bank Thursday."
    ]
   }
  ],
- "script": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Friday, December fourth, twenty twenty-six, and this is your Sunset Session, the full wrap of today's market. The sun is sliding down over the water, and brother, that was a gnarly last set of the week. Gus the wonder dog spent the afternoon guarding the cabana from seagulls. Say good evening to everybody, Gus! Good boy. Okay, let's paddle out. Here's the final set. The S and P five hundred fell about one and a half percent to seven thousand two hundred ninety-seven. The Nasdaq Composite dropped two point four percent to twenty-four thousand one hundred eighty-seven. The Dow lost eight tenths of a percent to fifty thousand seven hundred sixty-one. The Russell two thousand held up best, down just two tenths of a percent. The swell that broke today was a news report saying OpenAI's revenue is running about twenty percent below its own target. That sent chip and A I stocks into a full wipeout. The semiconductor fund fell more than six percent. Tech was the worst sector, while health care actually gained. And here's the funny part. Most stocks were higher at midday, so the damage was concentrated in the big A I names. The fear gauge, the VIX, jumped to nearly twenty-two. Now the wind and weather. The November jobs report showed employers cut six thousand jobs. Forecasters expected a gain of about ninety thousand. Earlier months were revised lower too. Unemployment dipped to four percent, but partly because fewer people were looking for work. The ten-year Treasury yield eased about five basis points to five point zero two percent. The dollar slipped a bit. Crude oil fell more than one and a half percent to about eighty-three dollars. Gold rose more than one percent. And bitcoin had a nasty tumble, sliding below fifty thousand dollars on quantum security worries. Traders still expect the Fed to raise rates next week. Now let's check the lineup. Nvidia fell almost eight percent, also hit by reports of another delayed filing. Oracle dropped nine and a half percent to a three-year low. A M D and Broadcom each lost around eight percent. CoreWeave slid twelve percent. But SentinelOne caught a monster wave, up twenty percent on strong results and a buyback. Gus, that one earns a biscuit! Here you go, buddy! Docusign jumped fifteen percent after raising its outlook. Alvotech rose nineteen percent on three F D A approvals. And Freedom Holding sank twenty-five percent after the S E C filed fraud charges, which the company disputes. On the tide chart, UiPath fell eight and a half percent on a cautious outlook, while ServiceTitan rose about eight percent. In beach talk, the business world is remembering Warren Buffett, who died this week at ninety-six. Now there was a true soul surfer, in it for the long ride. SpaceX and Tesla are exploring an all-stock merger. And in Europe, the F T S E one hundred briefly topped eleven thousand for the first time. Tomorrow's forecast covers next week. Monday is quiet on economic data. Tuesday brings the trade report at seven thirty A M Central. The big one is Wednesday, when the Fed announces its rate decision at one P M Central, and Broadcom reports after the close. Then Thursday brings inflation data at seven thirty A M Central. Catch Dawn Patrol on Monday morning. Got a stock, E T F or futures contract on your mind? Type it into the Check a Wave box on the page, and Surf Daddy will call it for you. Wax that board this weekend, Trade Wind surfers. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
+ "script": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Monday, December seventh, twenty twenty-six, and this is your Market Surf Report. My co-anchor is stretched out on his beach towel, but Gus the wonder dog never misses a Monday show. Give us a big Monday hello, Gus! It's a choppy Dawn Patrol this morning. Stock futures are mixed and cautious ahead of a big Fed week. S and P five hundred futures are down about a tenth of a percent. Nasdaq one hundred futures are off about half a percent. Dow futures are up about two tenths of a percent, and Russell two thousand futures are up about a tenth. These are early quotes. The ten year Treasury yield sits right around five percent. West Texas crude is near eighty four dollars a barrel, climbing after attacks on tankers in the Gulf. Gold is near thirty seven hundred eighty dollars an ounce. Bitcoin is back near forty eight thousand dollars after a gnarly weekend dip close to forty one thousand. The VIX fear gauge is around twenty two. Over in Asia, Taiwan's market fell more than five percent as chip stocks wiped out. Europe is roughly flat. Now the wind and weather. The Fed meets Tuesday and Wednesday, and traders expect a quarter point rate hike. Today's calendar is light. The New York Fed's inflation expectations survey lands at ten A M Central, and there's a three year note auction at noon Central. The tide chart is quiet this morning. Toll Brothers reports after today's close. Now let's check the lineup. Nvidia is down about three and a half to four percent before the bell. It delayed its quarterly filing and flagged a weakness in its internal controls. Memory chip makers Micron and Sandisk are down three to four percent. Cheniere Energy is up about three percent on news it will join the S and P five hundred. And Modexus Solutions is riding a monster set, up more than forty percent. A report says Samsung is in advanced talks to buy the data center cooling company for about fifteen billion dollars. That's a wave worth a treat, Gus! Here you go, buddy! Over to beach talk. U S stocks kicked off twenty three hour weekday trading today. Blue Origin closed a ten billion dollar funding round at a one hundred forty billion dollar valuation. L G Energy Solution paused operations worldwide after a cyberattack, and cybersecurity stocks are getting a lift. Sets to watch today. First, whether buyers drop in on Nvidia and the chip stocks at the open. Second, that inflation expectations survey at ten A M Central. Third, oil and the ten year yield heading into the Fed. Now for the week's swell forecast. Tuesday brings AutoZone before the open, then Synopsys and Lululemon after the close. Wednesday is the big one. The Fed decision lands at one P M Central, with Chair Kevin Warsh's press conference about one thirty. That evening, Broadcom and Adobe report. Thursday, the November consumer price index drops at seven thirty A M Central, and forecasters expect core prices up about three tenths of a percent for the month. Ciena reports before the bell, and Costco after the close. Friday, keep an eye on Washington, where government funding runs out. The two biggest waves this week are the Fed on Wednesday and Broadcom right after it. Soul surfers, stay patient and don't be a kook chasing every ripple. Want my call on a particular wave? Type any stock, E T F or futures contract into the Check a Wave box on the page, and Surf Daddy will call it for you. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
  "sources": [
   {
-   "title": "VistaP Global: Friday close",
-   "url": "https://vistapglobal.com/wall-street-slides-as-ai-worries-weak-jobs-data-and-a-bitcoin-rout-collide-before-a-fed-rate-decision-friday-december-4-2026-ant-docu-eprx-fwonk-modd-race-s-ser-spcx-tsla/"
+   "title": "Yahoo Finance live: stock market today, Dec 7",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html"
   },
   {
-   "title": "StockTitan: Market today live",
-   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-4-2026"
+   "title": "Reuters via KELO: S&P, Dow futures drift before Fed",
+   "url": "https://kelo.com/2026/12/07/sp-dow-futures-drift-as-investors-reassess-ai-trade-before-fed-meet/"
   },
   {
-   "title": "The Private Banker: Nasdaq sinks",
-   "url": "https://leprivatebanker.com/2026/12/04/nasdaq-sinks-around-2-and-oracle-falls-8-5-as-wall-street-takes-the-ai-selloff-into-a-weak-jobs-report-with-small-caps-higher/"
+   "title": "Saxo Market Quick Take, Dec 7",
+   "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026"
   },
   {
-   "title": "Eurasia Business News: Market today",
-   "url": "https://eurasiabusinessnews.com/2026/12/04/stock-market-today-december-4-2026-openai-slowdown-hits-tech-as-jobs-report-lowers-yields/"
+   "title": "Newsquawk US Opening News, Dec 7",
+   "url": "https://stocknow.ai/en/breaking-news/e0bwj4mxmpxzmaceccr7deji/newsquawk-daily-us-opening-news-7th-december-2026"
   },
   {
-   "title": "STL.News: Market update",
-   "url": "https://www.stl.news/stock-market-update-december-4-2026-330-pm-et/"
+   "title": "TipRanks: Stock Market Today, Dec 7",
+   "url": "https://www.tipranks.com/news/stock-market-today-dec-7-markets-turn-to-feds-interest-rate-decision-cpi-report"
   },
   {
-   "title": "Kitco/Reuters: Dollar after jobs report",
-   "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/dollar-drops-after-jobs-report-still-week"
+   "title": "Stocktwits: futures mixed before Fed",
+   "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-mixed-as-investors-brace-for-fed-decision-msft-nvda-orcl-sofi-in-focus/cN5WWWKR9MP"
   },
   {
-   "title": "FinancialJuice: Week ahead",
-   "url": "https://features.financialjuice.com/2026/12/04/week-ahead-economic-indicators-7th-11th-december-us/"
+   "title": "piQ: Nvidia falls 3.5% on 10-Q delay",
+   "url": "https://piqmarkets.com/story/nvidia-falls-3-5-as-10-q-delay-weighs-on-ai-trade-before-fed"
   },
   {
-   "title": "Jorgai: Week of Dec 7 calendar",
-   "url": "https://jorgai.com/blog/stock-market-week-december-7-2026"
+   "title": "Raspberry Trades: Stock Market Today",
+   "url": "https://raspberrytrades.com/stock-market-today"
   },
   {
-   "title": "CNBC: Buffett's death and Berkshire",
-   "url": "https://www.cnbc.com/2026/12/02/warren-buffetts-death-berkshire-stock.html"
+   "title": "FatTail: Week ahead Dec 7-11",
+   "url": "https://fattail.ai/fattail-week-ahead-dec-7-11-2026/"
+  },
+  {
+   "title": "StockTitan: Earnings calendar week of Dec 7",
+   "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-7-2026"
   }
  ],
- "script_source": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Friday, December fourth, twenty twenty-six, and this is your Sunset Session, the full wrap of today's market. The sun is sliding down over the water, and brother, that was a gnarly last set of the week. Gus the wonder dog spent the afternoon guarding the cabana from seagulls. Say good evening to everybody, Gus! [BARK] Good boy. Okay, let's paddle out. Here's the final set. The S and P five hundred fell about one and a half percent to seven thousand two hundred ninety-seven. The Nasdaq Composite dropped two point four percent to twenty-four thousand one hundred eighty-seven. The Dow lost eight tenths of a percent to fifty thousand seven hundred sixty-one. The Russell two thousand held up best, down just two tenths of a percent. The swell that broke today was a news report saying OpenAI's revenue is running about twenty percent below its own target. That sent chip and A I stocks into a full wipeout. The semiconductor fund fell more than six percent. Tech was the worst sector, while health care actually gained. And here's the funny part. Most stocks were higher at midday, so the damage was concentrated in the big A I names. The fear gauge, the VIX, jumped to nearly twenty-two. Now the wind and weather. The November jobs report showed employers cut six thousand jobs. Forecasters expected a gain of about ninety thousand. Earlier months were revised lower too. Unemployment dipped to four percent, but partly because fewer people were looking for work. The ten-year Treasury yield eased about five basis points to five point zero two percent. The dollar slipped a bit. Crude oil fell more than one and a half percent to about eighty-three dollars. Gold rose more than one percent. And bitcoin had a nasty tumble, sliding below fifty thousand dollars on quantum security worries. Traders still expect the Fed to raise rates next week. Now let's check the lineup. Nvidia fell almost eight percent, also hit by reports of another delayed filing. Oracle dropped nine and a half percent to a three-year low. A M D and Broadcom each lost around eight percent. CoreWeave slid twelve percent. But SentinelOne caught a monster wave, up twenty percent on strong results and a buyback. Gus, that one earns a biscuit! Here you go, buddy! [SNACK] Docusign jumped fifteen percent after raising its outlook. Alvotech rose nineteen percent on three F D A approvals. And Freedom Holding sank twenty-five percent after the S E C filed fraud charges, which the company disputes. On the tide chart, UiPath fell eight and a half percent on a cautious outlook, while ServiceTitan rose about eight percent. In beach talk, the business world is remembering Warren Buffett, who died this week at ninety-six. Now there was a true soul surfer, in it for the long ride. SpaceX and Tesla are exploring an all-stock merger. And in Europe, the F T S E one hundred briefly topped eleven thousand for the first time. Tomorrow's forecast covers next week. Monday is quiet on economic data. Tuesday brings the trade report at seven thirty A M Central. The big one is Wednesday, when the Fed announces its rate decision at one P M Central, and Broadcom reports after the close. Then Thursday brings inflation data at seven thirty A M Central. Catch Dawn Patrol on Monday morning. Got a stock, E T F or futures contract on your mind? Type it into the Check a Wave box on the page, and Surf Daddy will call it for you. Wax that board this weekend, Trade Wind surfers. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
+ "script_source": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Monday, December seventh, twenty twenty-six, and this is your Market Surf Report. My co-anchor is stretched out on his beach towel, but Gus the wonder dog never misses a Monday show. Give us a big Monday hello, Gus! [BARK] It's a choppy Dawn Patrol this morning. Stock futures are mixed and cautious ahead of a big Fed week. S and P five hundred futures are down about a tenth of a percent. Nasdaq one hundred futures are off about half a percent. Dow futures are up about two tenths of a percent, and Russell two thousand futures are up about a tenth. These are early quotes. The ten year Treasury yield sits right around five percent. West Texas crude is near eighty four dollars a barrel, climbing after attacks on tankers in the Gulf. Gold is near thirty seven hundred eighty dollars an ounce. Bitcoin is back near forty eight thousand dollars after a gnarly weekend dip close to forty one thousand. The VIX fear gauge is around twenty two. Over in Asia, Taiwan's market fell more than five percent as chip stocks wiped out. Europe is roughly flat. Now the wind and weather. The Fed meets Tuesday and Wednesday, and traders expect a quarter point rate hike. Today's calendar is light. The New York Fed's inflation expectations survey lands at ten A M Central, and there's a three year note auction at noon Central. The tide chart is quiet this morning. Toll Brothers reports after today's close. Now let's check the lineup. Nvidia is down about three and a half to four percent before the bell. It delayed its quarterly filing and flagged a weakness in its internal controls. Memory chip makers Micron and Sandisk are down three to four percent. Cheniere Energy is up about three percent on news it will join the S and P five hundred. And Modexus Solutions is riding a monster set, up more than forty percent. A report says Samsung is in advanced talks to buy the data center cooling company for about fifteen billion dollars. That's a wave worth a treat, Gus! Here you go, buddy! [SNACK] Over to beach talk. U S stocks kicked off twenty three hour weekday trading today. Blue Origin closed a ten billion dollar funding round at a one hundred forty billion dollar valuation. L G Energy Solution paused operations worldwide after a cyberattack, and cybersecurity stocks are getting a lift. Sets to watch today. First, whether buyers drop in on Nvidia and the chip stocks at the open. Second, that inflation expectations survey at ten A M Central. Third, oil and the ten year yield heading into the Fed. Now for the week's swell forecast. Tuesday brings AutoZone before the open, then Synopsys and Lululemon after the close. Wednesday is the big one. The Fed decision lands at one P M Central, with Chair Kevin Warsh's press conference about one thirty. That evening, Broadcom and Adobe report. Thursday, the November consumer price index drops at seven thirty A M Central, and forecasters expect core prices up about three tenths of a percent for the month. Ciena reports before the bell, and Costco after the close. Friday, keep an eye on Washington, where government funding runs out. The two biggest waves this week are the Fed on Wednesday and Broadcom right after it. Soul surfers, stay patient and don't be a kook chasing every ripple. Want my call on a particular wave? Type any stock, E T F or futures contract into the Check a Wave box on the page, and Surf Daddy will call it for you. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
  "audio": "report.mp3",
  "captions": [
   {
@@ -196,349 +227,331 @@
   },
   {
    "start": 11.57,
-   "end": 19.53,
-   "text": "It's Friday, December fourth, twenty twenty-six, and this is your Sunset Session, the full wrap of today's market.",
+   "end": 17.65,
+   "text": "It's Monday, December seventh, twenty twenty-six, and this is your Market Surf Report.",
    "speaker": "surf"
   },
   {
-   "start": 19.81,
-   "end": 26.1,
-   "text": "The sun is sliding down over the water, and brother, that was a gnarly last set of the week.",
+   "start": 17.93,
+   "end": 24.54,
+   "text": "My co-anchor is stretched out on his beach towel, but Gus the wonder dog never misses a Monday show.",
    "speaker": "surf"
   },
   {
-   "start": 26.38,
-   "end": 31.46,
-   "text": "Gus the wonder dog spent the afternoon guarding the cabana from seagulls.",
+   "start": 24.82,
+   "end": 27.1,
+   "text": "Give us a big Monday hello, Gus!",
    "speaker": "surf"
   },
   {
-   "start": 31.74,
-   "end": 34.19,
-   "text": "Say good evening to everybody, Gus!",
-   "speaker": "surf"
-  },
-  {
-   "start": 34.47,
-   "end": 35.02,
+   "start": 27.38,
+   "end": 27.93,
    "text": "Woof! Woof!",
    "speaker": "gus"
   },
   {
-   "start": 35.3,
-   "end": 36.41,
-   "text": "Good boy.",
+   "start": 28.21,
+   "end": 30.99,
+   "text": "It's a choppy Dawn Patrol this morning.",
    "speaker": "surf"
   },
   {
-   "start": 36.69,
-   "end": 38.5,
-   "text": "Okay, let's paddle out.",
+   "start": 31.27,
+   "end": 35.21,
+   "text": "Stock futures are mixed and cautious ahead of a big Fed week.",
    "speaker": "surf"
   },
   {
-   "start": 38.78,
-   "end": 40.49,
-   "text": "Here's the final set.",
+   "start": 35.49,
+   "end": 40.51,
+   "text": "S and P five hundred futures are down about a tenth of a percent.",
    "speaker": "surf"
   },
   {
-   "start": 40.77,
-   "end": 47.74,
-   "text": "The S and P five hundred fell about one and a half percent to seven thousand two hundred ninety-seven.",
+   "start": 40.79,
+   "end": 44.95,
+   "text": "Nasdaq one hundred futures are off about half a percent.",
    "speaker": "surf"
   },
   {
-   "start": 48.02,
-   "end": 54.55,
-   "text": "The Nasdaq Composite dropped two point four percent to twenty-four thousand one hundred eighty-seven.",
+   "start": 45.23,
+   "end": 52.42,
+   "text": "Dow futures are up about two tenths of a percent, and Russell two thousand futures are up about a tenth.",
    "speaker": "surf"
   },
   {
-   "start": 54.83,
-   "end": 60.27,
-   "text": "The Dow lost eight tenths of a percent to fifty thousand seven hundred sixty-one.",
+   "start": 52.7,
+   "end": 54.49,
+   "text": "These are early quotes.",
    "speaker": "surf"
   },
   {
-   "start": 60.55,
-   "end": 65.31,
-   "text": "The Russell two thousand held up best, down just two tenths of a percent.",
+   "start": 54.77,
+   "end": 58.74,
+   "text": "The ten year Treasury yield sits right around five percent.",
    "speaker": "surf"
   },
   {
-   "start": 65.59,
-   "end": 74.74,
-   "text": "The swell that broke today was a news report saying OpenAI's revenue is running about twenty percent below its own target.",
+   "start": 59.02,
+   "end": 66.29,
+   "text": "West Texas crude is near eighty four dollars a barrel, climbing after attacks on tankers in the Gulf.",
    "speaker": "surf"
   },
   {
-   "start": 75.02,
-   "end": 78.82,
-   "text": "That sent chip and A I stocks into a full wipeout.",
+   "start": 66.57,
+   "end": 70.56,
+   "text": "Gold is near thirty seven hundred eighty dollars an ounce.",
    "speaker": "surf"
   },
   {
-   "start": 79.1,
-   "end": 82.51,
-   "text": "The semiconductor fund fell more than six percent.",
+   "start": 70.84,
+   "end": 78.52,
+   "text": "Bitcoin is back near forty eight thousand dollars after a gnarly weekend dip close to forty one thousand.",
    "speaker": "surf"
   },
   {
-   "start": 82.79,
-   "end": 86.57,
-   "text": "Tech was the worst sector, while health care actually gained.",
+   "start": 78.8,
+   "end": 81.94,
+   "text": "The VIX fear gauge is around twenty two.",
    "speaker": "surf"
   },
   {
-   "start": 86.85,
-   "end": 88.73,
-   "text": "And here's the funny part.",
+   "start": 82.22,
+   "end": 88.49,
+   "text": "Over in Asia, Taiwan's market fell more than five percent as chip stocks wiped out.",
    "speaker": "surf"
   },
   {
-   "start": 89.01,
-   "end": 95.26,
-   "text": "Most stocks were higher at midday, so the damage was concentrated in the big A I names.",
+   "start": 88.77,
+   "end": 90.6,
+   "text": "Europe is roughly flat.",
    "speaker": "surf"
   },
   {
-   "start": 95.54,
-   "end": 99.14,
-   "text": "The fear gauge, the VIX, jumped to nearly twenty-two.",
-   "speaker": "surf"
-  },
-  {
-   "start": 99.42,
-   "end": 101.19,
+   "start": 90.88,
+   "end": 92.65,
    "text": "Now the wind and weather.",
    "speaker": "surf"
   },
   {
-   "start": 101.47,
-   "end": 106.19,
-   "text": "The November jobs report showed employers cut six thousand jobs.",
+   "start": 92.93,
+   "end": 98.27,
+   "text": "The Fed meets Tuesday and Wednesday, and traders expect a quarter point rate hike.",
    "speaker": "surf"
   },
   {
-   "start": 106.47,
-   "end": 110.52,
-   "text": "Forecasters expected a gain of about ninety thousand.",
+   "start": 98.55,
+   "end": 100.36,
+   "text": "Today's calendar is light.",
    "speaker": "surf"
   },
   {
-   "start": 110.8,
-   "end": 113.36,
-   "text": "Earlier months were revised lower too.",
+   "start": 100.64,
+   "end": 109.73,
+   "text": "The New York Fed's inflation expectations survey lands at ten A M Central, and there's a three year note auction at noon Central.",
    "speaker": "surf"
   },
   {
-   "start": 113.64,
-   "end": 119.44,
-   "text": "Unemployment dipped to four percent, but partly because fewer people were looking for work.",
+   "start": 110.01,
+   "end": 112.8,
+   "text": "The tide chart is quiet this morning.",
    "speaker": "surf"
   },
   {
-   "start": 119.72,
-   "end": 126.23,
-   "text": "The ten-year Treasury yield eased about five basis points to five point zero two percent.",
+   "start": 113.08,
+   "end": 115.92,
+   "text": "Toll Brothers reports after today's close.",
    "speaker": "surf"
   },
   {
-   "start": 126.51,
-   "end": 128.2,
-   "text": "The dollar slipped a bit.",
-   "speaker": "surf"
-  },
-  {
-   "start": 128.48,
-   "end": 133.04,
-   "text": "Crude oil fell more than one and a half percent to about eighty-three dollars.",
-   "speaker": "surf"
-  },
-  {
-   "start": 133.32,
-   "end": 135.6,
-   "text": "Gold rose more than one percent.",
-   "speaker": "surf"
-  },
-  {
-   "start": 135.88,
-   "end": 142.92,
-   "text": "And bitcoin had a nasty tumble, sliding below fifty thousand dollars on quantum security worries.",
-   "speaker": "surf"
-  },
-  {
-   "start": 143.2,
-   "end": 146.72,
-   "text": "Traders still expect the Fed to raise rates next week.",
-   "speaker": "surf"
-  },
-  {
-   "start": 147.0,
-   "end": 148.92,
+   "start": 116.2,
+   "end": 118.12,
    "text": "Now let's check the lineup.",
    "speaker": "surf"
   },
   {
-   "start": 149.2,
-   "end": 155.33,
-   "text": "Nvidia fell almost eight percent, also hit by reports of another delayed filing.",
+   "start": 118.4,
+   "end": 123.05,
+   "text": "Nvidia is down about three and a half to four percent before the bell.",
    "speaker": "surf"
   },
   {
-   "start": 155.61,
-   "end": 159.23,
-   "text": "Oracle dropped nine and a half percent to a three-year low.",
+   "start": 123.33,
+   "end": 128.71,
+   "text": "It delayed its quarterly filing and flagged a weakness in its internal controls.",
    "speaker": "surf"
   },
   {
-   "start": 159.51,
-   "end": 163.2,
-   "text": "A M D and Broadcom each lost around eight percent.",
+   "start": 128.99,
+   "end": 133.92,
+   "text": "Memory chip makers Micron and Sandisk are down three to four percent.",
    "speaker": "surf"
   },
   {
-   "start": 163.48,
-   "end": 165.6,
-   "text": "CoreWeave slid twelve percent.",
+   "start": 134.2,
+   "end": 141.17,
+   "text": "Cheniere Energy is up about three percent on news it will join the S and P five hundred.",
    "speaker": "surf"
   },
   {
-   "start": 165.88,
-   "end": 171.96,
-   "text": "But SentinelOne caught a monster wave, up twenty percent on strong results and a buyback.",
+   "start": 141.45,
+   "end": 146.74,
+   "text": "And Modexus Solutions is riding a monster set, up more than forty percent.",
    "speaker": "surf"
   },
   {
-   "start": 172.24,
-   "end": 174.33,
-   "text": "Gus, that one earns a biscuit!",
+   "start": 147.02,
+   "end": 155.36,
+   "text": "A report says Samsung is in advanced talks to buy the data center cooling company for about fifteen billion dollars.",
    "speaker": "surf"
   },
   {
-   "start": 174.61,
-   "end": 176.06,
+   "start": 155.64,
+   "end": 157.9,
+   "text": "That's a wave worth a treat, Gus!",
+   "speaker": "surf"
+  },
+  {
+   "start": 158.18,
+   "end": 159.64,
    "text": "Here you go, buddy!",
    "speaker": "surf"
   },
   {
-   "start": 176.34,
-   "end": 178.31,
+   "start": 159.92,
+   "end": 161.89,
    "text": "Woof! Crunch, crunch, crunch.",
    "speaker": "snack"
   },
   {
-   "start": 178.59,
-   "end": 182.92,
-   "text": "Docusign jumped fifteen percent after raising its outlook.",
+   "start": 162.17,
+   "end": 163.83,
+   "text": "Over to beach talk.",
    "speaker": "surf"
   },
   {
-   "start": 183.2,
-   "end": 187.55,
-   "text": "Alvotech rose nineteen percent on three F D A approvals.",
+   "start": 164.11,
+   "end": 168.27,
+   "text": "U S stocks kicked off twenty three hour weekday trading today.",
    "speaker": "surf"
   },
   {
-   "start": 187.83,
-   "end": 196.28,
-   "text": "And Freedom Holding sank twenty-five percent after the S E C filed fraud charges, which the company disputes.",
+   "start": 168.55,
+   "end": 176.02,
+   "text": "Blue Origin closed a ten billion dollar funding round at a one hundred forty billion dollar valuation.",
    "speaker": "surf"
   },
   {
-   "start": 196.56,
-   "end": 205.56,
-   "text": "On the tide chart, UiPath fell eight and a half percent on a cautious outlook, while ServiceTitan rose about eight percent.",
+   "start": 176.3,
+   "end": 184.87,
+   "text": "L G Energy Solution paused operations worldwide after a cyberattack, and cybersecurity stocks are getting a lift.",
    "speaker": "surf"
   },
   {
-   "start": 205.84,
-   "end": 212.88,
-   "text": "In beach talk, the business world is remembering Warren Buffett, who died this week at ninety-six.",
+   "start": 185.15,
+   "end": 186.82,
+   "text": "Sets to watch today.",
    "speaker": "surf"
   },
   {
-   "start": 213.16,
-   "end": 217.21,
-   "text": "Now there was a true soul surfer, in it for the long ride.",
+   "start": 187.1,
+   "end": 192.13,
+   "text": "First, whether buyers drop in on Nvidia and the chip stocks at the open.",
    "speaker": "surf"
   },
   {
-   "start": 217.49,
-   "end": 221.63,
-   "text": "SpaceX and Tesla are exploring an all-stock merger.",
+   "start": 192.41,
+   "end": 196.68,
+   "text": "Second, that inflation expectations survey at ten A M Central.",
    "speaker": "surf"
   },
   {
-   "start": 221.91,
-   "end": 228.4,
-   "text": "And in Europe, the F T S E one hundred briefly topped eleven thousand for the first time.",
+   "start": 196.96,
+   "end": 200.61,
+   "text": "Third, oil and the ten year yield heading into the Fed.",
    "speaker": "surf"
   },
   {
-   "start": 228.68,
-   "end": 231.45,
-   "text": "Tomorrow's forecast covers next week.",
+   "start": 200.89,
+   "end": 203.17,
+   "text": "Now for the week's swell forecast.",
    "speaker": "surf"
   },
   {
-   "start": 231.73,
-   "end": 234.44,
-   "text": "Monday is quiet on economic data.",
+   "start": 203.45,
+   "end": 209.93,
+   "text": "Tuesday brings AutoZone before the open, then Synopsys and Lululemon after the close.",
    "speaker": "surf"
   },
   {
-   "start": 234.72,
-   "end": 238.92,
-   "text": "Tuesday brings the trade report at seven thirty A M Central.",
+   "start": 210.21,
+   "end": 212.05,
+   "text": "Wednesday is the big one.",
    "speaker": "surf"
   },
   {
-   "start": 239.2,
-   "end": 248.14,
-   "text": "The big one is Wednesday, when the Fed announces its rate decision at one P M Central, and Broadcom reports after the close.",
+   "start": 212.33,
+   "end": 219.5,
+   "text": "The Fed decision lands at one P M Central, with Chair Kevin Warsh's press conference about one thirty.",
    "speaker": "surf"
   },
   {
-   "start": 248.42,
-   "end": 253.05,
-   "text": "Then Thursday brings inflation data at seven thirty A M Central.",
+   "start": 219.78,
+   "end": 222.83,
+   "text": "That evening, Broadcom and Adobe report.",
    "speaker": "surf"
   },
   {
-   "start": 253.33,
-   "end": 255.98,
-   "text": "Catch Dawn Patrol on Monday morning.",
+   "start": 223.11,
+   "end": 234.56,
+   "text": "Thursday, the November consumer price index drops at seven thirty A M Central, and forecasters expect core prices up about three tenths of a percent for the month.",
    "speaker": "surf"
   },
   {
-   "start": 256.26,
-   "end": 260.5,
-   "text": "Got a stock, E T F or futures contract on your mind?",
+   "start": 234.84,
+   "end": 239.09,
+   "text": "Ciena reports before the bell, and Costco after the close.",
    "speaker": "surf"
   },
   {
-   "start": 260.78,
-   "end": 266.69,
-   "text": "Type it into the Check a Wave box on the page, and Surf Daddy will call it for you.",
+   "start": 239.37,
+   "end": 244.08,
+   "text": "Friday, keep an eye on Washington, where government funding runs out.",
    "speaker": "surf"
   },
   {
-   "start": 266.97,
-   "end": 270.58,
-   "text": "Wax that board this weekend, Trade Wind surfers.",
+   "start": 244.36,
+   "end": 250.23,
+   "text": "The two biggest waves this week are the Fed on Wednesday and Broadcom right after it.",
    "speaker": "surf"
   },
   {
-   "start": 270.86,
-   "end": 273.46,
+   "start": 250.51,
+   "end": 255.25,
+   "text": "Soul surfers, stay patient and don't be a kook chasing every ripple.",
+   "speaker": "surf"
+  },
+  {
+   "start": 255.53,
+   "end": 258.13,
+   "text": "Want my call on a particular wave?",
+   "speaker": "surf"
+  },
+  {
+   "start": 258.41,
+   "end": 267.97,
+   "text": "Type any stock, E T F or futures contract into the Check a Wave box on the page, and Surf Daddy will call it for you.",
+   "speaker": "surf"
+  },
+  {
+   "start": 268.25,
+   "end": 270.85,
    "text": "This is information, not advice.",
    "speaker": "surf"
   },
   {
-   "start": 273.74,
-   "end": 278.94,
+   "start": 271.13,
+   "end": 276.33,
    "text": "This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
    "speaker": "surf"
   }
