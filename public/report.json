@@ -1,119 +1,122 @@
 {
  "date": "2026-12-09",
- "title": "Market Surf Report",
- "edition": "Dawn Patrol Edition",
+ "slot": "evening",
+ "title": "Sunset Session",
+ "edition": "Sunset Session",
  "is_sample": false,
- "updated": "Dec 9, 5:50 AM CT",
+ "updated": "Dec 9, 5:00 PM CT",
  "conditions": {
-  "rating": "Poor",
-  "headline": "Choppy Fed-day surf as chip stocks wipe out early",
-  "summary": "US futures are lower, led by a 1 percent-plus drop in Nasdaq futures as chipmakers slide ahead of an expected quarter-point Fed rate hike this afternoon. Broadcom and Adobe report after the close."
+  "rating": "Fair",
+  "headline": "Fed Drops a Rate-Hike Set, Tape Paddles Back to Flat",
+  "summary": "The Fed raised rates a quarter point and penciled in two more hikes for 2027, knocking stocks lower before a last-hour rebound left the S&P 500 and Dow flat. Chip stocks led as Micron jumped 11 percent, while Microsoft and Salesforce dragged."
  },
  "tape": [
   {
-   "label": "S&P fut",
-   "value": "-0.6%",
-   "dir": "down"
+   "label": "S&P 500",
+   "value": "+0.01%",
+   "dir": "flat"
   },
   {
-   "label": "Nasdaq fut",
-   "value": "-1.1%",
-   "dir": "down"
+   "label": "Nasdaq",
+   "value": "+0.16%",
+   "dir": "up"
   },
   {
-   "label": "Dow fut",
-   "value": "-0.45%",
-   "dir": "down"
+   "label": "Dow",
+   "value": "-0.01%",
+   "dir": "flat"
   },
   {
-   "label": "Russell fut",
-   "value": "-0.25%",
-   "dir": "down"
+   "label": "Russell 2000",
+   "value": "+0.68%",
+   "dir": "up"
   },
   {
    "label": "10-yr",
-   "value": "~5.00%",
-   "dir": "flat"
-  },
-  {
-   "label": "Dollar",
-   "value": "104.73 (flat)",
-   "dir": "flat"
-  },
-  {
-   "label": "Crude",
-   "value": "$82.17 (-0.15%)",
+   "value": "4.94%",
    "dir": "down"
   },
   {
+   "label": "Dollar",
+   "value": "-0.14%",
+   "dir": "down"
+  },
+  {
+   "label": "Crude",
+   "value": "-0.13%",
+   "dir": "flat"
+  },
+  {
    "label": "Gold",
-   "value": "$3,801 (+0.1%)",
+   "value": "+1.79%",
    "dir": "up"
   },
   {
    "label": "Bitcoin",
-   "value": "$48,300 (+1.7%)",
+   "value": "+6.07%",
    "dir": "up"
   },
   {
    "label": "VIX",
-   "value": "22.6 (+3.5%)",
-   "dir": "up"
+   "value": "-5.78%",
+   "dir": "down"
   }
  ],
  "sections": [
   {
-   "id": "swell",
-   "surf": "The Swell",
-   "title": "Futures & Overnight",
+   "id": "close",
+   "surf": "The Final Set",
+   "title": "Closing Bell",
    "items": [
-    "As of about 4:30 AM CT, S&P 500 futures were down about 0.6%, Nasdaq-100 futures down about 1.1%, and Dow futures down about 0.45%; Russell 2000 futures were off about 0.25% in an earlier read.",
-    "Tuesday's session closed higher: S&P 500 +0.5%, Nasdaq Composite +0.8%, Dow +0.6%, led by a tech rebound.",
-    "The 10-year Treasury yield is hovering right around 5.00% after closing above 5.02% Tuesday; the dollar index is flat near 104.7, close to a 21-month high.",
-    "WTI crude is little changed near $82; gold is up slightly near $3,800; bitcoin is up about 1.7% near $48,300; the VIX is up about 3.5% to roughly 22.6.",
-    "Asia: Nikkei fell about 1.1%, Kospi about 1.3% and Hang Seng about 0.5%, with Tokyo Electron, SK Hynix and Samsung leading chip losses.",
-    "Europe: the Stoxx 600 is down about 0.3% in a third straight loss; Thyssenkrupp sank on a cash-flow warning and Stellantis hit a record low."
+    "The S&P 500 closed at 7,258.07, up 0.01%, essentially flat.",
+    "The Nasdaq Composite rose 0.16% to 24,063.38, and the Dow slipped 0.01% to 50,735.17.",
+    "The Russell 2000 outperformed, gaining 0.68% to 2,734.86.",
+    "Stocks fell after the 1:00 PM CT Fed decision, with the Dow down as much as 0.9%, then rebounded in the final hour to finish near unchanged.",
+    "Chip stocks led: the semiconductor ETF SOXX rose more than 3% as the AI trade steadied.",
+    "Six of eleven S&P sectors rose; industrials and materials gained more than 1%, while communication services and consumer discretionary fell about 0.8%.",
+    "The VIX eased 5.8% to 20.57."
    ]
   },
   {
    "id": "wind",
    "surf": "Wind & Weather",
-   "title": "Macro & Economic Calendar",
+   "title": "Macro & Fed",
    "items": [
-    "Main event: the Fed's final decision of 2026 at 1:00 PM CT, with Chair Kevin Warsh's press conference at 1:30 PM CT. A 25 basis point hike to 4.00%–4.25% is about 95% priced in, per CME FedWatch.",
-    "The new dot plot is the real swell: economists expect the median end-2027 rate forecast to rise to about 4.375% from 4.125%, and markets price more hikes by June.",
-    "8:45 AM CT: Bank of Canada rate decision. 9:00 AM CT: November existing home sales (expected about -2% after -5.5%) and October wholesale inventories (prior +0.9%).",
-    "9:30 AM CT: EIA weekly oil inventories; the API reported a 2.2 million barrel crude build and a 5.2 million barrel gasoline build.",
-    "Overnight, New Zealand's central bank raised rates a quarter point to 3% and signaled more hikes. US CPI arrives Thursday.",
-    "President Trump renewed calls for the Fed to cut rates ahead of the decision."
-   ]
-  },
-  {
-   "id": "tide",
-   "surf": "Tide Chart",
-   "title": "Earnings",
-   "items": [
-    "Synopsys beat on record revenue of $2.61B and adjusted EPS of $4.42, with first-quarter guidance well above estimates; shares up about 7% pre-market.",
-    "AeroVironment grew revenue 16% to $549.5M with a record $2B funded backlog; shares up nearly 15% pre-market.",
-    "Lululemon's quarterly revenue fell 9% to $2.34B, it cut its outlook on weak holiday sales and will exit footwear; shares down about 8% to 9%.",
-    "GameStop missed third-quarter revenue estimates; shares down about 5% pre-market.",
-    "Before the open: Chewy (consensus EPS about $0.19 on $3.34B revenue) and Campbell's; results not yet in at publish time.",
-    "After the close: Broadcom (consensus about $34.9B revenue, up roughly 94%, with AI accelerator demand in focus), Adobe (about $6.83B revenue, EPS about $6.33), Vail Resorts and Jack in the Box."
+    "The Fed raised its target range a quarter point to 4.00%-4.25% in a 12-0 vote, its second hike of 2026 and final meeting of the year.",
+    "The new dot plot points to two more quarter-point hikes in 2027, more than markets expected; officials don't see inflation back at target until 2028.",
+    "Chair Kevin Warsh said the committee will deliver price stability and stressed the Fed acts independently after President Trump called for lower rates.",
+    "Treasury yields fell after the decision: the 10-year ended near 4.94%, down about 7 basis points, and the 2s/10s curve flattened to about 13 basis points.",
+    "November existing-home sales fell 6.2% to a 3.49 million annual pace, below the 3.65 million expected.",
+    "Weekly EIA crude inventories rose 2.4 million barrels versus 1.5 million expected; WTI settled little changed near $82.",
+    "Gold jumped about 1.8% to roughly $3,865, a three-week high, and bitcoin climbed about 6% back above $50,000.",
+    "The dollar index slipped 0.14% to about 104.6; the Bank of Canada held its rate at 2.75%."
    ]
   },
   {
    "id": "lineup",
    "surf": "The Lineup",
-   "title": "Stocks in the News",
+   "title": "Biggest Movers",
    "items": [
-    "AVAV (AeroVironment): +~15% — strong quarter and record backlog.",
-    "SNPS (Synopsys): +~7% — earnings beat and upbeat guidance.",
-    "LULU (Lululemon): -~8.7% — revenue drop, outlook cut, exiting footwear.",
-    "GME (GameStop): -~5.4% — third-quarter revenue miss.",
-    "MU (Micron): -~2.6% — chip stocks under pressure again.",
-    "AMD (Advanced Micro Devices): -~2.1% — semiconductor selloff.",
-    "AVGO (Broadcom): -~2% — chip weakness ahead of tonight's earnings.",
-    "NVDA (Nvidia): -~1% — delayed quarterly filing due Wednesday amid an internal-controls review and export-control scrutiny."
+    "MU (Micron): +11.1% — a CHIPS Act-related buyback restriction expired, and the board's repurchase authorization tops $35 billion.",
+    "CHWY (Chewy): +27.5% — third-quarter sales rose 8.3%, above the top of guidance, and it expanded its buyback.",
+    "AVAV (AeroVironment): +33.8% — record fiscal second-quarter revenue and a raised fiscal 2027 outlook.",
+    "COIN (Coinbase): about +9% — rode bitcoin's rebound above $50,000 and an SEC crypto broker-dealer rule proposal.",
+    "MSFT (Microsoft): -4% — pressured by backlash to a Copilot executive's comments and European regulatory news.",
+    "CRM (Salesforce): -4.7% — software stocks lagged as AI-disruption worries lingered.",
+    "WOOF (Petco): -24.3% — cut its 2026 net sales outlook.",
+    "ADBE (Adobe): -5.7% in the regular session ahead of its results."
+   ]
+  },
+  {
+   "id": "tide",
+   "surf": "Tide Chart",
+   "title": "Earnings Today & Tonight",
+   "items": [
+    "Chewy's quarterly beat sent the stock up about 28% on the day.",
+    "Petco sank about 24% after trimming its sales outlook; Campbell's slipped about 2% despite an earnings beat.",
+    "Broadcom beat after the close: revenue of $35.4 billion, up 97%, with AI chip revenue up 245%; it guided next quarter to about $38.7 billion and the stock rose about 2.9% after hours.",
+    "Adobe beat on fourth-quarter revenue and earnings, but its fiscal 2027 revenue outlook came in about $1 billion below estimates; shares fell about 5.6% after hours.",
+    "Nvidia filed its delayed quarterly report ahead of the final SEC deadline; the stock closed up about 2.3%."
    ]
   },
   {
@@ -121,64 +124,66 @@
    "surf": "Beach Talk",
    "title": "Business News",
    "items": [
-    "Tesla and SpaceX ended merger talks after their board committees could not agree on valuation; Tesla fell about 11% Monday.",
-    "British AI cloud provider Nscale dropped its planned $1.65B purchase of Anyscale and will launch a joint service instead, while trimming spending after delaying its IPO.",
-    "D-Wave Quantum shares fell after it announced plans to buy Davidson Technologies.",
-    "Spotify is cutting jobs in an organizational shake-up.",
-    "Trump Media says it is courting news outlets, retail brokerages and AI agent firms as customers in a growth push."
+    "Samsung agreed to buy data-center cooling firm Modexus Solutions for about $14.5 billion, its largest deal ever; Modexus jumped about 23%.",
+    "Spotify is cutting about 400 jobs, roughly 5% of staff, and flagged more cuts in 2027.",
+    "Rivian unveiled a purpose-built robotaxi for Uber.",
+    "The Energy Department offered Hawaiian Electric a $3 billion conditional loan for grid upgrades.",
+    "Meta lost an EU court fight over a targeted-advertising ban."
    ]
   },
   {
-   "id": "watch",
-   "surf": "Sets to Watch",
-   "title": "What to Watch Today",
+   "id": "tomorrow",
+   "surf": "Tomorrow's Forecast",
+   "title": "On Deck",
    "items": [
-    "1:00 PM CT Fed decision and dot plot, then Warsh's 1:30 PM CT press conference — a higher 2027 rate path would be the risk for stocks.",
-    "Chip stocks and the 10-year yield around 5% — whether the semiconductor slide deepens or steadies.",
-    "Broadcom and Adobe after the close, plus Nvidia's delayed quarterly filing due today."
+    "7:30 AM CT: November CPI; economists polled by Dow Jones expect 3.7% annual inflation.",
+    "7:30 AM CT: Weekly initial jobless claims.",
+    "Before the open: Ciena reports.",
+    "After the close: Costco reports fiscal first-quarter results.",
+    "No Fed speakers are on the calendar the day after the meeting."
    ]
   }
  ],
- "script": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Wednesday, December ninth, twenty twenty-six, and this is your Market Surf Report. Riding shotgun in the cabana is Gus the wonder dog, wearing his little Fed day necktie. Gus, give the lineup a big hello! Alright, let's check the swell. It's a choppy dawn patrol out there. As of about four thirty A M Central, S and P five hundred futures were down about six tenths of a percent. Nasdaq one hundred futures were down about one point one percent. Dow futures were off almost half a percent. The ten year Treasury yield is sitting right around five percent. The dollar is flat, near a twenty one month high. Crude oil is steady near eighty two dollars. Gold is up a touch near thirty eight hundred. Bitcoin is up almost two percent, near forty eight thousand three hundred. And the fear gauge, the V I X, is up to about twenty two and a half. Overseas, Tokyo and Seoul slid more than one percent on chip stocks, and Europe is lower. Now the wind and weather. Today is Fed day, the big one. At one P M Central, the Federal Reserve is expected to raise rates by a quarter point, to a range of four to four and a quarter percent. That hike is about ninety five percent priced in. So the real wave is the new dot plot, and Chair Kevin Warsh's press conference at one thirty. If the Fed signals more hikes next year, that could get gnarly. Before that, existing home sales hit at nine A M Central. On the tide chart, Synopsys posted record revenue and beat estimates, and the stock is up about seven percent. AeroVironment is the Kahuna of the morning, up nearly fifteen percent on strong sales and a record backlog. Now that is how you hang ten. That calls for a treat, Gus! Here you go, buddy! Not everybody caught a wave, though. Lululemon cut its outlook and is quitting footwear, and it's down about nine percent. GameStop missed on revenue and is down about five percent. In the lineup, chipmakers are taking a pounding. Micron, A M D and Broadcom are each down about two percent or more, and Nvidia is slipping about one percent ahead of a delayed quarterly filing due today. Beach talk: Tesla and SpaceX called off their merger talks over price, and cloud startup Nscale dropped its deal for Anyscale. Sets to watch: the Fed at one P M Central, chip stocks, and Broadcom and Adobe after the close. Stay patient, Soul Surfers. Want my call on a particular wave? Type any stock, E T F, or futures contract into the Check a Wave box on the page, and Surf Daddy will call it for you. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
+ "script": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Wednesday, December ninth, twenty twenty-six, and this is your Sunset Session, the full wrap of today's market. The sun is sliding into the water, the last set is rolling in, and boy, it was a Fed day. Gus the wonder dog sat on the deck all afternoon with his ears up, waiting on the Fed like it was the mailman. Say good evening, Gus! Here's the final set. The S and P five hundred closed at seven thousand two hundred fifty-eight, up just one hundredth of a percent. Basically flat. The Nasdaq rose sixteen hundredths of a percent to twenty-four thousand sixty-three. The Dow slipped one hundredth of a percent to fifty thousand seven hundred thirty-five. Small caps did better, with the Russell two thousand up about seven tenths of a percent. And the ride was gnarly. Stocks dropped after the Fed decision at one P M Central, and the Dow was down almost one percent. Then buyers paddled back out in the final hour and brought it all home near even. Chip stocks led the lineup, up more than three percent as a group. Industrials and materials gained more than one percent. Communication services and consumer stocks lagged. Now the wind and weather. The Fed raised rates a quarter point, to a range of four to four and a quarter percent. The vote was twelve to nothing. That's the second hike this year. The surprise was the forecast. Officials now see two more hikes next year, and they don't expect inflation back on target until twenty twenty-eight. Chair Kevin Warsh said the Fed will deliver price stability, and that it acts independently. Bond surfers took it calmly. The ten-year Treasury yield fell about seven basis points, to around four point nine four percent. Existing home sales dropped more than six percent in November, missing forecasts. Gold jumped almost two percent to about three thousand eight hundred sixty-five dollars. Bitcoin climbed six percent, back above fifty thousand dollars. Crude oil was flat near eighty-two dollars, and the fear gauge, the VIX, eased almost six percent. Over in the lineup, Micron was the big Kahuna. A limit on its stock buybacks expired, and the stock hung ten, up eleven percent. Gus, that's worth a biscuit! Here you go, buddy! Chewy jumped about twenty-eight percent on strong sales. Fitting for a pet store, right Gus? AeroVironment soared thirty-four percent on record revenue. Coinbase rose about nine percent with bitcoin. On the wipeout side, Microsoft fell four percent, Salesforce lost almost five, and Petco sank twenty-four percent after cutting its outlook. On the tide chart tonight, Broadcom beat on sales and profit, with A I chip revenue more than tripling. The stock rose about three percent after hours. Stoked crowd there. Adobe beat too, but next year's sales outlook came up short, and shares fell almost six percent late. Nvidia also filed its delayed quarterly report before the deadline. Beach talk: Samsung is buying data center cooling company Modexus for about fourteen and a half billion dollars. Spotify is cutting about four hundred jobs. And Rivian showed off a robotaxi built for Uber. Now tomorrow's forecast. The big swell is the November consumer price report at seven thirty A M Central, along with weekly jobless claims. Ciena reports before the open, and Costco reports after the close. Wax your board, soul surfers, and catch the Dawn Patrol in the morning. And hey, want me to call a wave for you? Look up any stock, E T F or futures contract in the Check a Wave box on the page, and Surf Daddy will tell you how it's breaking. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
  "sources": [
   {
-   "title": "Yahoo Finance live: Stock market today Dec 9",
+   "title": "Vista Partners: Market close Dec. 9",
+   "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/"
+  },
+  {
+   "title": "Yahoo Finance: Stock market today live",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
   },
   {
-   "title": "TipRanks: Futures waver ahead of Fed decision",
-   "url": "https://www.tipranks.com/news/stock-market-today-dec-9-futures-waver-ahead-of-feds-interest-rate-decision"
+   "title": "Stock Titan: Market today live",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"
   },
   {
-   "title": "Reuters via WHBL: US stock futures edge down, Fed in focus",
-   "url": "https://whbl.com/2026/12/09/us-stock-futures-edge-down-after-recovery-fed-in-focus/"
+   "title": "Reuters via Investing.com: Trading Day",
+   "url": "https://au.investing.com/news/economy-news/trading-day-fed-fires-up-the-engines-4824898"
   },
   {
-   "title": "Saxo: Market Quick Take Dec 9",
-   "url": "https://www.home.saxo/en-sg/content/articles/macro/market-quick-take--market-looking-for-fed-hike-late-today--9-december-2026-09122026"
+   "title": "BabyPips: Market recap Dec. 9",
+   "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-09"
   },
   {
-   "title": "Oninvest: The Fed and Broadcom will shape the outlook",
-   "url": "https://en.oninvest.com/article/morning-in-new-york-the-fed-and-broadcom-will-shape-the-outlook-for-the-recovery"
+   "title": "Yahoo Finance: Broadcom results",
+   "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-surges-ai-chip-growth-215220244.html"
   },
   {
-   "title": "Yahoo Finance: Dollar holds firm ahead of expected Fed hike",
-   "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-21-month-peak-fed-052642363.html"
+   "title": "StockAnalysis: Adobe results",
+   "url": "https://stockanalysis.com/news/adbe-q4-fy2026-earnings-weak-outlook/"
   },
   {
-   "title": "TipRanks: Stocks reporting earnings today",
-   "url": "https://www.tipranks.com/news/these-are-the-stocks-reporting-earnings-today-december-9-2026"
+   "title": "EverHint: Market news Dec. 9",
+   "url": "https://www.everhint.com/stock-market-news-december-09-2026-midday-update-last-12-hours-pacific-time/"
   },
   {
-   "title": "Business Today: Why the Tesla–SpaceX deal collapsed",
-   "url": "https://businesstoday.in/latest/trends/photo/why-the-tesla-spacex-deal-collapsed-the-475-a-share-gap-explain-572186-2026-12-09"
-  },
-  {
-   "title": "piQ: Nscale drops Anyscale acquisition",
-   "url": "https://piqmarkets.com/story/nscale-drops-1-65-billion-anyscale-acquisition-plans-joint-service"
+   "title": "Briefs: Week ahead calendar",
+   "url": "https://briefs.co/news/fed-cpi-costco-and-a-heavy-dose-of-investor-days-what-to-wat"
   }
  ],
- "script_source": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Wednesday, December ninth, twenty twenty-six, and this is your Market Surf Report. Riding shotgun in the cabana is Gus the wonder dog, wearing his little Fed day necktie. Gus, give the lineup a big hello! [BARK] Alright, let's check the swell. It's a choppy dawn patrol out there. As of about four thirty A M Central, S and P five hundred futures were down about six tenths of a percent. Nasdaq one hundred futures were down about one point one percent. Dow futures were off almost half a percent. The ten year Treasury yield is sitting right around five percent. The dollar is flat, near a twenty one month high. Crude oil is steady near eighty two dollars. Gold is up a touch near thirty eight hundred. Bitcoin is up almost two percent, near forty eight thousand three hundred. And the fear gauge, the V I X, is up to about twenty two and a half. Overseas, Tokyo and Seoul slid more than one percent on chip stocks, and Europe is lower. Now the wind and weather. Today is Fed day, the big one. At one P M Central, the Federal Reserve is expected to raise rates by a quarter point, to a range of four to four and a quarter percent. That hike is about ninety five percent priced in. So the real wave is the new dot plot, and Chair Kevin Warsh's press conference at one thirty. If the Fed signals more hikes next year, that could get gnarly. Before that, existing home sales hit at nine A M Central. On the tide chart, Synopsys posted record revenue and beat estimates, and the stock is up about seven percent. AeroVironment is the Kahuna of the morning, up nearly fifteen percent on strong sales and a record backlog. Now that is how you hang ten. That calls for a treat, Gus! Here you go, buddy! [SNACK] Not everybody caught a wave, though. Lululemon cut its outlook and is quitting footwear, and it's down about nine percent. GameStop missed on revenue and is down about five percent. In the lineup, chipmakers are taking a pounding. Micron, A M D and Broadcom are each down about two percent or more, and Nvidia is slipping about one percent ahead of a delayed quarterly filing due today. Beach talk: Tesla and SpaceX called off their merger talks over price, and cloud startup Nscale dropped its deal for Anyscale. Sets to watch: the Fed at one P M Central, chip stocks, and Broadcom and Adobe after the close. Stay patient, Soul Surfers. Want my call on a particular wave? Type any stock, E T F, or futures contract into the Check a Wave box on the page, and Surf Daddy will call it for you. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
+ "script_source": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Wednesday, December ninth, twenty twenty-six, and this is your Sunset Session, the full wrap of today's market. The sun is sliding into the water, the last set is rolling in, and boy, it was a Fed day. Gus the wonder dog sat on the deck all afternoon with his ears up, waiting on the Fed like it was the mailman. Say good evening, Gus! [BARK] Here's the final set. The S and P five hundred closed at seven thousand two hundred fifty-eight, up just one hundredth of a percent. Basically flat. The Nasdaq rose sixteen hundredths of a percent to twenty-four thousand sixty-three. The Dow slipped one hundredth of a percent to fifty thousand seven hundred thirty-five. Small caps did better, with the Russell two thousand up about seven tenths of a percent. And the ride was gnarly. Stocks dropped after the Fed decision at one P M Central, and the Dow was down almost one percent. Then buyers paddled back out in the final hour and brought it all home near even. Chip stocks led the lineup, up more than three percent as a group. Industrials and materials gained more than one percent. Communication services and consumer stocks lagged. Now the wind and weather. The Fed raised rates a quarter point, to a range of four to four and a quarter percent. The vote was twelve to nothing. That's the second hike this year. The surprise was the forecast. Officials now see two more hikes next year, and they don't expect inflation back on target until twenty twenty-eight. Chair Kevin Warsh said the Fed will deliver price stability, and that it acts independently. Bond surfers took it calmly. The ten-year Treasury yield fell about seven basis points, to around four point nine four percent. Existing home sales dropped more than six percent in November, missing forecasts. Gold jumped almost two percent to about three thousand eight hundred sixty-five dollars. Bitcoin climbed six percent, back above fifty thousand dollars. Crude oil was flat near eighty-two dollars, and the fear gauge, the VIX, eased almost six percent. Over in the lineup, Micron was the big Kahuna. A limit on its stock buybacks expired, and the stock hung ten, up eleven percent. Gus, that's worth a biscuit! Here you go, buddy! [SNACK] Chewy jumped about twenty-eight percent on strong sales. Fitting for a pet store, right Gus? AeroVironment soared thirty-four percent on record revenue. Coinbase rose about nine percent with bitcoin. On the wipeout side, Microsoft fell four percent, Salesforce lost almost five, and Petco sank twenty-four percent after cutting its outlook. On the tide chart tonight, Broadcom beat on sales and profit, with A I chip revenue more than tripling. The stock rose about three percent after hours. Stoked crowd there. Adobe beat too, but next year's sales outlook came up short, and shares fell almost six percent late. Nvidia also filed its delayed quarterly report before the deadline. Beach talk: Samsung is buying data center cooling company Modexus for about fourteen and a half billion dollars. Spotify is cutting about four hundred jobs. And Rivian showed off a robotaxi built for Uber. Now tomorrow's forecast. The big swell is the November consumer price report at seven thirty A M Central, along with weekly jobless claims. Ciena reports before the open, and Costco reports after the close. Wax your board, soul surfers, and catch the Dawn Patrol in the morning. And hey, want me to call a wave for you? Look up any stock, E T F or futures contract in the Check a Wave box on the page, and Surf Daddy will tell you how it's breaking. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
  "audio": "report.mp3",
  "captions": [
   {
@@ -195,247 +200,337 @@
   },
   {
    "start": 11.57,
-   "end": 17.69,
-   "text": "It's Wednesday, December ninth, twenty twenty-six, and this is your Market Surf Report.",
+   "end": 19.55,
+   "text": "It's Wednesday, December ninth, twenty twenty-six, and this is your Sunset Session, the full wrap of today's market.",
    "speaker": "surf"
   },
   {
-   "start": 17.97,
-   "end": 24.31,
-   "text": "Riding shotgun in the cabana is Gus the wonder dog, wearing his little Fed day necktie.",
+   "start": 19.83,
+   "end": 26.21,
+   "text": "The sun is sliding into the water, the last set is rolling in, and boy, it was a Fed day.",
    "speaker": "surf"
   },
   {
-   "start": 24.59,
-   "end": 26.93,
-   "text": "Gus, give the lineup a big hello!",
+   "start": 26.49,
+   "end": 33.87,
+   "text": "Gus the wonder dog sat on the deck all afternoon with his ears up, waiting on the Fed like it was the mailman.",
    "speaker": "surf"
   },
   {
-   "start": 27.21,
-   "end": 27.76,
+   "start": 34.15,
+   "end": 35.81,
+   "text": "Say good evening, Gus!",
+   "speaker": "surf"
+  },
+  {
+   "start": 36.09,
+   "end": 36.64,
    "text": "Woof! Woof!",
    "speaker": "gus"
   },
   {
-   "start": 28.04,
-   "end": 30.09,
-   "text": "Alright, let's check the swell.",
+   "start": 36.92,
+   "end": 38.63,
+   "text": "Here's the final set.",
    "speaker": "surf"
   },
   {
-   "start": 30.37,
-   "end": 33.12,
-   "text": "It's a choppy dawn patrol out there.",
+   "start": 38.91,
+   "end": 46.69,
+   "text": "The S and P five hundred closed at seven thousand two hundred fifty-eight, up just one hundredth of a percent.",
    "speaker": "surf"
   },
   {
-   "start": 33.4,
-   "end": 41.66,
-   "text": "As of about four thirty A M Central, S and P five hundred futures were down about six tenths of a percent.",
+   "start": 46.97,
+   "end": 48.4,
+   "text": "Basically flat.",
    "speaker": "surf"
   },
   {
-   "start": 41.94,
-   "end": 46.72,
-   "text": "Nasdaq one hundred futures were down about one point one percent.",
+   "start": 48.68,
+   "end": 54.46,
+   "text": "The Nasdaq rose sixteen hundredths of a percent to twenty-four thousand sixty-three.",
    "speaker": "surf"
   },
   {
-   "start": 47.0,
-   "end": 49.88,
-   "text": "Dow futures were off almost half a percent.",
+   "start": 54.74,
+   "end": 60.42,
+   "text": "The Dow slipped one hundredth of a percent to fifty thousand seven hundred thirty-five.",
    "speaker": "surf"
   },
   {
-   "start": 50.16,
-   "end": 54.32,
-   "text": "The ten year Treasury yield is sitting right around five percent.",
+   "start": 60.7,
+   "end": 66.52,
+   "text": "Small caps did better, with the Russell two thousand up about seven tenths of a percent.",
    "speaker": "surf"
   },
   {
-   "start": 54.6,
-   "end": 57.8,
-   "text": "The dollar is flat, near a twenty one month high.",
+   "start": 66.8,
+   "end": 68.68,
+   "text": "And the ride was gnarly.",
    "speaker": "surf"
   },
   {
-   "start": 58.08,
-   "end": 60.72,
-   "text": "Crude oil is steady near eighty two dollars.",
+   "start": 68.96,
+   "end": 76.11,
+   "text": "Stocks dropped after the Fed decision at one P M Central, and the Dow was down almost one percent.",
    "speaker": "surf"
   },
   {
-   "start": 61.0,
-   "end": 64.08,
-   "text": "Gold is up a touch near thirty eight hundred.",
+   "start": 76.39,
+   "end": 81.91,
+   "text": "Then buyers paddled back out in the final hour and brought it all home near even.",
    "speaker": "surf"
   },
   {
-   "start": 64.36,
-   "end": 69.28,
-   "text": "Bitcoin is up almost two percent, near forty eight thousand three hundred.",
+   "start": 82.19,
+   "end": 86.48,
+   "text": "Chip stocks led the lineup, up more than three percent as a group.",
    "speaker": "surf"
   },
   {
-   "start": 69.56,
-   "end": 74.38,
-   "text": "And the fear gauge, the V I X, is up to about twenty two and a half.",
+   "start": 86.76,
+   "end": 90.6,
+   "text": "Industrials and materials gained more than one percent.",
    "speaker": "surf"
   },
   {
-   "start": 74.66,
-   "end": 81.32,
-   "text": "Overseas, Tokyo and Seoul slid more than one percent on chip stocks, and Europe is lower.",
+   "start": 90.88,
+   "end": 94.74,
+   "text": "Communication services and consumer stocks lagged.",
    "speaker": "surf"
   },
   {
-   "start": 81.6,
-   "end": 83.37,
+   "start": 95.02,
+   "end": 96.79,
    "text": "Now the wind and weather.",
    "speaker": "surf"
   },
   {
-   "start": 83.65,
-   "end": 86.08,
-   "text": "Today is Fed day, the big one.",
+   "start": 97.07,
+   "end": 102.75,
+   "text": "The Fed raised rates a quarter point, to a range of four to four and a quarter percent.",
    "speaker": "surf"
   },
   {
-   "start": 86.36,
-   "end": 96.18,
-   "text": "At one P M Central, the Federal Reserve is expected to raise rates by a quarter point, to a range of four to four and a quarter percent.",
+   "start": 103.03,
+   "end": 105.01,
+   "text": "The vote was twelve to nothing.",
    "speaker": "surf"
   },
   {
-   "start": 96.46,
-   "end": 99.96,
-   "text": "That hike is about ninety five percent priced in.",
+   "start": 105.29,
+   "end": 107.23,
+   "text": "That's the second hike this year.",
    "speaker": "surf"
   },
   {
-   "start": 100.24,
-   "end": 106.74,
-   "text": "So the real wave is the new dot plot, and Chair Kevin Warsh's press conference at one thirty.",
+   "start": 107.51,
+   "end": 109.69,
+   "text": "The surprise was the forecast.",
    "speaker": "surf"
   },
   {
-   "start": 107.02,
-   "end": 111.05,
-   "text": "If the Fed signals more hikes next year, that could get gnarly.",
+   "start": 109.97,
+   "end": 117.5,
+   "text": "Officials now see two more hikes next year, and they don't expect inflation back on target until twenty twenty-eight.",
    "speaker": "surf"
   },
   {
-   "start": 111.33,
-   "end": 115.49,
-   "text": "Before that, existing home sales hit at nine A M Central.",
+   "start": 117.78,
+   "end": 124.07,
+   "text": "Chair Kevin Warsh said the Fed will deliver price stability, and that it acts independently.",
    "speaker": "surf"
   },
   {
-   "start": 115.77,
-   "end": 123.77,
-   "text": "On the tide chart, Synopsys posted record revenue and beat estimates, and the stock is up about seven percent.",
+   "start": 124.35,
+   "end": 126.4,
+   "text": "Bond surfers took it calmly.",
    "speaker": "surf"
   },
   {
-   "start": 124.05,
-   "end": 132.08,
-   "text": "AeroVironment is the Kahuna of the morning, up nearly fifteen percent on strong sales and a record backlog.",
+   "start": 126.68,
+   "end": 133.44,
+   "text": "The ten-year Treasury yield fell about seven basis points, to around four point nine four percent.",
    "speaker": "surf"
   },
   {
-   "start": 132.36,
-   "end": 134.45,
-   "text": "Now that is how you hang ten.",
+   "start": 133.72,
+   "end": 139.27,
+   "text": "Existing home sales dropped more than six percent in November, missing forecasts.",
    "speaker": "surf"
   },
   {
-   "start": 134.73,
-   "end": 136.67,
-   "text": "That calls for a treat, Gus!",
+   "start": 139.55,
+   "end": 145.18,
+   "text": "Gold jumped almost two percent to about three thousand eight hundred sixty-five dollars.",
    "speaker": "surf"
   },
   {
-   "start": 136.95,
-   "end": 138.4,
+   "start": 145.46,
+   "end": 149.94,
+   "text": "Bitcoin climbed six percent, back above fifty thousand dollars.",
+   "speaker": "surf"
+  },
+  {
+   "start": 150.22,
+   "end": 157.26,
+   "text": "Crude oil was flat near eighty-two dollars, and the fear gauge, the VIX, eased almost six percent.",
+   "speaker": "surf"
+  },
+  {
+   "start": 157.54,
+   "end": 161.04,
+   "text": "Over in the lineup, Micron was the big Kahuna.",
+   "speaker": "surf"
+  },
+  {
+   "start": 161.32,
+   "end": 167.25,
+   "text": "A limit on its stock buybacks expired, and the stock hung ten, up eleven percent.",
+   "speaker": "surf"
+  },
+  {
+   "start": 167.53,
+   "end": 169.28,
+   "text": "Gus, that's worth a biscuit!",
+   "speaker": "surf"
+  },
+  {
+   "start": 169.56,
+   "end": 171.01,
    "text": "Here you go, buddy!",
    "speaker": "surf"
   },
   {
-   "start": 138.68,
-   "end": 140.65,
+   "start": 171.29,
+   "end": 173.26,
    "text": "Woof! Crunch, crunch, crunch.",
    "speaker": "snack"
   },
   {
-   "start": 140.93,
-   "end": 143.25,
-   "text": "Not everybody caught a wave, though.",
+   "start": 173.54,
+   "end": 177.0,
+   "text": "Chewy jumped about twenty-eight percent on strong sales.",
    "speaker": "surf"
   },
   {
-   "start": 143.53,
-   "end": 149.12,
-   "text": "Lululemon cut its outlook and is quitting footwear, and it's down about nine percent.",
+   "start": 177.28,
+   "end": 179.75,
+   "text": "Fitting for a pet store, right Gus?",
    "speaker": "surf"
   },
   {
-   "start": 149.4,
-   "end": 153.8,
-   "text": "GameStop missed on revenue and is down about five percent.",
+   "start": 180.03,
+   "end": 184.17,
+   "text": "AeroVironment soared thirty-four percent on record revenue.",
    "speaker": "surf"
   },
   {
-   "start": 154.08,
-   "end": 157.32,
-   "text": "In the lineup, chipmakers are taking a pounding.",
+   "start": 184.45,
+   "end": 187.65,
+   "text": "Coinbase rose about nine percent with bitcoin.",
    "speaker": "surf"
   },
   {
-   "start": 157.6,
-   "end": 169.01,
-   "text": "Micron, A M D and Broadcom are each down about two percent or more, and Nvidia is slipping about one percent ahead of a delayed quarterly filing due today.",
+   "start": 187.93,
+   "end": 198.58,
+   "text": "On the wipeout side, Microsoft fell four percent, Salesforce lost almost five, and Petco sank twenty-four percent after cutting its outlook.",
    "speaker": "surf"
   },
   {
-   "start": 169.29,
-   "end": 178.77,
-   "text": "Beach talk: Tesla and SpaceX called off their merger talks over price, and cloud startup Nscale dropped its deal for Anyscale.",
+   "start": 198.86,
+   "end": 206.26,
+   "text": "On the tide chart tonight, Broadcom beat on sales and profit, with A I chip revenue more than tripling.",
    "speaker": "surf"
   },
   {
-   "start": 179.05,
-   "end": 186.34,
-   "text": "Sets to watch: the Fed at one P M Central, chip stocks, and Broadcom and Adobe after the close.",
+   "start": 206.54,
+   "end": 209.59,
+   "text": "The stock rose about three percent after hours.",
    "speaker": "surf"
   },
   {
-   "start": 186.62,
-   "end": 188.78,
-   "text": "Stay patient, Soul Surfers.",
+   "start": 209.87,
+   "end": 211.32,
+   "text": "Stoked crowd there.",
    "speaker": "surf"
   },
   {
-   "start": 189.06,
-   "end": 191.66,
-   "text": "Want my call on a particular wave?",
+   "start": 211.6,
+   "end": 219.02,
+   "text": "Adobe beat too, but next year's sales outlook came up short, and shares fell almost six percent late.",
    "speaker": "surf"
   },
   {
-   "start": 191.94,
-   "end": 201.47,
-   "text": "Type any stock, E T F, or futures contract into the Check a Wave box on the page, and Surf Daddy will call it for you.",
+   "start": 219.3,
+   "end": 224.34,
+   "text": "Nvidia also filed its delayed quarterly report before the deadline.",
    "speaker": "surf"
   },
   {
-   "start": 201.75,
-   "end": 204.36,
+   "start": 224.62,
+   "end": 232.81,
+   "text": "Beach talk: Samsung is buying data center cooling company Modexus for about fourteen and a half billion dollars.",
+   "speaker": "surf"
+  },
+  {
+   "start": 233.09,
+   "end": 236.25,
+   "text": "Spotify is cutting about four hundred jobs.",
+   "speaker": "surf"
+  },
+  {
+   "start": 236.53,
+   "end": 239.92,
+   "text": "And Rivian showed off a robotaxi built for Uber.",
+   "speaker": "surf"
+  },
+  {
+   "start": 240.2,
+   "end": 242.23,
+   "text": "Now tomorrow's forecast.",
+   "speaker": "surf"
+  },
+  {
+   "start": 242.51,
+   "end": 250.81,
+   "text": "The big swell is the November consumer price report at seven thirty A M Central, along with weekly jobless claims.",
+   "speaker": "surf"
+  },
+  {
+   "start": 251.09,
+   "end": 255.91,
+   "text": "Ciena reports before the open, and Costco reports after the close.",
+   "speaker": "surf"
+  },
+  {
+   "start": 256.19,
+   "end": 261.11,
+   "text": "Wax your board, soul surfers, and catch the Dawn Patrol in the morning.",
+   "speaker": "surf"
+  },
+  {
+   "start": 261.39,
+   "end": 264.0,
+   "text": "And hey, want me to call a wave for you?",
+   "speaker": "surf"
+  },
+  {
+   "start": 264.28,
+   "end": 274.5,
+   "text": "Look up any stock, E T F or futures contract in the Check a Wave box on the page, and Surf Daddy will tell you how it's breaking.",
+   "speaker": "surf"
+  },
+  {
+   "start": 274.78,
+   "end": 277.38,
    "text": "This is information, not advice.",
    "speaker": "surf"
   },
   {
-   "start": 204.64,
-   "end": 209.84,
+   "start": 277.66,
+   "end": 282.86,
    "text": "This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
    "speaker": "surf"
   }
