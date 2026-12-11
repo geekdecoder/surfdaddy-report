@@ -1,118 +1,118 @@
 {
  "date": "2026-12-11",
- "title": "Market Surf Report",
- "edition": "Dawn Patrol Edition",
+ "slot": "evening",
+ "title": "Sunset Session",
+ "edition": "Sunset Session",
  "is_sample": false,
- "updated": "Dec 11, 5:50 AM CT",
+ "updated": "Dec 11, 5:15 PM CT",
  "conditions": {
-  "rating": "Poor",
-  "headline": "Wipeout Hangover: Futures Paddle Back to Flat After a Gnarly Thursday",
-  "summary": "Stocks are coming off their worst day since early November on AI-funding worries, sticky inflation and a Fed that is hiking again. Futures fell overnight but had climbed back to about flat by early morning, with a government funding deadline at midnight Eastern tonight."
+  "rating": "Fair",
+  "headline": "Chips Catch a Wave as Oil Wipes Out",
+  "summary": "Chip stocks bounced hard and lifted the Nasdaq over 1%, while a 6% slide in crude dragged energy and left the Dow slightly lower. All four major indexes still finished the week down after the Fed's rate hike."
  },
  "tape": [
   {
-   "label": "S&P fut",
-   "value": "0.0%",
-   "dir": "flat"
-  },
-  {
-   "label": "Nasdaq fut",
-   "value": "+0.1%",
+   "label": "S&P 500",
+   "value": "+0.3%",
    "dir": "up"
   },
   {
-   "label": "Dow fut",
-   "value": "0.0%",
-   "dir": "flat"
+   "label": "Nasdaq",
+   "value": "+1.1%",
+   "dir": "up"
   },
   {
-   "label": "Russell fut",
-   "value": "-0.7%",
+   "label": "Dow",
+   "value": "-0.3%",
+   "dir": "down"
+  },
+  {
+   "label": "Russell 2000",
+   "value": "-0.3%",
    "dir": "down"
   },
   {
    "label": "10-yr",
-   "value": "4.89%",
+   "value": "4.88%",
    "dir": "down"
   },
   {
    "label": "Dollar",
-   "value": "105.0",
+   "value": "~105",
    "dir": "down"
   },
   {
    "label": "Crude",
-   "value": "$77.95",
+   "value": "-5.8%",
    "dir": "down"
   },
   {
    "label": "Gold",
-   "value": "$3,730",
+   "value": "+0.1%",
    "dir": "up"
   },
   {
    "label": "Bitcoin",
-   "value": "$46,900",
+   "value": "-0.3%",
    "dir": "down"
   },
   {
    "label": "VIX",
-   "value": "27.3",
-   "dir": "up"
+   "value": "-11%",
+   "dir": "down"
   }
  ],
  "sections": [
   {
-   "id": "swell",
-   "surf": "The Swell",
-   "title": "Futures & Overnight",
+   "id": "close",
+   "surf": "The Final Set",
+   "title": "Closing Bell",
    "items": [
-    "Thursday was rough: the Dow fell about 1,590 points (-3.1%), the S&P 500 lost 2.9% and the Nasdaq Composite about 3%, with roughly 95% of S&P members lower.",
-    "Futures slid about 0.5% to 1% overnight, then recovered to roughly flat by about 5:15 AM CT; Nasdaq-100 futures were up about 0.1% in early quotes. The Russell figure (-0.7%) is from an earlier, thinner quote.",
-    "The 10-year Treasury yield eased about 4 basis points to near 4.89%; the 2-year is near 4.71%.",
-    "WTI crude dropped nearly 5% to about $78 and Brent to about $86 on hopes of easing tension in the Iran conflict, after a House vote to limit US military involvement.",
-    "Gold rose about 1% to near $3,730, bitcoin slipped about 2% to near $46,900, and the VIX sits around 27, its highest in a week.",
-    "Asia: South Korea's Kospi fell about 5%, Taiwan about 5% and Japan's Nikkei about 3.6%, led by chipmakers such as SK Hynix and Samsung.",
-    "Europe: the Stoxx 600 opened down about 1.5%, with Germany's DAX lower and chip stocks under pressure."
+    "The S&P 500 rose 0.28% to 7,066 and the Nasdaq Composite gained 1.09% to 23,588.",
+    "The Dow slipped 0.31% to 48,994 and the Russell 2000 fell 0.26% to 2,646.",
+    "Chip stocks led a rebound after Thursday's selloff, with the Philadelphia semiconductor index up 4.2%.",
+    "Energy was the worst sector, down about 4.8% as crude tumbled; utilities fell about 2.5%.",
+    "Tech, communications and industrials led the gainers; the S&P gave back about half its early gains late in the day.",
+    "For the week, the S&P 500 fell 3.2%, the Nasdaq 2.5%, the Dow 3.5% and the Russell 2000 4.6%."
    ]
   },
   {
    "id": "wind",
    "surf": "Wind & Weather",
-   "title": "Macro & Economic Calendar",
+   "title": "Macro & Fed",
    "items": [
-    "No major US economic reports are scheduled today.",
-    "Fed speakers: Chicago Fed President Austan Goolsbee at 8:40 AM CT, Governor Christopher Waller at 1:00 PM CT and Governor Lisa Cook testifies at 1:15 PM CT. The Baker Hughes rig count is due around noon CT.",
-    "The Fed raised rates a quarter point on Wednesday and projected two more hikes in 2027; futures markets price about a 71% chance of another hike in January.",
-    "November CPI was down 0.1% for the month but up 3.7% from a year ago; core inflation was 2.9%, a five-month high.",
-    "Government funding expires at midnight Eastern tonight (11 PM CT). The House passed a stopgap through March 19; the Senate has not acted, so a brief shutdown is possible."
-   ]
-  },
-  {
-   "id": "tide",
-   "surf": "Tide Chart",
-   "title": "Earnings",
-   "items": [
-    "Costco beat estimates with $5.66 a share on $75.8 billion in revenue; shares are up slightly, about 0.3%, before the bell.",
-    "RH missed estimates with a quarterly loss and cut its full-year sales outlook; shares are down about 12%.",
-    "Planet Labs beat on the quarter but guided fourth-quarter sales below estimates; shares are down about 16%.",
-    "Stitch Fix beat estimates and guided next-quarter sales above forecasts; shares are up about 12%.",
-    "National Beverage posted mixed results and is down about 6.5%; Quanex Building Products beat and is up about 5%.",
-    "No notable companies report after today's close. Next week brings Oracle on Monday, then Micron, Accenture, Nike and Cintas on Thursday."
+    "There were no major US economic reports today; markets kept digesting Wednesday's quarter-point Fed rate hike.",
+    "Fed Governor Waller said he backed the quarter-point hike and called the new projections a strongly hawkish signal, with two to three more hikes penciled in for 2027.",
+    "Chicago Fed President Goolsbee said progress on inflation has stalled, and Governor Cook flagged AI as the top risk in the Fed's financial stability report.",
+    "WTI crude settled at $77.20, down about 6%, its lowest since August, on hopes of easing Middle East tensions.",
+    "The 10-year Treasury yield eased to about 4.88% from 4.93%, the VIX fell to about 23, and gold held near $3,750."
    ]
   },
   {
    "id": "lineup",
    "surf": "The Lineup",
-   "title": "Stocks in the News",
+   "title": "Biggest Movers",
    "items": [
-    "GME (GameStop): -14% — filed to sell up to 600 million shares, which could help fund a non-binding proposal to buy eBay.",
-    "PL (Planet Labs): -16% — fourth-quarter sales guidance came in below estimates.",
-    "RH (RH): -12% — quarterly miss and a lower full-year sales forecast.",
-    "SFIX (Stitch Fix): +12% — beat estimates and raised its near-term sales view.",
-    "PFG (Principal Financial): -6.6% — an ongoing cyber outage has affected 401(k) accounts since Dec. 2.",
-    "OPTU (Optimum Communications): -23% — reports say it may file for Chapter 11 as soon as next week.",
-    "MU (Micron): +2% — chip stocks try to bounce after Thursday's sell-off; Nvidia is mixed after falling about 5.5% Thursday."
+    "AVGO (Broadcom): +8.7% — an upbeat AI chip outlook revived confidence in semiconductors.",
+    "UAL (United Airlines): +10.8% — airlines rallied as falling oil promised cheaper jet fuel.",
+    "MU (Micron): +6.6% — joined the broad chip rebound.",
+    "NVDA (Nvidia): +1.6% — rose with the chip group but lagged its peers.",
+    "DELL (Dell Technologies): -8.9% — fell on reports of supply-chain changes.",
+    "CVX (Chevron) and XOM (Exxon Mobil): -5.5% and -5.3% — energy stocks sank with crude.",
+    "GME (GameStop): -17.6% — filed to sell up to 600 million new shares, partly to help fund its proposed eBay deal.",
+    "PFG (Principal Financial): about -8% — systems were still offline after suspicious activity on its network."
+   ]
+  },
+  {
+   "id": "tide",
+   "surf": "Tide Chart",
+   "title": "Earnings Today & Tonight",
+   "items": [
+    "Broadcom, which reported Thursday evening with AI chip revenue surging, closed up 8.7%.",
+    "RH fell 22.7% after third-quarter revenue missed its guidance midpoint and it corrected a margin forecast.",
+    "Stitch Fix soared 55% after revenue and profit topped its own targets despite a sales decline.",
+    "National Beverage fell 11% as aluminum costs squeezed margins, and Johnson Outdoors dropped 28% on a steep sales decline.",
+    "Only a couple of small companies were scheduled to report after today's close, with no major results."
    ]
   },
   {
@@ -120,60 +120,70 @@
    "surf": "Beach Talk",
    "title": "Business News",
    "items": [
-    "AI funding worries are spreading: Nscale paused a West Virginia data center campus meant to serve Anthropic while it seeks financing, and Bloomberg reports Texas has delayed 18 AI data center projects.",
-    "Regulators approved an overhaul of the Basel III endgame bank capital rules, effective January 2028, which would cut required bank capital by about $82 billion; the KBW bank index entered a bear market Thursday.",
-    "The US-China trade truce was extended ahead of a planned Trump-Xi meeting next week.",
-    "The FDIC finalized a rule for stablecoins.",
-    "Oil is falling on hopes of de-escalation in the Middle East, which helps ease some of the inflation worries."
+    "Oil had its biggest one-day drop in weeks as traders bet on easing Middle East tensions, a boost for airlines and a hit for producers.",
+    "GameStop's share sale plan keeps its pursuit of eBay in the headlines after eBay earlier rejected its buyout offer.",
+    "Principal Financial's systems stayed offline for days after suspicious activity, locking some 401(k) savers out of their accounts.",
+    "Investors are starting to separate companies that sell AI infrastructure from those spending heavily to build it.",
+    "Huntington Bancshares shares fell about 4.5% after a reported cyberattack."
    ]
   },
   {
-   "id": "watch",
-   "surf": "Sets to Watch",
-   "title": "What to Watch Today",
+   "id": "tomorrow",
+   "surf": "Tomorrow's Forecast",
+   "title": "On Deck",
    "items": [
-    "Whether futures' overnight recovery holds at the 8:30 AM CT open after Thursday's 3% drop; the VIX near 27 signals more big swings.",
-    "Fed speakers through the day, with Goolsbee at 8:40 AM CT and Waller at 1:00 PM CT, for hints on more hikes.",
-    "The Senate and the midnight Eastern funding deadline: any shutdown headlines could move markets late in the day."
+    "The weekend is here; the next session is Monday, December 14, with no major US economic reports scheduled.",
+    "Oracle is on the earnings calendar for Monday.",
+    "Tuesday at 7:30 AM CT: November producer prices (PPI).",
+    "Wednesday at 7:30 AM CT: November retail sales, then industrial production at 8:15 AM CT and the flash PMI at 8:45 AM CT.",
+    "Friday, December 18, at 9:00 AM CT: final University of Michigan sentiment and inflation expectations."
    ]
   }
  ],
- "script": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Friday, December eleventh, twenty twenty-six, and this is your Market Surf Report. Riding shotgun in the cabana, still shaking the sand off his paws, is my co-anchor Gus the wonder dog. Give the dawn patrol a big hello, Gus! Alright, let's check the swell. Thursday was one gnarly wipeout. The Dow dropped about fifteen hundred ninety points, or three point one percent. The S and P five hundred fell two point nine percent, and the Nasdaq lost about three percent. Futures slid overnight, but by early this morning they had paddled back to about flat. Those early quotes can be thin, so stay loose on your board. The ten year Treasury yield eased about four basis points to near four point eight nine percent. Crude oil fell nearly five percent to about seventy eight dollars on hopes of calmer waters in the Middle East. Gold is up about one percent, bitcoin is down about two percent, and the VIX fear gauge sits near twenty seven. Overseas, South Korea and Taiwan fell about five percent, Japan about three and a half, and Europe opened lower. Now the wind and weather. No big economic reports today. The Fed raised rates on Wednesday and sketched two more hikes next year. November inflation came in at three point seven percent from a year ago. Fed speakers include Austan Goolsbee at eight forty A M Central and Christopher Waller at one P M Central. And government funding runs out at eleven P M Central tonight unless the Senate acts. Over on the tide chart, Costco beat estimates and is up a touch. R H missed and cut its forecast, down about twelve percent. Planet Labs is down about sixteen percent on soft guidance. But Stitch Fix caught a clean wave, up about twelve percent after beating estimates and raising its outlook. Stoked for them. That calls for a treat, Gus! Here you go, buddy! In the lineup, GameStop is down about fourteen percent after filing to sell up to six hundred million shares, possibly to help fund a bid for eBay. Principal Financial is down about six and a half percent on a cyber outage hitting retirement accounts. On the beach, the worry is who pays for all these A I data centers. Nscale paused a West Virginia campus, and Texas has delayed eighteen projects. Bank rules got eased, and the U S China trade truce was extended. Sets to watch: whether this flat open holds after a kook of a Thursday, the Fed speakers, and the shutdown deadline tonight. Soul surfers, no need to drop in on every wave when it's this choppy. Want my call on a ride? Look up any stock, E T F or futures contract in the Check a Wave box on the page, and Surf Daddy will call it for you. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
+ "script": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Friday, December eleventh, twenty twenty-six, and this is your Sunset Session, the full wrap of today's market. The sun is dropping into the water, the last set of the week is rolling in, and it's time to talk about how the day went. Gus the wonder dog spent the whole afternoon guarding my surfboard from the seagulls. Give the crew a good evening woof, Gus! Alright, the final set. The S and P five hundred rose about three tenths of a percent to seven thousand sixty six. The Nasdaq gained about one point one percent to twenty three thousand five hundred eighty eight. The Dow slipped about three tenths of a percent to forty eight thousand nine hundred ninety four. And the Russell two thousand dipped about a quarter of a percent. So conditions were fair, with a mixed lineup. Chip stocks bounced hard after Thursday's wipeout, and the semiconductor index jumped more than four percent. Energy was the weak spot, down almost five percent as oil slid. Even with today's bounce, all four big indexes finished the week lower. Now the wind and weather. There was no big economic report today. Traders kept chewing on Wednesday's quarter point rate hike from the Fed. Fed Governor Waller said he backed that hike, and he liked the hawkish signal of two to three more hikes penciled in for next year. Chicago Fed President Goolsbee said progress on inflation has stalled. Crude oil fell about six percent to seventy seven dollars and twenty cents, on hopes of calmer waters in the Middle East. The ten year Treasury yield eased to about four point eight eight percent, down about five basis points. Gold held near three thousand seven hundred fifty dollars, bitcoin hovered near forty six thousand eight hundred, and the VIX fear gauge dropped about eleven percent. Now the lineup. Broadcom was the big Kahuna today. Its upbeat AI chip outlook sent the stock up nearly nine percent. Gus, that's a ride worth a biscuit! Here you go, buddy! Micron climbed almost seven percent, and Nvidia added about one and a half percent. United Airlines soared almost eleven percent, since cheaper oil means cheaper jet fuel. On the flip side, Chevron and Exxon each sank more than five percent with crude. Dell fell almost nine percent on reports of supply chain changes. And GameStop wiped out, down almost eighteen percent, after filing to sell up to six hundred million new shares. Over at the tide chart, RH had a gnarly day, down almost twenty three percent after missing its revenue target. Stitch Fix was stoked, up fifty five percent after beating its own goals. National Beverage fell eleven percent as aluminum costs bit into margins. Beach talk now. Principal Financial dropped about eight percent, with its systems still offline after suspicious activity. Huntington Bancshares slipped after a reported cyberattack. And investors are starting to separate the companies selling AI gear from the ones spending big to build it. Soul surfers know that sorting takes time. Tomorrow's forecast: it's the weekend, so wax that board and rest up. Monday brings no major US reports, and Oracle is on the earnings calendar. Tuesday at seven thirty A M Central we get producer prices, and Wednesday at seven thirty A M Central brings retail sales. Catch the Dawn Patrol on Monday morning. And if you want a read on any stock, E T F or futures contract, type it in the Check a Wave box on the page, and Surf Daddy will call it for you. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
  "sources": [
   {
-   "title": "Yahoo Finance live: Dec 11 futures",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
+   "title": "Motley Fool: Stock Market Today, Dec. 11",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
   },
   {
-   "title": "Benzinga: Stock Market Today Dec 11",
-   "url": "https://www.benzinga.com/markets/equities/26/12/64066206/stock-market-today-dow-jones-sp-500-futures-fall-as-trumps-council-hails-fantastic-november-inflation-numbers-gme-cost-pl-in-focus"
+   "title": "The Company Chronicle: Stocks close mixed",
+   "url": "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026"
   },
   {
-   "title": "Benzinga: 20 stocks moving premarket",
-   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64065820/why-stitch-fix-shares-are-trading-higher-by-around-12-here-are-20-stocks-moving-premarket"
+   "title": "StockTitan: Stock Market Today Live, Dec. 11",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-11-2026"
   },
   {
-   "title": "MLQ: Futures flat after Dow's 1,587-point drop",
-   "url": "https://mlq.ai/news/us-stock-futures-hold-flat-after-the-dows-1587-point-drop/"
+   "title": "CoinDesk: Markets live, Dec. 11",
+   "url": "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000"
   },
   {
-   "title": "Upstox: Futures hint at flat open",
-   "url": "https://upstox.com/news/market-news/us-stocks/cautious-sentiment-on-wall-street-dow-s-and-p-500-nasdaq-futures-hint-at-a-flat-opening-on-dec-11-key-things-to-watch/article-204926/"
+   "title": "TheStreet Pro: Doug's Daily Diary, Dec. 11",
+   "url": "https://pro.thestreet.com/dougs-daily-diary/2026-12-11#fridays-closing-stock-market-numbers-1797025200"
   },
   {
-   "title": "Saxo: Market Quick Take Dec 11",
-   "url": "https://www.home.saxo/content/articles/macro/market-quick-take---nosedive-in-global-risk-sentiment-continues---11-december-2026-11122026"
+   "title": "Investing.com/Reuters: Waller on the Fed hike",
+   "url": "https://investing.com/news/economy-news/feds-waller-says-he-supported-quarterpoint-hike-with-projections-sending-the-right-hawkish-signal-5082601"
   },
   {
-   "title": "Invezz: 5 things before Wall Street opens",
-   "url": "https://invezz.com/news/2026/12/11/us-stock-futures-jump-today-5-things-to-know-before-wall-street-opens/"
+   "title": "FinancialJuice: Week ahead indicators Dec. 14-18",
+   "url": "https://features.financialjuice.com/2026/12/11/week-ahead-economic-indicators-14th-18th-december-us/"
   },
   {
-   "title": "Yahoo News: Shutdown deadline update",
-   "url": "https://www.yahoo.com/news/politics/articles/government-shut-down-friday-latest-145114489.html"
+   "title": "Digrin: Earnings calendar Dec. 14",
+   "url": "https://www.digrin.com/stocks/earnings_calendar/2026-12-14"
+  },
+  {
+   "title": "Earnings Whispers: After the close Dec. 11",
+   "url": "https://www.earningswhispers.com/calendar/20261211/3"
+  },
+  {
+   "title": "BleepingComputer: Principal Financial systems offline",
+   "url": "https://bleepingcomputer.com/news/security/principal-financial-group-hit-by-cyberattack-takes-systems-offline"
   }
  ],
- "script_source": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Friday, December eleventh, twenty twenty-six, and this is your Market Surf Report. Riding shotgun in the cabana, still shaking the sand off his paws, is my co-anchor Gus the wonder dog. Give the dawn patrol a big hello, Gus! [BARK] Alright, let's check the swell. Thursday was one gnarly wipeout. The Dow dropped about fifteen hundred ninety points, or three point one percent. The S and P five hundred fell two point nine percent, and the Nasdaq lost about three percent. Futures slid overnight, but by early this morning they had paddled back to about flat. Those early quotes can be thin, so stay loose on your board. The ten year Treasury yield eased about four basis points to near four point eight nine percent. Crude oil fell nearly five percent to about seventy eight dollars on hopes of calmer waters in the Middle East. Gold is up about one percent, bitcoin is down about two percent, and the VIX fear gauge sits near twenty seven. Overseas, South Korea and Taiwan fell about five percent, Japan about three and a half, and Europe opened lower. Now the wind and weather. No big economic reports today. The Fed raised rates on Wednesday and sketched two more hikes next year. November inflation came in at three point seven percent from a year ago. Fed speakers include Austan Goolsbee at eight forty A M Central and Christopher Waller at one P M Central. And government funding runs out at eleven P M Central tonight unless the Senate acts. Over on the tide chart, Costco beat estimates and is up a touch. R H missed and cut its forecast, down about twelve percent. Planet Labs is down about sixteen percent on soft guidance. But Stitch Fix caught a clean wave, up about twelve percent after beating estimates and raising its outlook. Stoked for them. That calls for a treat, Gus! Here you go, buddy! [SNACK] In the lineup, GameStop is down about fourteen percent after filing to sell up to six hundred million shares, possibly to help fund a bid for eBay. Principal Financial is down about six and a half percent on a cyber outage hitting retirement accounts. On the beach, the worry is who pays for all these A I data centers. Nscale paused a West Virginia campus, and Texas has delayed eighteen projects. Bank rules got eased, and the U S China trade truce was extended. Sets to watch: whether this flat open holds after a kook of a Thursday, the Fed speakers, and the shutdown deadline tonight. Soul surfers, no need to drop in on every wave when it's this choppy. Want my call on a ride? Look up any stock, E T F or futures contract in the Check a Wave box on the page, and Surf Daddy will call it for you. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
+ "script_source": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Friday, December eleventh, twenty twenty-six, and this is your Sunset Session, the full wrap of today's market. The sun is dropping into the water, the last set of the week is rolling in, and it's time to talk about how the day went. Gus the wonder dog spent the whole afternoon guarding my surfboard from the seagulls. Give the crew a good evening woof, Gus! [BARK] Alright, the final set. The S and P five hundred rose about three tenths of a percent to seven thousand sixty six. The Nasdaq gained about one point one percent to twenty three thousand five hundred eighty eight. The Dow slipped about three tenths of a percent to forty eight thousand nine hundred ninety four. And the Russell two thousand dipped about a quarter of a percent. So conditions were fair, with a mixed lineup. Chip stocks bounced hard after Thursday's wipeout, and the semiconductor index jumped more than four percent. Energy was the weak spot, down almost five percent as oil slid. Even with today's bounce, all four big indexes finished the week lower. Now the wind and weather. There was no big economic report today. Traders kept chewing on Wednesday's quarter point rate hike from the Fed. Fed Governor Waller said he backed that hike, and he liked the hawkish signal of two to three more hikes penciled in for next year. Chicago Fed President Goolsbee said progress on inflation has stalled. Crude oil fell about six percent to seventy seven dollars and twenty cents, on hopes of calmer waters in the Middle East. The ten year Treasury yield eased to about four point eight eight percent, down about five basis points. Gold held near three thousand seven hundred fifty dollars, bitcoin hovered near forty six thousand eight hundred, and the VIX fear gauge dropped about eleven percent. Now the lineup. Broadcom was the big Kahuna today. Its upbeat AI chip outlook sent the stock up nearly nine percent. Gus, that's a ride worth a biscuit! Here you go, buddy! [SNACK] Micron climbed almost seven percent, and Nvidia added about one and a half percent. United Airlines soared almost eleven percent, since cheaper oil means cheaper jet fuel. On the flip side, Chevron and Exxon each sank more than five percent with crude. Dell fell almost nine percent on reports of supply chain changes. And GameStop wiped out, down almost eighteen percent, after filing to sell up to six hundred million new shares. Over at the tide chart, RH had a gnarly day, down almost twenty three percent after missing its revenue target. Stitch Fix was stoked, up fifty five percent after beating its own goals. National Beverage fell eleven percent as aluminum costs bit into margins. Beach talk now. Principal Financial dropped about eight percent, with its systems still offline after suspicious activity. Huntington Bancshares slipped after a reported cyberattack. And investors are starting to separate the companies selling AI gear from the ones spending big to build it. Soul surfers know that sorting takes time. Tomorrow's forecast: it's the weekend, so wax that board and rest up. Monday brings no major US reports, and Oracle is on the earnings calendar. Tuesday at seven thirty A M Central we get producer prices, and Wednesday at seven thirty A M Central brings retail sales. Catch the Dawn Patrol on Monday morning. And if you want a read on any stock, E T F or futures contract, type it in the Check a Wave box on the page, and Surf Daddy will call it for you. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
  "audio": "report.mp3",
  "captions": [
   {
@@ -190,235 +200,289 @@
   },
   {
    "start": 11.57,
-   "end": 17.8,
-   "text": "It's Friday, December eleventh, twenty twenty-six, and this is your Market Surf Report.",
+   "end": 19.67,
+   "text": "It's Friday, December eleventh, twenty twenty-six, and this is your Sunset Session, the full wrap of today's market.",
    "speaker": "surf"
   },
   {
-   "start": 18.08,
-   "end": 25.82,
-   "text": "Riding shotgun in the cabana, still shaking the sand off his paws, is my co-anchor Gus the wonder dog.",
+   "start": 19.95,
+   "end": 28.02,
+   "text": "The sun is dropping into the water, the last set of the week is rolling in, and it's time to talk about how the day went.",
    "speaker": "surf"
   },
   {
-   "start": 26.1,
-   "end": 28.83,
-   "text": "Give the dawn patrol a big hello, Gus!",
+   "start": 28.3,
+   "end": 33.93,
+   "text": "Gus the wonder dog spent the whole afternoon guarding my surfboard from the seagulls.",
    "speaker": "surf"
   },
   {
-   "start": 29.11,
-   "end": 29.66,
+   "start": 34.21,
+   "end": 36.6,
+   "text": "Give the crew a good evening woof, Gus!",
+   "speaker": "surf"
+  },
+  {
+   "start": 36.88,
+   "end": 37.43,
    "text": "Woof! Woof!",
    "speaker": "gus"
   },
   {
-   "start": 29.94,
-   "end": 31.99,
-   "text": "Alright, let's check the swell.",
+   "start": 37.71,
+   "end": 39.57,
+   "text": "Alright, the final set.",
    "speaker": "surf"
   },
   {
-   "start": 32.27,
-   "end": 34.53,
-   "text": "Thursday was one gnarly wipeout.",
+   "start": 39.85,
+   "end": 46.97,
+   "text": "The S and P five hundred rose about three tenths of a percent to seven thousand sixty six.",
    "speaker": "surf"
   },
   {
-   "start": 34.81,
-   "end": 40.32,
-   "text": "The Dow dropped about fifteen hundred ninety points, or three point one percent.",
+   "start": 47.25,
+   "end": 53.61,
+   "text": "The Nasdaq gained about one point one percent to twenty three thousand five hundred eighty eight.",
    "speaker": "surf"
   },
   {
-   "start": 40.6,
-   "end": 47.38,
-   "text": "The S and P five hundred fell two point nine percent, and the Nasdaq lost about three percent.",
+   "start": 53.89,
+   "end": 59.9,
+   "text": "The Dow slipped about three tenths of a percent to forty eight thousand nine hundred ninety four.",
    "speaker": "surf"
   },
   {
-   "start": 47.66,
-   "end": 53.57,
-   "text": "Futures slid overnight, but by early this morning they had paddled back to about flat.",
+   "start": 60.18,
+   "end": 64.17,
+   "text": "And the Russell two thousand dipped about a quarter of a percent.",
    "speaker": "surf"
   },
   {
-   "start": 53.85,
-   "end": 57.92,
-   "text": "Those early quotes can be thin, so stay loose on your board.",
+   "start": 64.45,
+   "end": 67.59,
+   "text": "So conditions were fair, with a mixed lineup.",
    "speaker": "surf"
   },
   {
-   "start": 58.2,
-   "end": 64.56,
-   "text": "The ten year Treasury yield eased about four basis points to near four point eight nine percent.",
+   "start": 67.87,
+   "end": 75.34,
+   "text": "Chip stocks bounced hard after Thursday's wipeout, and the semiconductor index jumped more than four percent.",
    "speaker": "surf"
   },
   {
-   "start": 64.84,
-   "end": 72.63,
-   "text": "Crude oil fell nearly five percent to about seventy eight dollars on hopes of calmer waters in the Middle East.",
+   "start": 75.62,
+   "end": 80.46,
+   "text": "Energy was the weak spot, down almost five percent as oil slid.",
    "speaker": "surf"
   },
   {
-   "start": 72.91,
-   "end": 81.48,
-   "text": "Gold is up about one percent, bitcoin is down about two percent, and the VIX fear gauge sits near twenty seven.",
+   "start": 80.74,
+   "end": 85.56,
+   "text": "Even with today's bounce, all four big indexes finished the week lower.",
    "speaker": "surf"
   },
   {
-   "start": 81.76,
-   "end": 90.42,
-   "text": "Overseas, South Korea and Taiwan fell about five percent, Japan about three and a half, and Europe opened lower.",
-   "speaker": "surf"
-  },
-  {
-   "start": 90.7,
-   "end": 92.48,
+   "start": 85.84,
+   "end": 87.61,
    "text": "Now the wind and weather.",
    "speaker": "surf"
   },
   {
-   "start": 92.76,
-   "end": 95.4,
-   "text": "No big economic reports today.",
+   "start": 87.89,
+   "end": 91.05,
+   "text": "There was no big economic report today.",
    "speaker": "surf"
   },
   {
-   "start": 95.68,
-   "end": 100.29,
-   "text": "The Fed raised rates on Wednesday and sketched two more hikes next year.",
+   "start": 91.33,
+   "end": 95.57,
+   "text": "Traders kept chewing on Wednesday's quarter point rate hike from the Fed.",
    "speaker": "surf"
   },
   {
-   "start": 100.57,
-   "end": 105.45,
-   "text": "November inflation came in at three point seven percent from a year ago.",
+   "start": 95.85,
+   "end": 103.81,
+   "text": "Fed Governor Waller said he backed that hike, and he liked the hawkish signal of two to three more hikes penciled in for next year.",
    "speaker": "surf"
   },
   {
-   "start": 105.73,
-   "end": 113.61,
-   "text": "Fed speakers include Austan Goolsbee at eight forty A M Central and Christopher Waller at one P M Central.",
+   "start": 104.09,
+   "end": 109.34,
+   "text": "Chicago Fed President Goolsbee said progress on inflation has stalled.",
    "speaker": "surf"
   },
   {
-   "start": 113.89,
-   "end": 120.07,
-   "text": "And government funding runs out at eleven P M Central tonight unless the Senate acts.",
+   "start": 109.62,
+   "end": 117.68,
+   "text": "Crude oil fell about six percent to seventy seven dollars and twenty cents, on hopes of calmer waters in the Middle East.",
    "speaker": "surf"
   },
   {
-   "start": 120.35,
-   "end": 124.98,
-   "text": "Over on the tide chart, Costco beat estimates and is up a touch.",
+   "start": 117.96,
+   "end": 125.2,
+   "text": "The ten year Treasury yield eased to about four point eight eight percent, down about five basis points.",
    "speaker": "surf"
   },
   {
-   "start": 125.26,
-   "end": 129.72,
-   "text": "R H missed and cut its forecast, down about twelve percent.",
+   "start": 125.48,
+   "end": 137.12,
+   "text": "Gold held near three thousand seven hundred fifty dollars, bitcoin hovered near forty six thousand eight hundred, and the VIX fear gauge dropped about eleven percent.",
    "speaker": "surf"
   },
   {
-   "start": 130.0,
-   "end": 134.14,
-   "text": "Planet Labs is down about sixteen percent on soft guidance.",
+   "start": 137.4,
+   "end": 138.77,
+   "text": "Now the lineup.",
    "speaker": "surf"
   },
   {
-   "start": 134.42,
-   "end": 141.59,
-   "text": "But Stitch Fix caught a clean wave, up about twelve percent after beating estimates and raising its outlook.",
+   "start": 139.05,
+   "end": 141.54,
+   "text": "Broadcom was the big Kahuna today.",
    "speaker": "surf"
   },
   {
-   "start": 141.87,
-   "end": 143.17,
-   "text": "Stoked for them.",
+   "start": 141.82,
+   "end": 146.65,
+   "text": "Its upbeat AI chip outlook sent the stock up nearly nine percent.",
    "speaker": "surf"
   },
   {
-   "start": 143.45,
-   "end": 145.39,
-   "text": "That calls for a treat, Gus!",
+   "start": 146.93,
+   "end": 149.19,
+   "text": "Gus, that's a ride worth a biscuit!",
    "speaker": "surf"
   },
   {
-   "start": 145.67,
-   "end": 147.12,
+   "start": 149.47,
+   "end": 150.92,
    "text": "Here you go, buddy!",
    "speaker": "surf"
   },
   {
-   "start": 147.4,
-   "end": 149.37,
+   "start": 151.2,
+   "end": 153.17,
    "text": "Woof! Crunch, crunch, crunch.",
    "speaker": "snack"
   },
   {
-   "start": 149.65,
-   "end": 160.3,
-   "text": "In the lineup, GameStop is down about fourteen percent after filing to sell up to six hundred million shares, possibly to help fund a bid for eBay.",
+   "start": 153.45,
+   "end": 159.4,
+   "text": "Micron climbed almost seven percent, and Nvidia added about one and a half percent.",
    "speaker": "surf"
   },
   {
-   "start": 160.58,
-   "end": 167.7,
-   "text": "Principal Financial is down about six and a half percent on a cyber outage hitting retirement accounts.",
+   "start": 159.68,
+   "end": 166.14,
+   "text": "United Airlines soared almost eleven percent, since cheaper oil means cheaper jet fuel.",
    "speaker": "surf"
   },
   {
-   "start": 167.98,
-   "end": 172.7,
-   "text": "On the beach, the worry is who pays for all these A I data centers.",
+   "start": 166.42,
+   "end": 171.99,
+   "text": "On the flip side, Chevron and Exxon each sank more than five percent with crude.",
    "speaker": "surf"
   },
   {
-   "start": 172.98,
-   "end": 179.12,
-   "text": "Nscale paused a West Virginia campus, and Texas has delayed eighteen projects.",
+   "start": 172.27,
+   "end": 177.07,
+   "text": "Dell fell almost nine percent on reports of supply chain changes.",
    "speaker": "surf"
   },
   {
-   "start": 179.4,
-   "end": 184.29,
-   "text": "Bank rules got eased, and the U S China trade truce was extended.",
+   "start": 177.35,
+   "end": 185.61,
+   "text": "And GameStop wiped out, down almost eighteen percent, after filing to sell up to six hundred million new shares.",
    "speaker": "surf"
   },
   {
-   "start": 184.57,
-   "end": 193.4,
-   "text": "Sets to watch: whether this flat open holds after a kook of a Thursday, the Fed speakers, and the shutdown deadline tonight.",
+   "start": 185.89,
+   "end": 194.25,
+   "text": "Over at the tide chart, RH had a gnarly day, down almost twenty three percent after missing its revenue target.",
    "speaker": "surf"
   },
   {
-   "start": 193.68,
-   "end": 198.61,
-   "text": "Soul surfers, no need to drop in on every wave when it's this choppy.",
+   "start": 194.53,
+   "end": 199.59,
+   "text": "Stitch Fix was stoked, up fifty five percent after beating its own goals.",
    "speaker": "surf"
   },
   {
-   "start": 198.89,
-   "end": 200.66,
-   "text": "Want my call on a ride?",
+   "start": 199.87,
+   "end": 205.65,
+   "text": "National Beverage fell eleven percent as aluminum costs bit into margins.",
    "speaker": "surf"
   },
   {
-   "start": 200.94,
-   "end": 210.45,
-   "text": "Look up any stock, E T F or futures contract in the Check a Wave box on the page, and Surf Daddy will call it for you.",
+   "start": 205.93,
+   "end": 207.29,
+   "text": "Beach talk now.",
    "speaker": "surf"
   },
   {
-   "start": 210.73,
-   "end": 213.33,
+   "start": 207.57,
+   "end": 214.72,
+   "text": "Principal Financial dropped about eight percent, with its systems still offline after suspicious activity.",
+   "speaker": "surf"
+  },
+  {
+   "start": 215.0,
+   "end": 218.9,
+   "text": "Huntington Bancshares slipped after a reported cyberattack.",
+   "speaker": "surf"
+  },
+  {
+   "start": 219.18,
+   "end": 226.05,
+   "text": "And investors are starting to separate the companies selling AI gear from the ones spending big to build it.",
+   "speaker": "surf"
+  },
+  {
+   "start": 226.33,
+   "end": 229.15,
+   "text": "Soul surfers know that sorting takes time.",
+   "speaker": "surf"
+  },
+  {
+   "start": 229.43,
+   "end": 234.55,
+   "text": "Tomorrow's forecast: it's the weekend, so wax that board and rest up.",
+   "speaker": "surf"
+  },
+  {
+   "start": 234.83,
+   "end": 240.57,
+   "text": "Monday brings no major US reports, and Oracle is on the earnings calendar.",
+   "speaker": "surf"
+  },
+  {
+   "start": 240.85,
+   "end": 250.26,
+   "text": "Tuesday at seven thirty A M Central we get producer prices, and Wednesday at seven thirty A M Central brings retail sales.",
+   "speaker": "surf"
+  },
+  {
+   "start": 250.54,
+   "end": 253.5,
+   "text": "Catch the Dawn Patrol on Monday morning.",
+   "speaker": "surf"
+  },
+  {
+   "start": 253.78,
+   "end": 264.96,
+   "text": "And if you want a read on any stock, E T F or futures contract, type it in the Check a Wave box on the page, and Surf Daddy will call it for you.",
+   "speaker": "surf"
+  },
+  {
+   "start": 265.24,
+   "end": 267.84,
    "text": "This is information, not advice.",
    "speaker": "surf"
   },
   {
-   "start": 213.61,
-   "end": 218.82,
+   "start": 268.12,
+   "end": 273.33,
    "text": "This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
    "speaker": "surf"
   }
