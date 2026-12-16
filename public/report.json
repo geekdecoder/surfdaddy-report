@@ -1,64 +1,64 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-16",
  "title": "Market Surf Report",
- "edition": "Dawn Patrol Edition · Week Ahead",
+ "edition": "Dawn Patrol Edition",
  "is_sample": false,
- "updated": "Dec 14, 5:55 AM CT",
+ "updated": "Dec 16, 5:50 AM CT",
  "conditions": {
   "rating": "Fair",
-  "headline": "Choppy rebound swell after two weeks of wipeouts",
-  "summary": "Dow and S&P futures are modestly higher after back-to-back weekly losses, but the Nasdaq is lagging as AI worries linger. Oil is bouncing, the dollar is near its high for the year, and Oracle reports after the close."
+  "headline": "Chip stocks paddle back out after Tuesday's wipeout",
+  "summary": "Nasdaq futures lead a modest rebound after the Dow erased its 2026 gains on Tuesday. The dollar is at a new high for the year, the VIX is still near 25, and November retail sales land at 7:30 AM CT."
  },
  "tape": [
   {
    "label": "S&P fut",
-   "value": "+0.2%",
+   "value": "+0.5%",
    "dir": "up"
   },
   {
    "label": "Nasdaq fut",
-   "value": "-0.1%",
-   "dir": "down"
+   "value": "+0.9%",
+   "dir": "up"
   },
   {
    "label": "Dow fut",
-   "value": "+0.3%",
+   "value": "+0.1%",
    "dir": "up"
   },
   {
    "label": "Russell fut",
-   "value": "+0.2%",
+   "value": "+0.3%",
    "dir": "up"
   },
   {
    "label": "10-yr",
-   "value": "4.90%",
+   "value": "4.84%",
    "dir": "down"
   },
   {
    "label": "Dollar",
-   "value": "105.74 (+0.2%)",
+   "value": "106.33 (+0.6%)",
    "dir": "up"
   },
   {
    "label": "Crude",
-   "value": "$78.2 (+1.4%)",
+   "value": "$76.97 (+1.2%)",
    "dir": "up"
   },
   {
    "label": "Gold",
-   "value": "~$3,700 (-1.0%)",
+   "value": "~$3,670 (-1.8%)",
    "dir": "down"
   },
   {
    "label": "Bitcoin",
-   "value": "~$46,900 (-1.5%)",
+   "value": "~$43,900 (-3.2%)",
    "dir": "down"
   },
   {
    "label": "VIX",
-   "value": "23.6",
-   "dir": "up"
+   "value": "24.6",
+   "dir": "down"
   }
  ],
  "sections": [
@@ -67,14 +67,14 @@
    "surf": "The Swell",
    "title": "Futures & Overnight",
    "items": [
-    "As of about 5:30 AM ET, S&P 500 futures were up about 0.2%, Dow futures up 0.3% and Russell 2000 futures up 0.2%, while Nasdaq-100 futures slipped about 0.1% after earlier gains near 0.5% faded.",
-    "Last week the Dow fell 3.5%, the S&P 500 3.2% and the Nasdaq Composite 2.5%, on worries about AI spending, scrutiny of Nvidia chip exports and Fed projections of more rate hikes next year.",
-    "The 10-year Treasury yield is near 4.90%, after falling about 14 basis points last week.",
-    "The dollar index is up about 0.2% at 105.74, near its high for the year; the yen is weak near 161.9 per dollar.",
-    "WTI crude is up about 1.4% near $78 after Friday's roughly 6% drop, lifted by Houthi attacks on Saudi infrastructure and Hormuz tension.",
-    "Gold is down about 1% to around $3,700, and bitcoin is down about 1.5% to just under $47,000; the VIX is elevated near 23.6.",
-    "Asia: Japan's Nikkei jumped about 1.9% after the Bank of Japan's tankan survey showed big manufacturers' mood at its best since 1991; Korea's Kospi rose about 1.7%, and Hong Kong and Shanghai edged higher.",
-    "Europe: the Stoxx 600 is up about 0.2% with banks and autos leading, while Puma slid about 10% after a profit warning."
+    "As of about 6:10 AM ET, S&P 500 futures were up about 0.5%, Nasdaq-100 futures 0.9% and Dow futures 0.1%; Russell 2000 futures were up about 0.3% in an earlier reading. Gains have faded from overnight highs, and early quotes can be thin.",
+    "On Tuesday the Dow fell 1.6% to 47,713, its fifth straight drop and its first close below where it started 2026. The S&P 500 lost 1.3% to 6,893 and the Nasdaq Composite lost 0.9%.",
+    "The 10-year Treasury yield is near 4.84%, and the 2-year is near 4.68%.",
+    "The dollar index is up about 0.6% near 106.3, a new high for the year; the yen is weak near 162 per dollar.",
+    "WTI crude is up about 1.2% near $77 after Brent settled at a four-month low on Tuesday.",
+    "Gold futures are down about 1.8% near $3,670, and bitcoin is down about 3% near $43,900. The VIX has eased to about 24.6 from Tuesday's 25.4 close.",
+    "Asia was mixed: Japan's Nikkei slipped about 0.3% and Hong Kong's Hang Seng fell 0.8%, while South Korea and Taiwan rose as chip stocks rebounded.",
+    "Europe: the Stoxx 600 is down about 0.7%, with technology the main bright spot."
    ]
   },
   {
@@ -82,11 +82,14 @@
    "surf": "Wind & Weather",
    "title": "Macro & Economic Calendar",
    "items": [
-    "No major US economic releases today; the Treasury sells 13-week and 26-week bills at 10:30 AM CT.",
-    "St. Louis Fed President Alberto Musalem speaks today (time not confirmed); Minneapolis Fed's Kashkari said over the weekend he sees AI lifting productivity, not a bubble.",
-    "The main story: the Fed raised rates a quarter point last week, Chair Kevin Warsh called inflation too high, and markets are pricing more hikes in 2027.",
-    "The ECB, Bank of England and Bank of Japan are all expected to raise rates a quarter point this week.",
-    "The G20 meets in Miami today and tomorrow, with a Trump-Xi dinner planned for Tuesday ahead of next month's tariff-truce expiry."
+    "7:30 AM CT: November retail sales, expected flat after a 0.2% gain in October; sales excluding autos are expected to dip 0.1%.",
+    "8:15 AM CT: November industrial production, with forecasts from flat to +0.1%.",
+    "8:45 AM CT: S&P Global flash PMIs for December, with forecasts of 54.0 for manufacturing and 54.4 for services.",
+    "9:00 AM CT: NAHB housing market index (last reading 25). 9:30 AM CT: weekly crude oil inventories.",
+    "Fed Vice Chair for Supervision Michelle Bowman speaks at 8:00 AM CT.",
+    "The main story: the Fed raised rates to a 4.00% to 4.25% range last week, and New York Fed President John Williams said more hikes would likely be needed next year. Markets put the odds of a January hike at roughly 70% to 80%.",
+    "November producer prices fell 0.1% overall, but the core measure rose 0.4%.",
+    "The European Central Bank and Bank of England are both expected to raise rates Thursday, and the Bank of Japan on Friday."
    ]
   },
   {
@@ -94,9 +97,12 @@
    "surf": "Tide Chart",
    "title": "Earnings",
    "items": [
-    "No major companies reported since Friday's close or before today's open.",
-    "Oracle reports after today's close (call 4:00 PM CT); consensus is about $1.56 a share, and investors will watch AI cloud demand and capital spending.",
-    "Abivax is also expected to report after the close."
+    "HEICO beat estimates with $1.77 a share on record sales of $1.46 billion, up 21%, but the stock is down about 4% early.",
+    "Nordson beat with adjusted earnings of $3.52 a share and gave a first-quarter outlook above estimates; shares are up about 2.5%.",
+    "Worthington Enterprises earned $0.90 a share against about $0.71 expected, and the stock is up more than 12%.",
+    "Jabil reports before the open; estimates are about $3.95 to $4.05 a share on roughly $11 billion in revenue. Results were not out when this report was prepared.",
+    "Toro and ABM Industries are also due before the open.",
+    "After the close: Lennar, expected to earn about $1.43 to $1.48 a share, and furniture maker MillerKnoll."
    ]
   },
   {
@@ -104,13 +110,14 @@
    "surf": "The Lineup",
    "title": "Stocks in the News",
    "items": [
-    "ANT (Anthropic): -3.1% — slipping as its post-IPO quiet period ends, even with largely bullish first notes from Morgan Stanley and Jefferies; it joins the Nasdaq-100 on Dec 21.",
-    "RYTM (Rhythm Pharmaceuticals): +3.5% — reports say AstraZeneca is nearing a deal to buy it for roughly $10 billion or more.",
-    "VNDA (Vanda Pharmaceuticals): -9.5% — the FDA declined to approve its rare skin-disease drug, citing third-party manufacturing issues.",
-    "FFAI (Faraday Future): +52% — plans to sell its auto business and pivot to robotics and physical AI (penny stock, thin trading).",
-    "AMD: -1% — chip stocks soft; Intel is down about 0.8% and Micron 0.4%, while Nvidia is flat as senators push for tighter AI chip export rules.",
-    "CRWV (CoreWeave): -1% — set to leave the Nasdaq-100 in the Dec 21 reshuffle; General Motors joins.",
-    "BKR (Baker Hughes): higher — agreed to sell its subsea business to Expro for about $3.5 billion (size of move not reported)."
+    "NVDA (Nvidia): +1.6% — bouncing after a 3.6% drop Tuesday that left it about half below its October peak; Reuters reports it has paused shipments of several permitted AI chips to China.",
+    "STM (STMicroelectronics): +5.9% — signed a multibillion-dollar deal to supply lasers for Amazon's AI data centers; Amazon gets warrants for up to 13.6 million shares.",
+    "CAT (Caterpillar): +2.6% — Barclays upgraded it to overweight.",
+    "MU (Micron): +3.1% — rising with other chip stocks a day before its earnings report.",
+    "WOR (Worthington Enterprises): +12.5% — quarterly profit and sales beat estimates.",
+    "PRAX (Praxis Precision Medicines): about -17% — the FDA declined to approve its epilepsy drug relutrigine, questioning the main study.",
+    "ANNX (Annexon): -35% — a data committee found a late-stage eye drug trial had not reached its threshold at month 15.",
+    "LAES (SEALSQ): -24% — priced a $150 million share sale at $3.00 a share."
    ]
   },
   {
@@ -118,11 +125,11 @@
    "surf": "Beach Talk",
    "title": "Business News",
    "items": [
-    "AI financing worries remain the market's big theme after Nscale paused a West Virginia data center over funding, and Nvidia sits nearly half below its October peak.",
-    "A bipartisan group of senators plans to urge the Commerce Department to tighten AI chip export licenses, and Commerce Secretary Lutnick testifies on Nvidia Thursday.",
-    "BP agreed to sell its North Sea business for up to $3.6 billion.",
-    "Meta says the outages that hit Instagram, WhatsApp and Facebook have been fixed.",
-    "Value stocks have far outpaced growth this year, with the Russell 1000 Value up about 18% versus about 10% for Growth."
+    "Nscale is reportedly in talks with Nvidia for a financial guarantee that would help fund its stalled West Virginia data center.",
+    "Commerce Secretary Howard Lutnick testifies Thursday on Nvidia and AI chip export controls.",
+    "Cloudflare signed a seven-year deal worth more than $8.6 billion with an unnamed US AI company; its stock rose about 10% Tuesday.",
+    "Oracle jumped 9.9% Tuesday after a strong quarter and $42 billion in new cloud contracts.",
+    "Pfizer fell about 5% Tuesday after forecasting 2027 revenue of $58 billion to $61 billion, below this year's $62 billion to $64 billion, mainly because of patent expirations."
    ]
   },
   {
@@ -130,95 +137,92 @@
    "surf": "Sets to Watch",
    "title": "What to Watch Today",
    "items": [
-    "Whether the Nasdaq can join the rebound after the open at 8:30 AM CT, with the Dow near the 48,914 correction line it closed just above on Friday.",
-    "Oracle after the close: the first big AI-infrastructure test of the week.",
-    "Oil and the dollar: crude's bounce on Middle East tension and the dollar near its 2026 high."
-   ]
-  },
-  {
-   "id": "week-earnings",
-   "surf": "This Week's Swell",
-   "title": "Earnings This Week",
-   "items": [
-    "Mon: Oracle (ORCL), after close — AI cloud demand, capex and revenue growth guidance of 30% to 34%.",
-    "Tue: HEICO (HEI), after close — aerospace parts demand.",
-    "Wed: Jabil (JBL), before open — AI data center hardware demand.",
-    "Wed: Lennar (LEN), after close — home prices, incentives and margins.",
-    "Thu: Accenture (ACN), before open — consulting demand and AI services.",
-    "Thu: General Mills (GIS), before open — food volumes and pricing.",
-    "Thu: CarMax (KMX), before open — used-car demand.",
-    "Thu: Micron (MU), after close — memory pricing; guided about $61.5 billion in quarterly revenue.",
-    "Thu: Nike (NKE), after close — whether the turnaround is working and its outlook.",
-    "Fri: Darden Restaurants (DRI), before open — restaurant spending.",
-    "Fri: Carnival (CCL), morning — cruise bookings and pricing."
-   ]
-  },
-  {
-   "id": "week-economy",
-   "surf": "Weekly Forecast",
-   "title": "Economic Calendar This Week",
-   "items": [
-    "Mon: no major US data; Fed's Musalem speaks; G20 opens in Miami.",
-    "Tue 7:30 AM CT: Producer Price Index (Nov) — consensus about -0.1% m/m, core +0.2%; Empire State manufacturing — 10.3.",
-    "Tue: Trump-Xi dinner after the G20.",
-    "Wed 7:30 AM CT: Retail sales (Nov) — forecasts range from flat to +0.6%.",
-    "Wed 8:15 AM CT: Industrial production — about +0.1%; 8:45 AM CT flash PMIs; 9:00 AM CT NAHB housing index — 25.",
-    "Thu 7:30 AM CT: Jobless claims — 190K; housing starts — about 1.25M; Philly Fed — 11.8.",
-    "Thu: ECB and Bank of England rate decisions, both expected to hike; Commerce Secretary Lutnick testifies on Nvidia.",
-    "Fri 9:00 AM CT: University of Michigan consumer sentiment (final Dec) — 55.7.",
-    "Fri: Triple witching options expiration, the last of 2026, plus the Nasdaq-100 rebalance ahead of Dec 21; Bank of Japan decision expected this week.",
-    "Note: this is the last full trading week of 2026."
+    "Retail sales at 7:30 AM CT: the first look at how holiday shoppers are holding up.",
+    "Whether Nvidia and the chip stocks hold their bounce after the 8:30 AM CT open; the S&P 500 closed Tuesday at 6,893, its lowest since April.",
+    "Jabil before the open for AI hardware demand, then Lennar after the close for housing."
    ]
   }
  ],
- "script": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Monday, December fourteenth, twenty twenty-six, and this is your Market Surf Report. Gus the wonder dog is already on his towel, tail thumping, ready for the last full week of the year. Gus, let the lineup hear you! Let's check the swell. After two straight weeks of wipeouts, futures are trying to paddle back out. S and P five hundred futures are up about two tenths of a percent. Dow futures are up about three tenths. The Russell two thousand is up about two tenths. But the Nasdaq one hundred is lagging, down about a tenth of a percent, after an early bounce faded. Last week the Dow lost three and a half percent and the S and P lost more than three percent. The ten year Treasury yield sits near four point nine percent. The dollar is near its high for the year. Crude oil is up more than one percent, near seventy-eight dollars, after attacks on Saudi energy sites. Gold is down about one percent, and bitcoin is down about one and a half percent, just under forty-seven thousand dollars. The fear gauge, the VIX, is still gnarly, near twenty-four. Overseas, Japan's Nikkei jumped almost two percent on a strong business survey, and Europe is a touch higher. Now the wind and weather. No big US economic reports today. Fed speaker Alberto Musalem is on the mic. The Fed raised rates last week, and traders expect more hikes next year. Central banks in Europe, Britain and Japan are all expected to hike this week too. In the lineup, Anthropic is down about three percent as Wall Street analysts start their coverage. That newcomer joins the Nasdaq one hundred next week. Rhythm Pharmaceuticals is up about three and a half percent on reports that AstraZeneca is close to buying it for around ten billion dollars. Rhythm caught a sweet wave this morning. That calls for a treat, Gus! Here you go, buddy! Vanda Pharmaceuticals is down almost ten percent after the F D A turned down its skin drug. Chip stocks are soft, with A M D down about one percent and Intel slipping. Baker Hughes is higher after agreeing to sell its subsea unit for about three and a half billion dollars. On the tide chart, Oracle reports after the close today, our first big A I test of the week. Now, the week's swell forecast. Tuesday at seven thirty A M Central, we get producer prices. Wednesday at seven thirty, retail sales. That afternoon, Lennar reports on housing. Thursday is the big set. Accenture and General Mills report in the morning, along with jobless claims at seven thirty. The European Central Bank and the Bank of England announce rates. After the close, Micron and Nike report. Friday brings Darden and Carnival, consumer sentiment at nine A M Central, and triple witching to close out the options year. The waves most likely to break big? Oracle tonight and Micron on Thursday, plus Wednesday's retail sales. Soul surfers, stay stoked but stay smart. Want my call on any stock, E T F or futures contract? Type it in the Check a Wave box on the page, and Surf Daddy will call it for you. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
+ "script": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Wednesday, December sixteenth, twenty twenty-six, and this is your Market Surf Report. Over on the cooler, wearing a Santa hat he has already chewed, is my co-anchor, Gus the wonder dog. Sound the dawn patrol alarm, Gus! Let's check the swell. Tuesday was gnarly. The Dow fell one point six percent and wiped out its gains for the year. The S and P five hundred lost one point three percent. This morning, futures are paddling back out. S and P futures are up about half a percent. Nasdaq one hundred futures are up about nine tenths. The Dow is up just a tenth, and the Russell two thousand about three tenths. Early quotes can fade, so stay loose. The ten year Treasury yield is near four point eight four percent. The dollar is at a new high for the year. Crude oil is up about one percent, gold is down almost two percent, and bitcoin is down about three percent. The VIX is still choppy, near twenty-five. Asia was mixed, and Europe is lower. Now the wind and weather. November retail sales hit at seven thirty A M Central, and economists expect a flat reading. Fed official Michelle Bowman speaks at eight. The Fed raised rates last week, and traders see a good chance of another hike in January. On the tide chart, Heico beat estimates with record sales, but the stock is down about four percent. Jabil reports before the open, and home builder Lennar reports after the close. In the lineup, Nvidia is up about one and a half percent, but still about half below its October peak. S T Microelectronics is up almost six percent on a big deal to supply lasers for Amazon's data centers. Praxis Precision Medicines took a wipeout, down about seventeen percent, after the F D A declined to approve its epilepsy drug. And Caterpillar is hanging ten, up more than two and a half percent on a Barclays upgrade. Gus, I know it has cat in the name, but that still calls for a treat! Now some beach talk. Data center builder N scale is reportedly asking Nvidia for a financial guarantee to restart a stalled project. And Cloudflare landed an eight point six billion dollar A I contract, so its crew is stoked. Sets to watch? Retail sales, the chip bounce, and Lennar tonight. Want my call on any stock, E T F or futures contract? Type it in the Check a Wave box on the page, and Surf Daddy will call it for you. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
  "sources": [
   {
-   "title": "Reuters via Yahoo Finance: US stock futures muted",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-muted-ai-111120884.html"
+   "title": "Reuters via Yahoo Finance: US stock futures rise",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-110731765.html"
   },
   {
-   "title": "Newsquawk US Opening News, Dec 14",
-   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---14th-december-2026"
+   "title": "Yahoo Finance live blog, Dec 16",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
   },
   {
-   "title": "Saxo Morning Brew, Dec 14",
-   "url": "https://home.saxo/en-ch/content/articles/morning-brew/morning-brew-december-14-2026-14122026"
+   "title": "MLQ: futures, gold and dollar",
+   "url": "https://mlq.ai/news/us-futures-rise-05-as-nvidia-steadies-gold-falls-14-on-a-firm-dollar/"
   },
   {
-   "title": "TipRanks: Stock Market Today, Dec 14",
-   "url": "https://www.tipranks.com/news/stock-market-today-dec-14-markets-struggle-for-direction-after-last-weeks-losses"
+   "title": "Newsquawk US Opening News, Dec 16",
+   "url": "https://stocknow.ai/en/breaking-news/vzdapzajyyms9hmqtt5fhvhs/newsquawk-daily-us-opening-news-16th-december-2026"
   },
   {
-   "title": "Wisevoter: Dow futures rise after weekly loss",
-   "url": "https://wisevoter.com/world/2026/12/14/dow-futures-rise-after-weekly-loss"
+   "title": "Benzinga: Stock Market Today",
+   "url": "https://www.benzinga.com/markets/equities/26/12/64194215/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-backs-jensen-huang-amid-china-chip-probe-hei-ndsn-prax-in-focus"
   },
   {
-   "title": "Reuters via WHTC: European shares open higher",
-   "url": "https://whtc.com/2026/12/14/european-shares-open-higher-on-strength-in-banks-autos-puma-falls/"
+   "title": "Benzinga: 20 premarket movers",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64194276/why-worthington-enterprises-shares-are-trading-higher-by-over-12-here-are-20-stocks-moving-premarket"
   },
   {
-   "title": "Benzinga: Stocks moving premarket",
-   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64108188/why-faraday-future-shares-are-trading-higher-by-around-52-here-are-20-stocks-moving-premarket"
+   "title": "PreMarket Daily: Nvidia and Nscale",
+   "url": "https://premarketdaily.com/2026/12/16/nvidia-rebounds-6-premarket-as-nscale-deal-talks-offset-chip-ban-fears/"
   },
   {
-   "title": "Stock Titan: Earnings week of Dec 14",
-   "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-14-2026"
+   "title": "TipRanks: Stock Market Today",
+   "url": "https://www.tipranks.com/news/stock-market-today-dec-16-futures-rise-as-chip-stocks-rally-ahead-of-retail-sales"
   },
   {
-   "title": "TipRanks: Major earnings this week",
-   "url": "https://www.tipranks.com/news/major-earnings-this-week-december-14-18-2026"
+   "title": "Saxo Market Quick Take, Dec 16",
+   "url": "https://www.home.saxo/content/articles/macro/market-quick-take---asian-tech-stocks-try-to-lift-the-mood---16-december-2026-16122026"
   },
   {
-   "title": "Helious: US economic calendar, week of Dec 14",
-   "url": "https://helious.io/calendar/2026-w51"
+   "title": "Saxo Morning Brew, Dec 16",
+   "url": "https://www.home.saxo/en-ch/content/articles/morning-brew/morning-brew-december-16-2026-16122026"
   },
   {
-   "title": "TalkMarkets: Economic data forecasts",
-   "url": "https://talkmarkets.com/article/economic-data-forecasts-for-the-week-of-dec-14-2026"
+   "title": "XTB Morning Wrap",
+   "url": "https://www.xtb.com/en/market-analysis/morning-wrap-s-p-500-lowest-since-april-asia-recovers-morning-losses-16-12-2026"
+  },
+  {
+   "title": "Yahoo Finance: US data and Fed speakers",
+   "url": "https://finance.yahoo.com/economy/policy/articles/u-economic-data-fed-speakers-211136902.html"
+  },
+  {
+   "title": "Invezz: 5 things to know",
+   "url": "https://invezz.com/news/2026/12/16/nasdaq-futures-surge-250-points-5-things-to-know-before-wall-street-opens/"
+  },
+  {
+   "title": "Investing.com: Wednesday earnings",
+   "url": "https://www.investing.com/news/stock-market-news/jabil-lennar-toro-and-more-set-to-report-earnings-wednesday-93CH-5088080"
+  },
+  {
+   "title": "MLQ: HEICO results",
+   "url": "https://mlq.ai/news/heico-falls-35-after-hours-despite-a-record-quarter-with-sales-up-21/"
+  },
+  {
+   "title": "STMicroelectronics press release",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422337/0/en/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers.html"
+  },
+  {
+   "title": "SOFX: Nvidia China shipments",
+   "url": "https://www.sofx.com/nvidia-reportedly-halts-china-shipments-of-four-u-s-cleared-ai-chips-under-scrutiny/"
+  },
+  {
+   "title": "Pfizer 2027 guidance (SEC filing)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000078003/000007800326000139/pfe-12152026xexh99.htm"
+  },
+  {
+   "title": "The CODEW: Daily news, Dec 16",
+   "url": "https://www.thecodew.com/2026/12/daily-news-coverage-december-16-2026.html"
   }
  ],
- "script_source": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Monday, December fourteenth, twenty twenty-six, and this is your Market Surf Report. Gus the wonder dog is already on his towel, tail thumping, ready for the last full week of the year. Gus, let the lineup hear you! [BARK] Let's check the swell. After two straight weeks of wipeouts, futures are trying to paddle back out. S and P five hundred futures are up about two tenths of a percent. Dow futures are up about three tenths. The Russell two thousand is up about two tenths. But the Nasdaq one hundred is lagging, down about a tenth of a percent, after an early bounce faded. Last week the Dow lost three and a half percent and the S and P lost more than three percent. The ten year Treasury yield sits near four point nine percent. The dollar is near its high for the year. Crude oil is up more than one percent, near seventy-eight dollars, after attacks on Saudi energy sites. Gold is down about one percent, and bitcoin is down about one and a half percent, just under forty-seven thousand dollars. The fear gauge, the VIX, is still gnarly, near twenty-four. Overseas, Japan's Nikkei jumped almost two percent on a strong business survey, and Europe is a touch higher. Now the wind and weather. No big US economic reports today. Fed speaker Alberto Musalem is on the mic. The Fed raised rates last week, and traders expect more hikes next year. Central banks in Europe, Britain and Japan are all expected to hike this week too. In the lineup, Anthropic is down about three percent as Wall Street analysts start their coverage. That newcomer joins the Nasdaq one hundred next week. Rhythm Pharmaceuticals is up about three and a half percent on reports that AstraZeneca is close to buying it for around ten billion dollars. Rhythm caught a sweet wave this morning. That calls for a treat, Gus! Here you go, buddy! [SNACK] Vanda Pharmaceuticals is down almost ten percent after the F D A turned down its skin drug. Chip stocks are soft, with A M D down about one percent and Intel slipping. Baker Hughes is higher after agreeing to sell its subsea unit for about three and a half billion dollars. On the tide chart, Oracle reports after the close today, our first big A I test of the week. Now, the week's swell forecast. Tuesday at seven thirty A M Central, we get producer prices. Wednesday at seven thirty, retail sales. That afternoon, Lennar reports on housing. Thursday is the big set. Accenture and General Mills report in the morning, along with jobless claims at seven thirty. The European Central Bank and the Bank of England announce rates. After the close, Micron and Nike report. Friday brings Darden and Carnival, consumer sentiment at nine A M Central, and triple witching to close out the options year. The waves most likely to break big? Oracle tonight and Micron on Thursday, plus Wednesday's retail sales. Soul surfers, stay stoked but stay smart. Want my call on any stock, E T F or futures contract? Type it in the Check a Wave box on the page, and Surf Daddy will call it for you. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
+ "script_source": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Wednesday, December sixteenth, twenty twenty-six, and this is your Market Surf Report. Over on the cooler, wearing a Santa hat he has already chewed, is my co-anchor, Gus the wonder dog. Sound the dawn patrol alarm, Gus! [BARK] Let's check the swell. Tuesday was gnarly. The Dow fell one point six percent and wiped out its gains for the year. The S and P five hundred lost one point three percent. This morning, futures are paddling back out. S and P futures are up about half a percent. Nasdaq one hundred futures are up about nine tenths. The Dow is up just a tenth, and the Russell two thousand about three tenths. Early quotes can fade, so stay loose. The ten year Treasury yield is near four point eight four percent. The dollar is at a new high for the year. Crude oil is up about one percent, gold is down almost two percent, and bitcoin is down about three percent. The VIX is still choppy, near twenty-five. Asia was mixed, and Europe is lower. Now the wind and weather. November retail sales hit at seven thirty A M Central, and economists expect a flat reading. Fed official Michelle Bowman speaks at eight. The Fed raised rates last week, and traders see a good chance of another hike in January. On the tide chart, Heico beat estimates with record sales, but the stock is down about four percent. Jabil reports before the open, and home builder Lennar reports after the close. In the lineup, Nvidia is up about one and a half percent, but still about half below its October peak. S T Microelectronics is up almost six percent on a big deal to supply lasers for Amazon's data centers. Praxis Precision Medicines took a wipeout, down about seventeen percent, after the F D A declined to approve its epilepsy drug. And Caterpillar is hanging ten, up more than two and a half percent on a Barclays upgrade. Gus, I know it has cat in the name, but that still calls for a treat! [SNACK] Now some beach talk. Data center builder N scale is reportedly asking Nvidia for a financial guarantee to restart a stalled project. And Cloudflare landed an eight point six billion dollar A I contract, so its crew is stoked. Sets to watch? Retail sales, the chip bounce, and Lennar tonight. Want my call on any stock, E T F or futures contract? Type it in the Check a Wave box on the page, and Surf Daddy will call it for you. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
  "audio": "report.mp3",
  "captions": [
   {
@@ -235,295 +239,235 @@
   },
   {
    "start": 11.57,
-   "end": 17.75,
-   "text": "It's Monday, December fourteenth, twenty twenty-six, and this is your Market Surf Report.",
+   "end": 17.9,
+   "text": "It's Wednesday, December sixteenth, twenty twenty-six, and this is your Market Surf Report.",
    "speaker": "surf"
   },
   {
-   "start": 18.03,
-   "end": 25.1,
-   "text": "Gus the wonder dog is already on his towel, tail thumping, ready for the last full week of the year.",
+   "start": 18.18,
+   "end": 25.44,
+   "text": "Over on the cooler, wearing a Santa hat he has already chewed, is my co-anchor, Gus the wonder dog.",
    "speaker": "surf"
   },
   {
-   "start": 25.38,
-   "end": 27.27,
-   "text": "Gus, let the lineup hear you!",
+   "start": 25.72,
+   "end": 28.26,
+   "text": "Sound the dawn patrol alarm, Gus!",
    "speaker": "surf"
   },
   {
-   "start": 27.55,
-   "end": 28.1,
+   "start": 28.54,
+   "end": 29.09,
    "text": "Woof! Woof!",
    "speaker": "gus"
   },
   {
-   "start": 28.38,
-   "end": 29.96,
+   "start": 29.37,
+   "end": 30.94,
    "text": "Let's check the swell.",
    "speaker": "surf"
   },
   {
-   "start": 30.24,
-   "end": 35.38,
-   "text": "After two straight weeks of wipeouts, futures are trying to paddle back out.",
+   "start": 31.22,
+   "end": 32.85,
+   "text": "Tuesday was gnarly.",
    "speaker": "surf"
   },
   {
-   "start": 35.66,
-   "end": 40.78,
-   "text": "S and P five hundred futures are up about two tenths of a percent.",
+   "start": 33.13,
+   "end": 37.82,
+   "text": "The Dow fell one point six percent and wiped out its gains for the year.",
    "speaker": "surf"
   },
   {
-   "start": 41.06,
-   "end": 43.73,
-   "text": "Dow futures are up about three tenths.",
+   "start": 38.1,
+   "end": 42.09,
+   "text": "The S and P five hundred lost one point three percent.",
    "speaker": "surf"
   },
   {
-   "start": 44.01,
-   "end": 47.3,
-   "text": "The Russell two thousand is up about two tenths.",
+   "start": 42.37,
+   "end": 45.33,
+   "text": "This morning, futures are paddling back out.",
    "speaker": "surf"
   },
   {
-   "start": 47.58,
-   "end": 54.53,
-   "text": "But the Nasdaq one hundred is lagging, down about a tenth of a percent, after an early bounce faded.",
+   "start": 45.61,
+   "end": 49.11,
+   "text": "S and P futures are up about half a percent.",
    "speaker": "surf"
   },
   {
-   "start": 54.81,
-   "end": 61.21,
-   "text": "Last week the Dow lost three and a half percent and the S and P lost more than three percent.",
+   "start": 49.39,
+   "end": 53.51,
+   "text": "Nasdaq one hundred futures are up about nine tenths.",
    "speaker": "surf"
   },
   {
-   "start": 61.49,
-   "end": 65.74,
-   "text": "The ten year Treasury yield sits near four point nine percent.",
+   "start": 53.79,
+   "end": 58.82,
+   "text": "The Dow is up just a tenth, and the Russell two thousand about three tenths.",
    "speaker": "surf"
   },
   {
-   "start": 66.02,
-   "end": 68.38,
-   "text": "The dollar is near its high for the year.",
+   "start": 59.1,
+   "end": 61.81,
+   "text": "Early quotes can fade, so stay loose.",
    "speaker": "surf"
   },
   {
-   "start": 68.66,
-   "end": 76.34,
-   "text": "Crude oil is up more than one percent, near seventy-eight dollars, after attacks on Saudi energy sites.",
+   "start": 62.09,
+   "end": 66.36,
+   "text": "The ten year Treasury yield is near four point eight four percent.",
    "speaker": "surf"
   },
   {
-   "start": 76.62,
-   "end": 85.33,
-   "text": "Gold is down about one percent, and bitcoin is down about one and a half percent, just under forty-seven thousand dollars.",
+   "start": 66.64,
+   "end": 69.16,
+   "text": "The dollar is at a new high for the year.",
    "speaker": "surf"
   },
   {
-   "start": 85.61,
-   "end": 89.47,
-   "text": "The fear gauge, the VIX, is still gnarly, near twenty-four.",
+   "start": 69.44,
+   "end": 77.4,
+   "text": "Crude oil is up about one percent, gold is down almost two percent, and bitcoin is down about three percent.",
    "speaker": "surf"
   },
   {
-   "start": 89.75,
-   "end": 97.47,
-   "text": "Overseas, Japan's Nikkei jumped almost two percent on a strong business survey, and Europe is a touch higher.",
+   "start": 77.68,
+   "end": 81.05,
+   "text": "The VIX is still choppy, near twenty-five.",
    "speaker": "surf"
   },
   {
-   "start": 97.75,
-   "end": 99.52,
+   "start": 81.33,
+   "end": 84.06,
+   "text": "Asia was mixed, and Europe is lower.",
+   "speaker": "surf"
+  },
+  {
+   "start": 84.34,
+   "end": 86.11,
    "text": "Now the wind and weather.",
    "speaker": "surf"
   },
   {
-   "start": 99.8,
-   "end": 102.81,
-   "text": "No big US economic reports today.",
+   "start": 86.39,
+   "end": 93.11,
+   "text": "November retail sales hit at seven thirty A M Central, and economists expect a flat reading.",
    "speaker": "surf"
   },
   {
-   "start": 103.09,
-   "end": 106.38,
-   "text": "Fed speaker Alberto Musalem is on the mic.",
+   "start": 93.39,
+   "end": 96.14,
+   "text": "Fed official Michelle Bowman speaks at eight.",
    "speaker": "surf"
   },
   {
-   "start": 106.66,
-   "end": 111.58,
-   "text": "The Fed raised rates last week, and traders expect more hikes next year.",
+   "start": 96.42,
+   "end": 102.41,
+   "text": "The Fed raised rates last week, and traders see a good chance of another hike in January.",
    "speaker": "surf"
   },
   {
-   "start": 111.86,
-   "end": 117.94,
-   "text": "Central banks in Europe, Britain and Japan are all expected to hike this week too.",
+   "start": 102.69,
+   "end": 110.27,
+   "text": "On the tide chart, Heico beat estimates with record sales, but the stock is down about four percent.",
    "speaker": "surf"
   },
   {
-   "start": 118.22,
-   "end": 124.9,
-   "text": "In the lineup, Anthropic is down about three percent as Wall Street analysts start their coverage.",
+   "start": 110.55,
+   "end": 116.29,
+   "text": "Jabil reports before the open, and home builder Lennar reports after the close.",
    "speaker": "surf"
   },
   {
-   "start": 125.18,
-   "end": 129.0,
-   "text": "That newcomer joins the Nasdaq one hundred next week.",
+   "start": 116.57,
+   "end": 123.9,
+   "text": "In the lineup, Nvidia is up about one and a half percent, but still about half below its October peak.",
    "speaker": "surf"
   },
   {
-   "start": 129.28,
-   "end": 139.09,
-   "text": "Rhythm Pharmaceuticals is up about three and a half percent on reports that AstraZeneca is close to buying it for around ten billion dollars.",
+   "start": 124.18,
+   "end": 132.68,
+   "text": "S T Microelectronics is up almost six percent on a big deal to supply lasers for Amazon's data centers.",
    "speaker": "surf"
   },
   {
-   "start": 139.37,
-   "end": 141.78,
-   "text": "Rhythm caught a sweet wave this morning.",
+   "start": 132.96,
+   "end": 142.58,
+   "text": "Praxis Precision Medicines took a wipeout, down about seventeen percent, after the F D A declined to approve its epilepsy drug.",
    "speaker": "surf"
   },
   {
-   "start": 142.06,
-   "end": 144.01,
-   "text": "That calls for a treat, Gus!",
+   "start": 142.86,
+   "end": 148.81,
+   "text": "And Caterpillar is hanging ten, up more than two and a half percent on a Barclays upgrade.",
    "speaker": "surf"
   },
   {
-   "start": 144.29,
-   "end": 145.74,
-   "text": "Here you go, buddy!",
+   "start": 149.09,
+   "end": 153.33,
+   "text": "Gus, I know it has cat in the name, but that still calls for a treat!",
    "speaker": "surf"
   },
   {
-   "start": 146.02,
-   "end": 147.99,
+   "start": 153.61,
+   "end": 155.58,
    "text": "Woof! Crunch, crunch, crunch.",
    "speaker": "snack"
   },
   {
-   "start": 148.27,
-   "end": 154.86,
-   "text": "Vanda Pharmaceuticals is down almost ten percent after the F D A turned down its skin drug.",
+   "start": 155.86,
+   "end": 157.59,
+   "text": "Now some beach talk.",
    "speaker": "surf"
   },
   {
-   "start": 155.14,
-   "end": 160.71,
-   "text": "Chip stocks are soft, with A M D down about one percent and Intel slipping.",
+   "start": 157.87,
+   "end": 166.77,
+   "text": "Data center builder N scale is reportedly asking Nvidia for a financial guarantee to restart a stalled project.",
    "speaker": "surf"
   },
   {
-   "start": 160.99,
-   "end": 168.13,
-   "text": "Baker Hughes is higher after agreeing to sell its subsea unit for about three and a half billion dollars.",
+   "start": 167.05,
+   "end": 173.34,
+   "text": "And Cloudflare landed an eight point six billion dollar A I contract, so its crew is stoked.",
    "speaker": "surf"
   },
   {
-   "start": 168.41,
-   "end": 175.11,
-   "text": "On the tide chart, Oracle reports after the close today, our first big A I test of the week.",
+   "start": 173.62,
+   "end": 174.97,
+   "text": "Sets to watch?",
    "speaker": "surf"
   },
   {
-   "start": 175.39,
-   "end": 177.61,
-   "text": "Now, the week's swell forecast.",
+   "start": 175.25,
+   "end": 178.74,
+   "text": "Retail sales, the chip bounce, and Lennar tonight.",
    "speaker": "surf"
   },
   {
-   "start": 177.89,
-   "end": 182.48,
-   "text": "Tuesday at seven thirty A M Central, we get producer prices.",
-   "speaker": "surf"
-  },
-  {
-   "start": 182.76,
-   "end": 185.81,
-   "text": "Wednesday at seven thirty, retail sales.",
-   "speaker": "surf"
-  },
-  {
-   "start": 186.09,
-   "end": 189.16,
-   "text": "That afternoon, Lennar reports on housing.",
-   "speaker": "surf"
-  },
-  {
-   "start": 189.44,
-   "end": 191.17,
-   "text": "Thursday is the big set.",
-   "speaker": "surf"
-  },
-  {
-   "start": 191.45,
-   "end": 197.95,
-   "text": "Accenture and General Mills report in the morning, along with jobless claims at seven thirty.",
-   "speaker": "surf"
-  },
-  {
-   "start": 198.23,
-   "end": 202.54,
-   "text": "The European Central Bank and the Bank of England announce rates.",
-   "speaker": "surf"
-  },
-  {
-   "start": 202.82,
-   "end": 206.0,
-   "text": "After the close, Micron and Nike report.",
-   "speaker": "surf"
-  },
-  {
-   "start": 206.28,
-   "end": 215.22,
-   "text": "Friday brings Darden and Carnival, consumer sentiment at nine A M Central, and triple witching to close out the options year.",
-   "speaker": "surf"
-  },
-  {
-   "start": 215.5,
-   "end": 218.04,
-   "text": "The waves most likely to break big?",
-   "speaker": "surf"
-  },
-  {
-   "start": 218.32,
-   "end": 223.31,
-   "text": "Oracle tonight and Micron on Thursday, plus Wednesday's retail sales.",
-   "speaker": "surf"
-  },
-  {
-   "start": 223.59,
-   "end": 226.83,
-   "text": "Soul surfers, stay stoked but stay smart.",
-   "speaker": "surf"
-  },
-  {
-   "start": 227.11,
-   "end": 231.55,
+   "start": 179.02,
+   "end": 183.46,
    "text": "Want my call on any stock, E T F or futures contract?",
    "speaker": "surf"
   },
   {
-   "start": 231.83,
-   "end": 237.42,
+   "start": 183.74,
+   "end": 189.33,
    "text": "Type it in the Check a Wave box on the page, and Surf Daddy will call it for you.",
    "speaker": "surf"
   },
   {
-   "start": 237.7,
-   "end": 240.3,
+   "start": 189.61,
+   "end": 192.21,
    "text": "This is information, not advice.",
    "speaker": "surf"
   },
   {
-   "start": 240.58,
-   "end": 245.79,
+   "start": 192.49,
+   "end": 197.7,
    "text": "This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
    "speaker": "surf"
   }
