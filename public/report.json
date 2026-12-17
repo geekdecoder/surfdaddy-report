@@ -1,122 +1,124 @@
 {
- "date": "2026-12-16",
- "slot": "evening",
- "title": "Sunset Session",
- "edition": "Sunset Session",
+ "date": "2026-12-17",
+ "title": "Market Surf Report",
+ "edition": "Dawn Patrol Edition",
  "is_sample": false,
- "updated": "Dec 16, 4:55 PM CT",
+ "updated": "Dec 17, 5:50 AM CT",
  "conditions": {
   "rating": "Good",
-  "headline": "Chips Catch the Big Set",
-  "summary": "Stocks bounced back from Tuesday's drop, with the S&P 500 up 1.2% and the Nasdaq up 1.5%. Chipmakers did most of the work, and breadth was close to even."
+  "headline": "Chip swell rolls into a second day, with Micron on the horizon",
+  "summary": "Nasdaq futures lead a broad pre-market gain as chip stocks extend Wednesday's rebound. Rising oil, a 10-year yield above 4.9% and rate decisions in Europe are the crosscurrents."
  },
  "tape": [
   {
-   "label": "S&P 500",
+   "label": "S&P fut",
    "value": "+1.2%",
    "dir": "up"
   },
   {
-   "label": "Nasdaq",
-   "value": "+1.5%",
+   "label": "Nasdaq fut",
+   "value": "+1.8%",
    "dir": "up"
   },
   {
-   "label": "Dow",
-   "value": "+0.4%",
+   "label": "Dow fut",
+   "value": "+0.5%",
    "dir": "up"
   },
   {
-   "label": "Russell 2000",
-   "value": "+0.8%",
+   "label": "Russell fut",
+   "value": "+0.5%",
    "dir": "up"
   },
   {
    "label": "10-yr",
-   "value": "4.90%",
+   "value": "4.93%",
    "dir": "up"
   },
   {
    "label": "Dollar",
-   "value": "+0.8%",
-   "dir": "up"
+   "value": "106.20 (-0.3%)",
+   "dir": "down"
   },
   {
    "label": "Crude",
-   "value": "+3.6%",
+   "value": "$79.86 (+2.0%)",
    "dir": "up"
   },
   {
    "label": "Gold",
-   "value": "-1.6%",
-   "dir": "down"
+   "value": "~$3,685 (+0.8%)",
+   "dir": "up"
   },
   {
    "label": "Bitcoin",
-   "value": "-3.2%",
-   "dir": "down"
+   "value": "~$45,050 (+2.5%)",
+   "dir": "up"
   },
   {
    "label": "VIX",
-   "value": "23.8",
+   "value": "22.4",
    "dir": "down"
   }
  ],
  "sections": [
   {
-   "id": "close",
-   "surf": "The Final Set",
-   "title": "Closing Bell",
+   "id": "swell",
+   "surf": "The Swell",
+   "title": "Futures & Overnight",
    "items": [
-    "The S&P 500 rose 1.2% to 6,974.08, and the Nasdaq Composite gained 1.5% to 23,448.50.",
-    "The Dow added 0.4% to 47,916.42, and the Russell 2000 rose 0.8% to 2,606.77.",
-    "Chipmakers led the rebound, with the Philadelphia Semiconductor Index up about 6%.",
-    "Gains faded around midday, when the Dow was briefly lower, before stocks firmed into the close.",
-    "Technology was the best sector, with its main sector fund up about 3%; materials, consumer staples and consumer discretionary fell.",
-    "Breadth was thin: 1,459 NYSE stocks fell and 1,373 rose.",
-    "The S&P 500 is still about 10.8% below its October 6 record, and the VIX eased to about 23.8 from 25.4."
+    "As of about 4:30 AM CT, S&P 500 futures were up 1.2%, Nasdaq-100 futures 1.8% and Dow futures 0.5%. Russell 2000 futures were up about 0.5% in an earlier reading. Early quotes can be thin.",
+    "On Wednesday the S&P 500 rose 1.2% to 6,974, the Nasdaq Composite 1.5% and the Dow 0.4%. A key chip index gained about 6%.",
+    "The 10-year Treasury yield is near 4.93%, up from about 4.89% at Wednesday's close.",
+    "The dollar index is near 106.20, down 0.3% after a 21-month high on Wednesday.",
+    "US crude is up about 2% to $79.86 and Brent is up 1.9% to $87.79, after tanker attacks near Iraq and a surprise drop in US crude stocks.",
+    "Spot gold is near $3,685, up about 0.8%. Bitcoin is near $45,050, up about 2.5%.",
+    "The VIX is near 22.4, down from 23.8 at Wednesday's close.",
+    "Asia: Japan's Nikkei rose 3% and South Korea's Kospi 2.3% on chip gains. Hong Kong slipped 0.4%.",
+    "Europe: the STOXX 600 is up about 0.7%, on track to end a five-day slide. Germany's DAX is up more than 1%."
    ]
   },
   {
    "id": "wind",
    "surf": "Wind & Weather",
-   "title": "Macro & Fed",
+   "title": "Macro & Economic Calendar",
    "items": [
-    "November retail sales were flat, matching forecasts.",
-    "Industrial production slipped 0.1% in November; economists expected a 0.1% gain.",
-    "S&P Global's early December survey showed business growth slowing, with its composite index at 51.3.",
-    "The homebuilder confidence index fell to 24, one point below forecasts.",
-    "Fed Vice Chair for Supervision Michelle Bowman said inflation remains elevated, a week after the Fed raised rates.",
-    "Futures markets put the odds of a January rate hike at about 83%.",
-    "The 10-year Treasury yield rose about 6 basis points to 4.90%, and the dollar index gained about 0.8%.",
-    "Crude rose about 3.6% to around $78 after drones hit tankers near Iraq's Basra port; gold futures fell 1.6% to about $3,678."
-   ]
-  },
-  {
-   "id": "lineup",
-   "surf": "The Lineup",
-   "title": "Biggest Movers",
-   "items": [
-    "JBL (Jabil): +21% — beat estimates and raised its full-year outlook on AI demand.",
-    "ALKS (Alkermes): +27% — its sleep disorder drug succeeded in a mid-stage trial.",
-    "XENE (Xenon Pharmaceuticals): +25% — its depression drug succeeded in a late-stage trial.",
-    "AMD (Advanced Micro Devices): +9% — chip stocks rose on reports that President Trump is open to more chip exports to China.",
-    "MU (Micron): +8% — announced an $8.5 billion U.S. memory chip deal with Apple.",
-    "NVDA (Nvidia): +3.4% — rebounded with the chip group on the China export reports.",
-    "NOC (Northrop Grumman): about -3% — its Sentinel missile program faces a five-year delay and higher costs.",
-    "ANNX (Annexon): down sharply, off about 43% in morning trading — its late-stage drug trial missed its main goal."
+    "7:30 AM CT: weekly jobless claims, consensus about 194,000 to 197,000, against 193,000 last week.",
+    "7:30 AM CT: November housing starts, consensus about a 1.26 million annual rate, down from 1.309 million.",
+    "7:30 AM CT: Philadelphia Fed factory index for December, consensus about 12 to 14, up from 6.3. Import prices are also due.",
+    "9:00 AM CT: November pending home sales, with one consensus estimate at +1.4%.",
+    "10:00 AM CT: Kansas City Fed manufacturing survey, previous reading 18.",
+    "The Bank of England decides at 6:00 AM CT, with a hike to 4.25% favored but not certain. The European Central Bank follows at 7:15 AM CT, with a hike to 2.75% expected.",
+    "Traders see about an 80% chance of another Fed rate hike in January. Chicago Fed President Austan Goolsbee is due to comment today."
    ]
   },
   {
    "id": "tide",
    "surf": "Tide Chart",
-   "title": "Earnings Today & Tonight",
+   "title": "Earnings",
    "items": [
-    "Before the open: Jabil earned $4.96 a share versus $4.05 expected, and the stock finished up 21%.",
-    "Before the open: Worthington Enterprises beat estimates, and its stock rose almost 20%.",
-    "After the close: Lennar earned $0.79 a share, adjusted, versus about $1.43 expected; shares fell about 9% after hours.",
-    "Lennar's revenue of $7.65 billion also missed forecasts of about $8.7 billion.",
-    "After the close: MillerKnoll earned $0.43 a share versus $0.46 expected; shares fell about 17% after hours."
+    "Accenture earned $4.06 a share against about $3.94 expected. Revenue of $19.4 billion was slightly above estimates, and new bookings were $21.5 billion.",
+    "Accenture lowered its full-year profit range to $14.11 to $14.53 a share because of currency moves. Its revenue growth outlook of 3% to 6% is unchanged.",
+    "Lennar missed late Wednesday, with adjusted earnings of $0.79 a share against $1.42 expected. New orders fell 20%.",
+    "MillerKnoll cut its full-year adjusted profit forecast to $1.65 to $1.85 a share, from $1.85 to $2.15.",
+    "Also due before the open: General Mills (about $0.94 a share expected), Cintas ($1.37), CarMax ($0.42) and FactSet ($5.01). We had not seen their results when this report was prepared.",
+    "After the close: Micron, expected to earn about $38.30 to $38.50 a share on roughly $62 billion in revenue.",
+    "After the close: Nike, expected to earn about $0.36 to $0.39 a share, and BlackBerry."
+   ]
+  },
+  {
+   "id": "lineup",
+   "surf": "The Lineup",
+   "title": "Stocks in the News",
+   "items": [
+    "NVDA (Nvidia): +5% — a report says Anthropic is in talks to raise about $17 billion to buy its chips",
+    "AMD (Advanced Micro Devices): +4.1% — the chip rally continues, helped by China's report that President Trump is open to more chip exports",
+    "MU (Micron): +3.6% — gains extend after its $8.5 billion Apple deal, with earnings due tonight",
+    "INTC (Intel): +3.4% — rising with the chip group",
+    "ZETA (Zeta Global): about +4% — the board approved a $400 million share buyback",
+    "MLKN (MillerKnoll): about -16% — weak quarter and a lower full-year forecast",
+    "LEN (Lennar): -7.6% — missed on profit and revenue and expects fewer home deliveries in 2027",
+    "DHI (D.R. Horton): about -2% — slipping in sympathy with Lennar"
    ]
   },
   {
@@ -124,90 +126,100 @@
    "surf": "Beach Talk",
    "title": "Business News",
    "items": [
-    "Altria and Japan Tobacco raised their bid for Imperial Brands to about $36.4 billion after two rejections.",
-    "Google agreed to pay $1 billion to settle an FTC case over its AI tools and children's privacy.",
-    "Apple and Micron announced about $8.5 billion in commitments for memory chips made in Virginia, with production not expected until 2028.",
-    "First Majestic Silver agreed to buy Endeavour Silver in a deal valued at about $2.6 billion.",
-    "Databricks raised $4 billion at a $236 billion valuation."
+    "Anthropic is in talks with Blackstone, Apollo and Goldman Sachs on about $17 billion in financing for Nvidia chips, according to a source cited by Reuters.",
+    "TSMC plans to invest about $22.6 billion in a Texas chip plant.",
+    "Commerce Secretary Howard Lutnick testifies to the Senate Banking Committee at 8:00 AM CT, with chip exports to China in focus.",
+    "Robinhood confirmed it has applied for a national trust bank charter.",
+    "The White House has not confirmed Beijing's account that President Trump is willing to allow more chip exports to China."
    ]
   },
   {
-   "id": "tomorrow",
-   "surf": "Tomorrow's Forecast",
-   "title": "On Deck",
+   "id": "watch",
+   "surf": "Sets to Watch",
+   "title": "What to Watch Today",
    "items": [
-    "7:30 AM Central: weekly jobless claims, with forecasts of 190,000 to 195,000, versus 193,000 last week.",
-    "7:30 AM Central: November housing starts and building permits, plus the December Philadelphia Fed factory survey.",
-    "9:00 AM Central: November pending home sales.",
-    "Earnings before the open include Accenture, General Mills, Cintas and CarMax; Micron and Nike report after the close.",
-    "We found no Fed speakers on Thursday's calendar, but the European Central Bank and Bank of England both announce rate decisions."
+    "7:15 to 7:30 AM CT: the European Central Bank decision, then US jobless claims, housing starts and the Philadelphia Fed survey.",
+    "Whether the chip rebound holds after the open. Earlier rallies this week faded.",
+    "After the close: Micron and Nike. Options imply a move of about 8% either way for Micron."
    ]
   }
  ],
- "script": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Wednesday, December sixteenth, twenty twenty-six, and this is your Sunset Session, the full wrap of today's market. The sun is sliding into the water. Gus the wonder dog has been digging holes around the cabana all afternoon. Say good evening, Gus! Here's the final set. The S and P five hundred rose one point two percent to six thousand nine hundred seventy-four. The Nasdaq climbed one and a half percent to twenty-three thousand four hundred forty-eight. The Dow added four tenths of a percent, and the Russell two thousand gained eight tenths. Chip makers carried the day, with a key chip index up six percent. Underneath, it was less glassy. Slightly more New York Stock Exchange stocks fell than rose. And the S and P is still almost eleven percent below its October record. Now the wind and weather. November retail sales were flat, right as expected. Fed Vice Chair Michelle Bowman said inflation remains elevated. Traders now see about an eighty-three percent chance of another rate hike in January. The ten year Treasury yield rose about six basis points to four point nine percent. The dollar gained eight tenths of a percent. Crude oil jumped more than three and a half percent to around seventy-eight dollars, after drones hit tankers near Iraq. Gold fell one point six percent, and bitcoin dropped about three percent. Let's look at the lineup. The big Kahuna today was Jabil. It beat estimates, raised its outlook on A I demand, and hung ten all the way in, up twenty-one percent. Gus, that ride earns you a peanut butter cookie! Micron rose about eight percent on a chip deal with Apple. A M D gained about nine percent, on reports that President Trump is open to more chip sales to China. Alkermes surged twenty-seven percent on strong sleep drug results. The gnarly wipeout was Annexon, which plunged after its late stage drug trial failed. Northrop Grumman fell about three percent, with its Sentinel missile program facing a five year delay. On the tide chart, two reports took on water tonight. Home builder Lennar missed on profit and sales, and its shares fell about nine percent after hours. Furniture maker Miller Knoll also missed, and dropped about seventeen percent. Now some beach talk. Altria and Japan Tobacco raised their bid for Imperial Brands to about thirty-six billion dollars. Google will pay one billion dollars to settle an F T C case over A I tools and children's privacy. And First Majestic is buying fellow miner Endeavour Silver for about two point six billion dollars. Now tomorrow's forecast. At seven thirty A M Central, we get jobless claims, housing starts, and the Philadelphia Fed factory survey. Pending home sales follow at nine. Accenture and General Mills report before the open. Then the big set comes after the close, with Micron and Nike. So soul surfers, wax that board, and catch me tomorrow for Dawn Patrol. Want to check a wave of your own? Type any stock, E T F, or futures contract into the Check a Wave box on the page, and Surf Daddy will call it for you. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
+ "script": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Thursday, December seventeenth, twenty twenty-six, and this is your Market Surf Report. My co-anchor has been guarding the cabana from one very suspicious seagull. Give the folks a hello, Gus the wonder dog! Let's check the swell. S and P five hundred futures are up about one point two percent. Nasdaq one hundred futures are up about one point eight. The Dow and the Russell two thousand are each up about half a percent. It's early, so that can fade. The ten year Treasury yield is near four point nine three percent. The dollar is easing off a twenty-one month high. Crude oil is up two percent, near eighty dollars, after tanker attacks. Gold and bitcoin are higher too. Japan's Nikkei jumped three percent, and Europe is higher. Now the wind and weather. At seven thirty A M Central, we get jobless claims, housing starts, and the Philadelphia Fed factory survey. The Bank of England and the European Central Bank are both expected to raise rates this morning. Here at home, traders see about an eighty percent chance of another Fed hike in January. On the tide chart, Accenture topped estimates, with revenue of nineteen point four billion dollars. But currency moves trimmed its profit outlook. General Mills, Cintas and CarMax are also due before the open. In the lineup, chip makers are first to drop in. Nvidia is up about five percent, on a report that Anthropic may raise seventeen billion dollars to buy its chips. That's a five star wave, Gus! Come get your bacon biscuit! A M D and Micron are each up around four percent. Now the wipeouts. Furniture maker Miller Knoll is down about sixteen percent after cutting its forecast. Lennar is down more than seven percent, after a profit miss. That housing water looks gnarly. Now some beach talk. T S M C plans a twenty-two billion dollar chip plant in Texas. Commerce Secretary Howard Lutnick faces senators at eight A M Central, with chip exports in focus. And Robinhood wants to become a national trust bank. That grommet is growing up. Sets to watch? The seven thirty data, the chip bounce, and the big one, Micron and Nike after the close. Chip fans are stoked, and a little nervous. Want to check a wave of your own? Type any stock, E T F, or futures contract into the Check a Wave box on the page, and Surf Daddy will call it for you. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
  "sources": [
   {
-   "title": "AP via Yahoo Finance: index closes",
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html"
+   "title": "TipRanks: Stock market today, Dec 17",
+   "url": "https://www.tipranks.com/news/stock-market-today-dec-17-tech-stocks-lead-rebound-as-investors-await-micron-earnings"
   },
   {
-   "title": "Investing.com: close of trade",
-   "url": "https://www.investing.com/news/stock-market-news/us-stocks-higher-at-close-of-trade-dow-jones-industrial-average-up-042-5091056"
+   "title": "Reuters via WHTC: Wall St futures rise",
+   "url": "https://whtc.com/2026/12/17/wall-st-futures-rise-as-chips-extend-rally-micron-results-awaited/"
   },
   {
-   "title": "The Company Chronicle: stocks close higher",
-   "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+   "title": "Yahoo Finance live blog, Dec 17",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
   },
   {
-   "title": "Invezz: Nasdaq closes higher",
-   "url": "https://invezz.com/news/2026/12/16/nasdaq-closes-1-4-higher-as-chipmakers-rally-micron-jumps-on-apple-deal/"
+   "title": "Saxo: Market Quick Take",
+   "url": "https://www.home.saxo/en-ch/content/articles/macro/market-quick-take---chipmakers-lead-wall-street-rebound-while-oil-climbs-again---17-december-2026-17122026"
   },
   {
-   "title": "TipRanks: market close",
-   "url": "https://www.tipranks.com/news/u-s-stock-market-closes-higher-for-the-first-time-in-nearly-two-weeks"
+   "title": "FXStreet: Dollar index",
+   "url": "https://www.fxstreet.com/news/united-states-dollar-index-corrects-to-near-10620-outlook-remains-firm-202612171135"
   },
   {
-   "title": "Investrade: Market Review",
-   "url": "https://investrade.com/market-review-december-16-2026/"
+   "title": "Yahoo Finance: Oil prices climb",
+   "url": "https://finance.yahoo.com/energy/articles/oil-prices-climb-second-day-102702819.html"
   },
   {
-   "title": "Investrade: Mid-Morning Look",
-   "url": "https://investrade.com/mid-morning-look-december-16-2026/"
+   "title": "BNN Bloomberg: Global shares advance",
+   "url": "https://www.bnnbloomberg.ca/markets/2026/12/17/global-shares-advance-and-us-futures-gain-after-wall-street-rallies-to-its-best-day-in-weeks/"
   },
   {
-   "title": "Vista Partners: closing recap",
-   "url": "https://vistapglobal.com/stocks-rebound-as-chips-roar-back-sp-500-gains-1-17-on-december-16-2026-aapl-4ag-amd-amzn-ant-dis-eprx-googl-hl-jbl-modd-mu-nvda-panw-pltr-ser-spcx-tsla/"
+   "title": "Reuters via Yahoo: European shares",
+   "url": "https://finance.yahoo.com/economy/policy/articles/european-shares-jump-snap-5-084302734.html"
   },
   {
-   "title": "Longbridge: top gainers",
-   "url": "https://longbridge.com/en/news/308977281"
+   "title": "Oninvest: Morning in New York",
+   "url": "https://en.oninvest.com/article/morning-in-new-york-micron-needs-to-build-on-its-success-among-buyers"
   },
   {
-   "title": "Investing.com: Lennar results",
-   "url": "https://www.investing.com/news/earnings/lennar-stock-drops-9-after-q4-earnings-and-revenue-miss-5091123"
+   "title": "Accenture first-quarter results",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/accenture-reports-first-quarter-fiscal-113800121.html"
   },
   {
-   "title": "Benzinga: MillerKnoll results",
-   "url": "https://www.benzinga.com/markets/earnings/26/12/64232708/mlkn-earnings-q2-fy2027"
+   "title": "TipRanks: Accenture vs consensus",
+   "url": "https://www.tipranks.com/news/the-fly/accenture-reports-q1-gaap-eps-4-06-consensus-3-94-thefly-news"
   },
   {
-   "title": "Claims Journal: Google settlement",
-   "url": "https://www.claimsjournal.com/news/national/2026/12/16/341890.htm"
+   "title": "Benzinga: Stocks moving premarket",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64236943/why-autonomix-medical-shares-are-trading-higher-by-around-40-here-are-20-stocks-moving-premarket"
   },
   {
-   "title": "Tobacco Reporter: Imperial bid",
-   "url": "https://tobaccoreporter.com/2026/12/16/altria-jt-raise-imperial-offer-to-38-per-share/"
+   "title": "Reuters via The Star: Anthropic financing",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/17/goldman-apollo-in-talks-for-anthropic039s-17-billion-chip-financing-bloomberg-news-reports"
   },
   {
-   "title": "Investrade: weekly calendar",
-   "url": "https://investrade.com/weekly-event-calendar-12-14-2026-12-18-2026/"
+   "title": "Economic Weekly: calendar",
+   "url": "https://economicweekly.substack.com/p/economic-weekly-december-12-2026"
   },
   {
-   "title": "TalkMarkets: data forecasts",
-   "url": "https://talkmarkets.com/article/economic-data-forecasts-for-the-week-of-dec-14-2026"
+   "title": "E8 Markets: US data preview",
+   "url": "https://blog.e8markets.com/article/three-us-data-releases-that-could-move-markets-on-thursday-mxr62azt"
+  },
+  {
+   "title": "TipRanks: Earnings today",
+   "url": "https://www.tipranks.com/news/earnings-today-12-17-26-micron-nike-general-mills-and-more-report-earnings"
+  },
+  {
+   "title": "Yahoo Finance: Earnings estimates",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-earnings-trading-risks-acn-210644612.html"
+  },
+  {
+   "title": "HeyGoTrade: Micron and Nike tonight",
+   "url": "https://www.heygotrade.com/en/news/micron-and-nike-report-tonight-after-the-chip-rally/"
   }
  ],
- "script_source": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Wednesday, December sixteenth, twenty twenty-six, and this is your Sunset Session, the full wrap of today's market. The sun is sliding into the water. Gus the wonder dog has been digging holes around the cabana all afternoon. Say good evening, Gus! [BARK] Here's the final set. The S and P five hundred rose one point two percent to six thousand nine hundred seventy-four. The Nasdaq climbed one and a half percent to twenty-three thousand four hundred forty-eight. The Dow added four tenths of a percent, and the Russell two thousand gained eight tenths. Chip makers carried the day, with a key chip index up six percent. Underneath, it was less glassy. Slightly more New York Stock Exchange stocks fell than rose. And the S and P is still almost eleven percent below its October record. Now the wind and weather. November retail sales were flat, right as expected. Fed Vice Chair Michelle Bowman said inflation remains elevated. Traders now see about an eighty-three percent chance of another rate hike in January. The ten year Treasury yield rose about six basis points to four point nine percent. The dollar gained eight tenths of a percent. Crude oil jumped more than three and a half percent to around seventy-eight dollars, after drones hit tankers near Iraq. Gold fell one point six percent, and bitcoin dropped about three percent. Let's look at the lineup. The big Kahuna today was Jabil. It beat estimates, raised its outlook on A I demand, and hung ten all the way in, up twenty-one percent. Gus, that ride earns you a peanut butter cookie! [SNACK] Micron rose about eight percent on a chip deal with Apple. A M D gained about nine percent, on reports that President Trump is open to more chip sales to China. Alkermes surged twenty-seven percent on strong sleep drug results. The gnarly wipeout was Annexon, which plunged after its late stage drug trial failed. Northrop Grumman fell about three percent, with its Sentinel missile program facing a five year delay. On the tide chart, two reports took on water tonight. Home builder Lennar missed on profit and sales, and its shares fell about nine percent after hours. Furniture maker Miller Knoll also missed, and dropped about seventeen percent. Now some beach talk. Altria and Japan Tobacco raised their bid for Imperial Brands to about thirty-six billion dollars. Google will pay one billion dollars to settle an F T C case over A I tools and children's privacy. And First Majestic is buying fellow miner Endeavour Silver for about two point six billion dollars. Now tomorrow's forecast. At seven thirty A M Central, we get jobless claims, housing starts, and the Philadelphia Fed factory survey. Pending home sales follow at nine. Accenture and General Mills report before the open. Then the big set comes after the close, with Micron and Nike. So soul surfers, wax that board, and catch me tomorrow for Dawn Patrol. Want to check a wave of your own? Type any stock, E T F, or futures contract into the Check a Wave box on the page, and Surf Daddy will call it for you. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
+ "script_source": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Thursday, December seventeenth, twenty twenty-six, and this is your Market Surf Report. My co-anchor has been guarding the cabana from one very suspicious seagull. Give the folks a hello, Gus the wonder dog! [BARK] Let's check the swell. S and P five hundred futures are up about one point two percent. Nasdaq one hundred futures are up about one point eight. The Dow and the Russell two thousand are each up about half a percent. It's early, so that can fade. The ten year Treasury yield is near four point nine three percent. The dollar is easing off a twenty-one month high. Crude oil is up two percent, near eighty dollars, after tanker attacks. Gold and bitcoin are higher too. Japan's Nikkei jumped three percent, and Europe is higher. Now the wind and weather. At seven thirty A M Central, we get jobless claims, housing starts, and the Philadelphia Fed factory survey. The Bank of England and the European Central Bank are both expected to raise rates this morning. Here at home, traders see about an eighty percent chance of another Fed hike in January. On the tide chart, Accenture topped estimates, with revenue of nineteen point four billion dollars. But currency moves trimmed its profit outlook. General Mills, Cintas and CarMax are also due before the open. In the lineup, chip makers are first to drop in. Nvidia is up about five percent, on a report that Anthropic may raise seventeen billion dollars to buy its chips. That's a five star wave, Gus! Come get your bacon biscuit! [SNACK] A M D and Micron are each up around four percent. Now the wipeouts. Furniture maker Miller Knoll is down about sixteen percent after cutting its forecast. Lennar is down more than seven percent, after a profit miss. That housing water looks gnarly. Now some beach talk. T S M C plans a twenty-two billion dollar chip plant in Texas. Commerce Secretary Howard Lutnick faces senators at eight A M Central, with chip exports in focus. And Robinhood wants to become a national trust bank. That grommet is growing up. Sets to watch? The seven thirty data, the chip bounce, and the big one, Micron and Nike after the close. Chip fans are stoked, and a little nervous. Want to check a wave of your own? Type any stock, E T F, or futures contract into the Check a Wave box on the page, and Surf Daddy will call it for you. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
  "audio": "report.mp3",
  "captions": [
   {
@@ -224,289 +236,259 @@
   },
   {
    "start": 11.57,
-   "end": 19.91,
-   "text": "It's Wednesday, December sixteenth, twenty twenty-six, and this is your Sunset Session, the full wrap of today's market.",
+   "end": 17.99,
+   "text": "It's Thursday, December seventeenth, twenty twenty-six, and this is your Market Surf Report.",
    "speaker": "surf"
   },
   {
-   "start": 20.19,
-   "end": 22.56,
-   "text": "The sun is sliding into the water.",
+   "start": 18.27,
+   "end": 23.39,
+   "text": "My co-anchor has been guarding the cabana from one very suspicious seagull.",
    "speaker": "surf"
   },
   {
-   "start": 22.84,
-   "end": 28.09,
-   "text": "Gus the wonder dog has been digging holes around the cabana all afternoon.",
+   "start": 23.67,
+   "end": 26.68,
+   "text": "Give the folks a hello, Gus the wonder dog!",
    "speaker": "surf"
   },
   {
-   "start": 28.37,
-   "end": 30.03,
-   "text": "Say good evening, Gus!",
-   "speaker": "surf"
-  },
-  {
-   "start": 30.31,
-   "end": 30.86,
+   "start": 26.96,
+   "end": 27.51,
    "text": "Woof! Woof!",
    "speaker": "gus"
   },
   {
-   "start": 31.14,
-   "end": 32.85,
-   "text": "Here's the final set.",
+   "start": 27.79,
+   "end": 29.37,
+   "text": "Let's check the swell.",
    "speaker": "surf"
   },
   {
-   "start": 33.13,
-   "end": 40.46,
-   "text": "The S and P five hundred rose one point two percent to six thousand nine hundred seventy-four.",
+   "start": 29.65,
+   "end": 34.81,
+   "text": "S and P five hundred futures are up about one point two percent.",
    "speaker": "surf"
   },
   {
-   "start": 40.74,
-   "end": 46.23,
-   "text": "The Nasdaq climbed one and a half percent to twenty-three thousand four hundred forty-eight.",
+   "start": 35.09,
+   "end": 39.4,
+   "text": "Nasdaq one hundred futures are up about one point eight.",
    "speaker": "surf"
   },
   {
-   "start": 46.51,
-   "end": 52.4,
-   "text": "The Dow added four tenths of a percent, and the Russell two thousand gained eight tenths.",
+   "start": 39.68,
+   "end": 44.33,
+   "text": "The Dow and the Russell two thousand are each up about half a percent.",
    "speaker": "surf"
   },
   {
-   "start": 52.68,
-   "end": 57.22,
-   "text": "Chip makers carried the day, with a key chip index up six percent.",
+   "start": 44.61,
+   "end": 46.64,
+   "text": "It's early, so that can fade.",
    "speaker": "surf"
   },
   {
-   "start": 57.5,
-   "end": 59.89,
-   "text": "Underneath, it was less glassy.",
+   "start": 46.92,
+   "end": 51.22,
+   "text": "The ten year Treasury yield is near four point nine three percent.",
    "speaker": "surf"
   },
   {
-   "start": 60.17,
-   "end": 64.09,
-   "text": "Slightly more New York Stock Exchange stocks fell than rose.",
+   "start": 51.5,
+   "end": 54.58,
+   "text": "The dollar is easing off a twenty-one month high.",
    "speaker": "surf"
   },
   {
-   "start": 64.37,
-   "end": 69.94,
-   "text": "And the S and P is still almost eleven percent below its October record.",
+   "start": 54.86,
+   "end": 59.98,
+   "text": "Crude oil is up two percent, near eighty dollars, after tanker attacks.",
    "speaker": "surf"
   },
   {
-   "start": 70.22,
-   "end": 71.99,
+   "start": 60.26,
+   "end": 62.48,
+   "text": "Gold and bitcoin are higher too.",
+   "speaker": "surf"
+  },
+  {
+   "start": 62.76,
+   "end": 66.7,
+   "text": "Japan's Nikkei jumped three percent, and Europe is higher.",
+   "speaker": "surf"
+  },
+  {
+   "start": 66.98,
+   "end": 68.75,
    "text": "Now the wind and weather.",
    "speaker": "surf"
   },
   {
-   "start": 72.27,
-   "end": 76.24,
-   "text": "November retail sales were flat, right as expected.",
-   "speaker": "surf"
-  },
-  {
-   "start": 76.52,
-   "end": 81.21,
-   "text": "Fed Vice Chair Michelle Bowman said inflation remains elevated.",
-   "speaker": "surf"
-  },
-  {
-   "start": 81.49,
-   "end": 87.28,
-   "text": "Traders now see about an eighty-three percent chance of another rate hike in January.",
-   "speaker": "surf"
-  },
-  {
-   "start": 87.56,
-   "end": 93.46,
-   "text": "The ten year Treasury yield rose about six basis points to four point nine percent.",
-   "speaker": "surf"
-  },
-  {
-   "start": 93.74,
-   "end": 96.28,
-   "text": "The dollar gained eight tenths of a percent.",
-   "speaker": "surf"
-  },
-  {
-   "start": 96.56,
-   "end": 104.61,
-   "text": "Crude oil jumped more than three and a half percent to around seventy-eight dollars, after drones hit tankers near Iraq.",
-   "speaker": "surf"
-  },
-  {
-   "start": 104.89,
-   "end": 109.96,
-   "text": "Gold fell one point six percent, and bitcoin dropped about three percent.",
-   "speaker": "surf"
-  },
-  {
-   "start": 110.24,
-   "end": 111.86,
-   "text": "Let's look at the lineup.",
-   "speaker": "surf"
-  },
-  {
-   "start": 112.14,
-   "end": 114.51,
-   "text": "The big Kahuna today was Jabil.",
-   "speaker": "surf"
-  },
-  {
-   "start": 114.79,
-   "end": 122.52,
-   "text": "It beat estimates, raised its outlook on A I demand, and hung ten all the way in, up twenty-one percent.",
-   "speaker": "surf"
-  },
-  {
-   "start": 122.8,
-   "end": 125.93,
-   "text": "Gus, that ride earns you a peanut butter cookie!",
-   "speaker": "surf"
-  },
-  {
-   "start": 126.21,
-   "end": 128.18,
-   "text": "Woof! Crunch, crunch, crunch.",
-   "speaker": "snack"
-  },
-  {
-   "start": 128.46,
-   "end": 132.58,
-   "text": "Micron rose about eight percent on a chip deal with Apple.",
-   "speaker": "surf"
-  },
-  {
-   "start": 132.86,
-   "end": 140.41,
-   "text": "A M D gained about nine percent, on reports that President Trump is open to more chip sales to China.",
-   "speaker": "surf"
-  },
-  {
-   "start": 140.69,
-   "end": 145.04,
-   "text": "Alkermes surged twenty-seven percent on strong sleep drug results.",
-   "speaker": "surf"
-  },
-  {
-   "start": 145.32,
-   "end": 151.47,
-   "text": "The gnarly wipeout was Annexon, which plunged after its late stage drug trial failed.",
-   "speaker": "surf"
-  },
-  {
-   "start": 151.75,
-   "end": 158.57,
-   "text": "Northrop Grumman fell about three percent, with its Sentinel missile program facing a five year delay.",
-   "speaker": "surf"
-  },
-  {
-   "start": 158.85,
-   "end": 162.63,
-   "text": "On the tide chart, two reports took on water tonight.",
-   "speaker": "surf"
-  },
-  {
-   "start": 162.91,
-   "end": 170.06,
-   "text": "Home builder Lennar missed on profit and sales, and its shares fell about nine percent after hours.",
-   "speaker": "surf"
-  },
-  {
-   "start": 170.34,
-   "end": 175.61,
-   "text": "Furniture maker Miller Knoll also missed, and dropped about seventeen percent.",
-   "speaker": "surf"
-  },
-  {
-   "start": 175.89,
-   "end": 177.61,
-   "text": "Now some beach talk.",
-   "speaker": "surf"
-  },
-  {
-   "start": 177.89,
-   "end": 185.45,
-   "text": "Altria and Japan Tobacco raised their bid for Imperial Brands to about thirty-six billion dollars.",
-   "speaker": "surf"
-  },
-  {
-   "start": 185.73,
-   "end": 193.17,
-   "text": "Google will pay one billion dollars to settle an F T C case over A I tools and children's privacy.",
-   "speaker": "surf"
-  },
-  {
-   "start": 193.45,
-   "end": 200.79,
-   "text": "And First Majestic is buying fellow miner Endeavour Silver for about two point six billion dollars.",
-   "speaker": "surf"
-  },
-  {
-   "start": 201.07,
-   "end": 203.1,
-   "text": "Now tomorrow's forecast.",
-   "speaker": "surf"
-  },
-  {
-   "start": 203.38,
-   "end": 211.74,
+   "start": 69.03,
+   "end": 77.4,
    "text": "At seven thirty A M Central, we get jobless claims, housing starts, and the Philadelphia Fed factory survey.",
    "speaker": "surf"
   },
   {
-   "start": 212.02,
-   "end": 214.58,
-   "text": "Pending home sales follow at nine.",
+   "start": 77.68,
+   "end": 84.18,
+   "text": "The Bank of England and the European Central Bank are both expected to raise rates this morning.",
    "speaker": "surf"
   },
   {
-   "start": 214.86,
-   "end": 218.81,
-   "text": "Accenture and General Mills report before the open.",
+   "start": 84.46,
+   "end": 90.35,
+   "text": "Here at home, traders see about an eighty percent chance of another Fed hike in January.",
    "speaker": "surf"
   },
   {
-   "start": 219.09,
-   "end": 223.31,
-   "text": "Then the big set comes after the close, with Micron and Nike.",
+   "start": 90.63,
+   "end": 97.78,
+   "text": "On the tide chart, Accenture topped estimates, with revenue of nineteen point four billion dollars.",
    "speaker": "surf"
   },
   {
-   "start": 223.59,
-   "end": 229.03,
-   "text": "So soul surfers, wax that board, and catch me tomorrow for Dawn Patrol.",
+   "start": 98.06,
+   "end": 101.13,
+   "text": "But currency moves trimmed its profit outlook.",
    "speaker": "surf"
   },
   {
-   "start": 229.31,
-   "end": 231.46,
+   "start": 101.41,
+   "end": 106.27,
+   "text": "General Mills, Cintas and CarMax are also due before the open.",
+   "speaker": "surf"
+  },
+  {
+   "start": 106.55,
+   "end": 110.05,
+   "text": "In the lineup, chip makers are first to drop in.",
+   "speaker": "surf"
+  },
+  {
+   "start": 110.33,
+   "end": 118.8,
+   "text": "Nvidia is up about five percent, on a report that Anthropic may raise seventeen billion dollars to buy its chips.",
+   "speaker": "surf"
+  },
+  {
+   "start": 119.08,
+   "end": 121.32,
+   "text": "That's a five star wave, Gus!",
+   "speaker": "surf"
+  },
+  {
+   "start": 121.6,
+   "end": 123.48,
+   "text": "Come get your bacon biscuit!",
+   "speaker": "surf"
+  },
+  {
+   "start": 123.76,
+   "end": 125.73,
+   "text": "Woof! Crunch, crunch, crunch.",
+   "speaker": "snack"
+  },
+  {
+   "start": 126.01,
+   "end": 129.76,
+   "text": "A M D and Micron are each up around four percent.",
+   "speaker": "surf"
+  },
+  {
+   "start": 130.04,
+   "end": 131.54,
+   "text": "Now the wipeouts.",
+   "speaker": "surf"
+  },
+  {
+   "start": 131.82,
+   "end": 137.58,
+   "text": "Furniture maker Miller Knoll is down about sixteen percent after cutting its forecast.",
+   "speaker": "surf"
+  },
+  {
+   "start": 137.86,
+   "end": 142.1,
+   "text": "Lennar is down more than seven percent, after a profit miss.",
+   "speaker": "surf"
+  },
+  {
+   "start": 142.38,
+   "end": 144.58,
+   "text": "That housing water looks gnarly.",
+   "speaker": "surf"
+  },
+  {
+   "start": 144.86,
+   "end": 146.59,
+   "text": "Now some beach talk.",
+   "speaker": "surf"
+  },
+  {
+   "start": 146.87,
+   "end": 151.73,
+   "text": "T S M C plans a twenty-two billion dollar chip plant in Texas.",
+   "speaker": "surf"
+  },
+  {
+   "start": 152.01,
+   "end": 158.92,
+   "text": "Commerce Secretary Howard Lutnick faces senators at eight A M Central, with chip exports in focus.",
+   "speaker": "surf"
+  },
+  {
+   "start": 159.2,
+   "end": 162.96,
+   "text": "And Robinhood wants to become a national trust bank.",
+   "speaker": "surf"
+  },
+  {
+   "start": 163.24,
+   "end": 165.16,
+   "text": "That grommet is growing up.",
+   "speaker": "surf"
+  },
+  {
+   "start": 165.44,
+   "end": 166.78,
+   "text": "Sets to watch?",
+   "speaker": "surf"
+  },
+  {
+   "start": 167.06,
+   "end": 173.27,
+   "text": "The seven thirty data, the chip bounce, and the big one, Micron and Nike after the close.",
+   "speaker": "surf"
+  },
+  {
+   "start": 173.55,
+   "end": 176.37,
+   "text": "Chip fans are stoked, and a little nervous.",
+   "speaker": "surf"
+  },
+  {
+   "start": 176.65,
+   "end": 178.8,
    "text": "Want to check a wave of your own?",
    "speaker": "surf"
   },
   {
-   "start": 231.74,
-   "end": 241.28,
+   "start": 179.08,
+   "end": 188.62,
    "text": "Type any stock, E T F, or futures contract into the Check a Wave box on the page, and Surf Daddy will call it for you.",
    "speaker": "surf"
   },
   {
-   "start": 241.56,
-   "end": 244.16,
+   "start": 188.9,
+   "end": 191.5,
    "text": "This is information, not advice.",
    "speaker": "surf"
   },
   {
-   "start": 244.44,
-   "end": 249.65,
+   "start": 191.78,
+   "end": 196.98,
    "text": "This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
    "speaker": "surf"
   }
