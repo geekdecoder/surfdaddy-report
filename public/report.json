@@ -1,120 +1,120 @@
 {
  "date": "2026-12-18",
- "title": "Market Surf Report",
- "edition": "Dawn Patrol Edition",
+ "slot": "evening",
+ "title": "Sunset Session",
+ "edition": "Sunset Session",
  "is_sample": false,
- "updated": "Dec 18, 5:55 AM CT",
+ "updated": "Dec 18, 5:00 PM CT",
  "conditions": {
-  "rating": "Fair",
-  "headline": "Chip swell backs off as Micron wipes out on a beat",
-  "summary": "Futures are slightly lower after Thursday's huge tech rally, with Nasdaq futures down about half a percent as Micron slides despite record results. Today is a giant quarterly options expiration, so expect choppy water."
+  "rating": "Epic",
+  "headline": "Third Big Set in a Row: S&P Paddles Back Above 7,300",
+  "summary": "Stocks posted a third straight broad rally on triple-witching Friday, with the S&P 500 up 1.5% and the Nasdaq up 1.9%. Micron and Nike slipped on earnings, while cruise lines, cybersecurity and AppLovin led the gainers."
  },
  "tape": [
   {
-   "label": "S&P fut",
-   "value": "-0.2%",
-   "dir": "down"
+   "label": "S&P 500",
+   "value": "+1.46%",
+   "dir": "up"
   },
   {
-   "label": "Nasdaq fut",
-   "value": "-0.5%",
-   "dir": "down"
+   "label": "Nasdaq",
+   "value": "+1.92%",
+   "dir": "up"
   },
   {
-   "label": "Dow fut",
-   "value": "0.0%",
-   "dir": "flat"
+   "label": "Dow",
+   "value": "+1.23%",
+   "dir": "up"
   },
   {
-   "label": "Russell fut",
-   "value": "0.0%",
-   "dir": "flat"
+   "label": "Russell 2000",
+   "value": "+0.72%",
+   "dir": "up"
   },
   {
    "label": "10-yr",
-   "value": "4.97%",
+   "value": "4.98%",
    "dir": "flat"
   },
   {
    "label": "Dollar",
-   "value": "+0.1%",
+   "value": "+0.4%",
    "dir": "up"
   },
   {
    "label": "Crude",
-   "value": "-1.2%",
+   "value": "$81.25 (-0.3%)",
    "dir": "down"
   },
   {
    "label": "Gold",
-   "value": "-1.1%",
+   "value": "-1.5%",
    "dir": "down"
   },
   {
    "label": "Bitcoin",
-   "value": "-1.3%",
+   "value": "~$46K (futures -1%)",
    "dir": "down"
   },
   {
    "label": "VIX",
-   "value": "20.4",
+   "value": "-15%, under 17.5",
    "dir": "down"
   }
  ],
  "sections": [
   {
-   "id": "swell",
-   "surf": "The Swell",
-   "title": "Futures & Overnight",
+   "id": "close",
+   "surf": "The Final Set",
+   "title": "Closing Bell",
    "items": [
-    "S&P 500 futures are down about 0.2% and Nasdaq-100 futures about 0.5% as of roughly 5:30 AM ET; Dow futures are flat.",
-    "Russell 2000 futures are roughly flat in early, thin trading.",
-    "This follows Thursday's surge: S&P 500 up 3.2%, Nasdaq Composite up 4.1%, Dow up about 1,057 points, and the Philadelphia chip index up about 8.6%.",
-    "The 10-year Treasury yield sits near 4.97% and the 2-year near 4.79%; the dollar index is little changed near 106.1.",
-    "WTI crude is down about 1.2% near $80 but still headed for a weekly gain above 5% after attacks on oil tankers; gold is down about 1.1% near $3,650.",
-    "Bitcoin is down about 1.3% near $44,300; the VIX closed Thursday at 20.4, down 14%.",
-    "Asia: Japan's Nikkei rose about 1.2% even as the Bank of Japan hiked to 1.5%, its highest rate since 1995; Hong Kong gained, South Korea and mainland China were mixed.",
-    "Europe: little changed to slightly higher after gaining more than 1% on Thursday."
+    "The S&P 500 rose 1.46% to about 7,301, its third straight gain of more than 1%.",
+    "The Nasdaq Composite gained 1.92% to about 24,888 and finished near its high of the day.",
+    "The Dow added 1.23%, or about 602 points, to 49,575, and the Russell 2000 rose 0.72% to 2,687.",
+    "Investors kept buying beaten-down tech and consumer names, capping a three-day rebound of roughly 6% for the S&P 500 and 7.7% for the Nasdaq.",
+    "Quarterly triple-witching options expiration boosted volume and added some intraday chop.",
+    "Breadth was strong: the equal-weight S&P 500 rose 1.1%, and a midday count showed about 441 S&P 500 stocks higher.",
+    "Consumer discretionary and cybersecurity led, while chip stocks paused after a big two-day run and gold miners fell with metals."
    ]
   },
   {
    "id": "wind",
    "surf": "Wind & Weather",
-   "title": "Macro & Economic Calendar",
+   "title": "Macro & Fed",
    "items": [
-    "7:30 AM CT: Q3 US current account balance.",
-    "9:00 AM CT: final December University of Michigan consumer sentiment; the preliminary read was 55.7 with year-ahead inflation expectations at 3.5%.",
-    "10:00 AM CT: Fed Governor Michelle Bowman is scheduled to speak.",
-    "The Fed raised rates last week, and futures markets price a high chance of another hike at the January meeting.",
-    "Today is quarterly triple witching, with options tied to more than $9 trillion in securities expiring, per SpotGamma.",
-    "Next Wednesday's PCE inflation report is the next big macro test."
-   ]
-  },
-  {
-   "id": "tide",
-   "surf": "Tide Chart",
-   "title": "Earnings",
-   "items": [
-    "Micron beat on fiscal Q1 with record revenue of $63.61 billion and EPS of $39.93, and guided above estimates, but shares are down about 5% to 6% pre-market on profit-taking and doubts about how long memory prices stay high.",
-    "Nike missed: revenue fell 11% to $11.02 billion with a steep China slump; shares are down about 2% to 3% pre-market.",
-    "BlackBerry beat on earnings and revenue but is down about 4% pre-market.",
-    "Progress Software cut its revenue outlook, citing deals slipping and longer sales cycles.",
-    "Carnival, Darden Restaurants and Winnebago are due to report before the open."
+    "Final December University of Michigan consumer sentiment came in at 56.4, above the 55.7 expected and up from 51.5 in November.",
+    "One-year inflation expectations held at 3.5% and longer-run expectations at 3.2%.",
+    "The third-quarter current account deficit widened to $361.4 billion, about 4.4% of GDP.",
+    "New York Fed President John Williams said rates likely need to go somewhat higher because AI-driven demand is outpacing supply.",
+    "The 10-year Treasury yield ended little changed near 4.98%, the dollar index rose about 0.4%, and the VIX fell about 15% to below 17.5.",
+    "WTI crude finished near $81.25, slightly lower on the day but up about 5% for the week on Middle East shipping attacks, while gold fell about 1.5%."
    ]
   },
   {
    "id": "lineup",
    "surf": "The Lineup",
-   "title": "Stocks in the News",
+   "title": "Biggest Movers",
    "items": [
-    "MU (Micron): -5.5% — record quarter and strong guidance, but investors are cashing in after a big run.",
-    "NKE (Nike): -2.4% — revenue miss and a sharp drop in China sales.",
-    "MSTR (Strategy): -4.6% — bitcoin slipping below $45,000.",
-    "BB (BlackBerry): -3.8% — falling despite a quarterly beat.",
-    "INTC (Intel): -2.8% and AMD: -2.1% — chip names cool off after Thursday's surge.",
-    "NVDA (Nvidia): lower in early trading after a nearly 12% jump Thursday, with a Senate hearing on chip diversion in focus.",
-    "NVO (Novo Nordisk): +0.8% — FDA approved a new fixed-dose combination weight-loss therapy.",
-    "NEXT (NextDecade): higher — TotalEnergies agreed to take 25% stakes in two of its LNG projects, and NextDecade will buy back $121 million of stock."
+    "APP (AppLovin): about +9% — the top gainer in the S&P 500.",
+    "CCL (Carnival): about +6.5% to 7% — record full-year results and a 33% dividend increase.",
+    "NCLH (Norwegian Cruise Line): about +7% — lifted by Carnival's strong report.",
+    "CRWD (CrowdStrike): about +6% — investors kept piling into cybersecurity as a way to play AI growth.",
+    "BB (BlackBerry): about +14% midday — quarterly revenue beat on record QNX sales.",
+    "CSCO (Cisco): hit a new all-time high and led the Dow.",
+    "MU (Micron): about -6% — record results, but cautious comments on memory demand worried investors.",
+    "NKE (Nike): about -6% — quarterly revenue fell 11% and missed estimates, with China still weak."
+   ]
+  },
+  {
+   "id": "tide",
+   "surf": "Tide Chart",
+   "title": "Earnings Today & Tonight",
+   "items": [
+    "Carnival reported record fourth-quarter revenue of about $6.46 billion, raised its dividend 33%, and the stock jumped.",
+    "Darden Restaurants beat on second-quarter sales of $3.29 billion, raised its full-year sales outlook, and rallied about 7%.",
+    "Winnebago missed with first-quarter earnings of 22 cents a share against 33 cents expected and cut its outlook; the stock fell.",
+    "Micron, Nike and BlackBerry reported Thursday after the bell and were among today's biggest movers.",
+    "No major companies reported after Friday's close."
    ]
   },
   {
@@ -122,59 +122,54 @@
    "surf": "Beach Talk",
    "title": "Business News",
    "items": [
-    "Commerce Secretary Howard Lutnick faced bipartisan questions in the Senate over an alleged scheme to divert Nvidia AI chips to China; lawmakers plan to seek testimony from Nvidia's board.",
-    "Anthropic joins the Nasdaq-100 on Monday, replacing CoreWeave; Cheniere Energy and Roivant Sciences join the S&P 500.",
-    "Central banks are tightening: the Bank of Japan and the European Central Bank both raised rates this week, while the Bank of England held in a close 5-4 vote.",
-    "Oil is on track for a big weekly gain after Iranian attacks on tankers kept supply worries alive."
+    "AstraZeneca agreed to buy Rhythm Pharmaceuticals for about $10.1 billion, or $128 a share in cash plus milestone payments.",
+    "Harmony Biosciences agreed to buy Neurelis for $585 million in cash plus milestones.",
+    "Cable company Optimum filed for Chapter 11 in a plan to wipe out about $17.9 billion of debt, handing control to creditors.",
+    "Brightspeed filed for Chapter 11 to restructure about $12 billion of debt.",
+    "PayPal is reportedly exploring a sale of its Zettle business."
    ]
   },
   {
-   "id": "watch",
-   "surf": "Sets to Watch",
-   "title": "What to Watch Today",
+   "id": "tomorrow",
+   "surf": "Tomorrow's Forecast",
+   "title": "On Deck",
    "items": [
-    "Triple witching could bring sharp swings, especially near the open and the close.",
-    "Whether chip stocks hold Thursday's gains with Micron under pressure.",
-    "9:00 AM CT Michigan sentiment and inflation expectations, then Fed Governor Bowman at 10:00 AM CT."
+    "Markets are closed for the weekend; trading resumes Monday, December 21.",
+    "Monday: Chicago Fed National Activity Index for November at 7:30 AM CT; no major earnings or Fed speakers are scheduled.",
+    "Tuesday: Consumer confidence at 9:00 AM CT; Paychex reports before the open and KB Home after the close.",
+    "Wednesday: November PCE inflation, durable goods and final third-quarter GDP at 7:30 AM CT, then new home sales at 9:00 AM CT.",
+    "Thursday, Christmas Eve: stocks close early at noon CT, and markets are closed Friday for Christmas."
    ]
   }
  ],
- "script": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Friday, December eighteenth, twenty twenty-six, and this is your Market Surf Report. My co-anchor Gus the wonder dog is here in his holiday bandana. Give the crew a holiday hello, Gus! Conditions on this Dawn Patrol are fair. Stock futures are slightly lower. S and P five hundred futures are down about two tenths of a percent. Nasdaq one hundred futures are down about half a percent. Dow and Russell two thousand futures are about flat. That's after a gnarly rally yesterday, with the Nasdaq up four percent and chip stocks posting their best day in more than twenty years. The ten year Treasury yield is near four point nine seven percent. Crude oil is down about one percent, near eighty dollars. Gold is down about one percent. Bitcoin is off about one percent, near forty four thousand dollars. Overseas, Japan rose about one percent even after the Bank of Japan raised rates to their highest level since nineteen ninety five. Now the wind and weather. At nine A M Central comes final consumer sentiment from the University of Michigan. At ten A M Central, Fed Governor Bowman speaks. The Fed raised rates last week, and markets are betting on another hike in January. And today is triple witching, with more than nine trillion dollars in options expiring. That can stir up some choppy sets. Over on the tide chart, Micron posted a record quarter and beat estimates, but the stock is down about five percent before the bell. Investors are taking profits after a huge ride. Even Soul Surfers take a breather after a big set. Nike missed on sales, with a steep drop in China, and is down about two to three percent. Carnival and Darden report before the open. In the lineup, Strategy is down about four and a half percent as bitcoin slips. Novo Nordisk fans are stoked, with the stock up nearly one percent after the F D A approved a new weight loss combination therapy. And NextDecade is catching a wave after TotalEnergies agreed to take stakes in two of its gas export projects. That calls for a treat, Gus! Here you go, buddy! On the beach, the Commerce Secretary faced tough Senate questions about Nvidia chips allegedly diverted to China. Sets to watch today: triple witching swings at the open and close, whether chip stocks hold yesterday's gains, and Governor Bowman at ten. Want my call on a stock, E T F or futures contract? Type it into the Check a Wave box on the page, and I'll tell you how that wave is breaking. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
+ "script": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Friday, December eighteenth, twenty twenty-six, and this is your Sunset Session, the full wrap of today's market. The sun is sliding into the water on the last set of the week. Gus the wonder dog is curled up on his beach towel with sand on his nose after a long day of wave watching. Say good evening, Gus! Now let's paddle out through the final set. This was a big one, folks. The S and P five hundred rose one and a half percent to about seven thousand three hundred one. That's its third straight day up more than one percent. The Nasdaq jumped almost two percent to about twenty four thousand eight hundred eighty eight, and it closed near the high of the day. The Dow added about six hundred points, or one point two percent, to forty nine thousand five hundred seventy five. Small caps came along too, with the Russell two thousand up about seven tenths of a percent. It was triple witching Friday, so options expiration brought heavy volume and some gnarly chop along the way. But breadth was strong, with most stocks in the S and P riding higher. Consumer stocks and cybersecurity led, and we're totally stoked. Chip stocks took a breather after a huge two-day run. Now the wind and weather. Consumer sentiment from the University of Michigan came in better than expected. New York Fed President John Williams said rates likely need to go somewhat higher, because demand from A I is outpacing supply. The ten-year Treasury yield ended little changed near four point nine eight percent. The dollar rose about four tenths of a percent. Crude oil finished near eighty one dollars, slightly lower today but up about five percent for the week. Gold slipped about one and a half percent. Bitcoin hovered near forty six thousand dollars. And the VIX, the fear gauge, dropped about fifteen percent. Let's check the lineup. Carnival hung ten on record results and a thirty three percent dividend hike, up about seven percent, and it pulled Norwegian Cruise Line up about seven percent too. Gus, those cruise ships rode that wave right into the harbor. That's worth a biscuit! Here you go, buddy! AppLovin was the top gainer in the S and P, up about nine percent. CrowdStrike climbed about six percent as cybersecurity stayed hot. BlackBerry popped on record sales of its car software. Cisco hit a new all-time high and led the Dow. On the wipeout side, Micron fell about six percent on worries about memory demand. And Nike fell about six percent after revenue dropped eleven percent and missed estimates. Over on the tide chart, Darden Restaurants beat on sales and raised its outlook, and the stock rallied about seven percent. Winnebago missed and cut its outlook. In beach talk, AstraZeneca agreed to buy Rhythm Pharmaceuticals for about ten billion dollars. Cable company Optimum filed for bankruptcy to cut about eighteen billion dollars of debt. Now the forecast. Markets rest this weekend. The big swell comes Wednesday at seven thirty A M Central, with P C E inflation, durable goods and final G D P. Stocks close early at noon Central on Christmas Eve, and markets are closed Friday for Christmas. So wax that board and catch the Dawn Patrol on Monday. Got a stock, E T F or futures contract on your mind? Look it up in the Check a Wave box on the page, and Surf Daddy will call it for you. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
  "sources": [
   {
-   "title": "TipRanks: Stock Market Today, Dec. 18",
-   "url": "https://www.tipranks.com/news/stock-market-today-dec-18-micron-mu-slides-despite-q1-earnings-beat-weighing-on-futures-after-tech-rally"
+   "title": "Motley Fool: Stock Market Today, Dec. 18",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/"
   },
   {
-   "title": "Saxo Market Quick Take, Dec 18",
-   "url": "https://home.saxo/en-gb/content/articles/macro/market-quick-take---huge-options-expiry-day-ahead-after-massive-tech-rally---18-december-2026-18122026"
+   "title": "Motley Fool: Stock Market Midday, Dec. 18",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-midday-dec-18-market-rise-makes-santa-rally-seem-possible-blackberry-soars-14/"
   },
   {
-   "title": "Invezz: 5 things before Wall Street opens",
-   "url": "https://invezz.com/news/2026/12/18/wall-street-today-9-trillion-options-expiry-december-18-2026/"
+   "title": "Investrade: Market Review Dec. 18",
+   "url": "https://investrade.com/market-review-december-18-2026/"
   },
   {
-   "title": "MarketScreener/Reuters: Futures dip as chip rally pauses",
-   "url": "https://www.marketscreener.com/news/us-stock-futures-dip-as-chip-rally-pauses-micron-nike-slide-after-results-ce7850ddd08ef62d"
+   "title": "TheStreet Pro: Stock Market Today Dec. 18",
+   "url": "https://pro.thestreet.com/stock-market-today/2026-12-18"
   },
   {
-   "title": "Benzinga: Stock Market Today",
-   "url": "https://www.benzinga.com/markets/equities/26/12/64283064/stock-market-today-dow-sp-500-futures-mixed-after-howard-lutnick-faces-scrutiny-at-nvidia-hearing-mu-ske-nvo-in-focus"
+   "title": "Benzinga: Deal Dispatch",
+   "url": "https://www.benzinga.com/m-a/26/12/64309978/deal-dispatch-astrazeneca-acquires-rhythm-for-10-1b-cellebrite-buys-vetric-for-60m-optimum-bankruptcy"
   },
   {
-   "title": "Benzinga: Stocks to watch Friday",
-   "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64282019/micron-carnival-and-3-stocks-to-watch-heading-into-friday"
-  },
-  {
-   "title": "Seeking Alpha: Biggest stock movers Friday",
-   "url": "https://seekingalpha.com/news/4684263-biggest-stock-movers-friday-bb-mu-and-more"
-  },
-  {
-   "title": "IC Markets: Nasdaq futures slide",
-   "url": "https://www.ic.com/blog/nasdaq-futures-slide-as-micron-shares-weigh-on-tech-18th-december-2026-ic/"
+   "title": "Investrade: Weekly Event Calendar Dec. 21-25",
+   "url": "https://investrade.com/weekly-event-calendar-12-21-2026-12-25-2026/"
   }
  ],
- "script_source": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Friday, December eighteenth, twenty twenty-six, and this is your Market Surf Report. My co-anchor Gus the wonder dog is here in his holiday bandana. Give the crew a holiday hello, Gus! [BARK] Conditions on this Dawn Patrol are fair. Stock futures are slightly lower. S and P five hundred futures are down about two tenths of a percent. Nasdaq one hundred futures are down about half a percent. Dow and Russell two thousand futures are about flat. That's after a gnarly rally yesterday, with the Nasdaq up four percent and chip stocks posting their best day in more than twenty years. The ten year Treasury yield is near four point nine seven percent. Crude oil is down about one percent, near eighty dollars. Gold is down about one percent. Bitcoin is off about one percent, near forty four thousand dollars. Overseas, Japan rose about one percent even after the Bank of Japan raised rates to their highest level since nineteen ninety five. Now the wind and weather. At nine A M Central comes final consumer sentiment from the University of Michigan. At ten A M Central, Fed Governor Bowman speaks. The Fed raised rates last week, and markets are betting on another hike in January. And today is triple witching, with more than nine trillion dollars in options expiring. That can stir up some choppy sets. Over on the tide chart, Micron posted a record quarter and beat estimates, but the stock is down about five percent before the bell. Investors are taking profits after a huge ride. Even Soul Surfers take a breather after a big set. Nike missed on sales, with a steep drop in China, and is down about two to three percent. Carnival and Darden report before the open. In the lineup, Strategy is down about four and a half percent as bitcoin slips. Novo Nordisk fans are stoked, with the stock up nearly one percent after the F D A approved a new weight loss combination therapy. And NextDecade is catching a wave after TotalEnergies agreed to take stakes in two of its gas export projects. That calls for a treat, Gus! Here you go, buddy! [SNACK] On the beach, the Commerce Secretary faced tough Senate questions about Nvidia chips allegedly diverted to China. Sets to watch today: triple witching swings at the open and close, whether chip stocks hold yesterday's gains, and Governor Bowman at ten. Want my call on a stock, E T F or futures contract? Type it into the Check a Wave box on the page, and I'll tell you how that wave is breaking. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
+ "script_source": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Friday, December eighteenth, twenty twenty-six, and this is your Sunset Session, the full wrap of today's market. The sun is sliding into the water on the last set of the week. Gus the wonder dog is curled up on his beach towel with sand on his nose after a long day of wave watching. Say good evening, Gus! [BARK] Now let's paddle out through the final set. This was a big one, folks. The S and P five hundred rose one and a half percent to about seven thousand three hundred one. That's its third straight day up more than one percent. The Nasdaq jumped almost two percent to about twenty four thousand eight hundred eighty eight, and it closed near the high of the day. The Dow added about six hundred points, or one point two percent, to forty nine thousand five hundred seventy five. Small caps came along too, with the Russell two thousand up about seven tenths of a percent. It was triple witching Friday, so options expiration brought heavy volume and some gnarly chop along the way. But breadth was strong, with most stocks in the S and P riding higher. Consumer stocks and cybersecurity led, and we're totally stoked. Chip stocks took a breather after a huge two-day run. Now the wind and weather. Consumer sentiment from the University of Michigan came in better than expected. New York Fed President John Williams said rates likely need to go somewhat higher, because demand from A I is outpacing supply. The ten-year Treasury yield ended little changed near four point nine eight percent. The dollar rose about four tenths of a percent. Crude oil finished near eighty one dollars, slightly lower today but up about five percent for the week. Gold slipped about one and a half percent. Bitcoin hovered near forty six thousand dollars. And the VIX, the fear gauge, dropped about fifteen percent. Let's check the lineup. Carnival hung ten on record results and a thirty three percent dividend hike, up about seven percent, and it pulled Norwegian Cruise Line up about seven percent too. Gus, those cruise ships rode that wave right into the harbor. That's worth a biscuit! Here you go, buddy! [SNACK] AppLovin was the top gainer in the S and P, up about nine percent. CrowdStrike climbed about six percent as cybersecurity stayed hot. BlackBerry popped on record sales of its car software. Cisco hit a new all-time high and led the Dow. On the wipeout side, Micron fell about six percent on worries about memory demand. And Nike fell about six percent after revenue dropped eleven percent and missed estimates. Over on the tide chart, Darden Restaurants beat on sales and raised its outlook, and the stock rallied about seven percent. Winnebago missed and cut its outlook. In beach talk, AstraZeneca agreed to buy Rhythm Pharmaceuticals for about ten billion dollars. Cable company Optimum filed for bankruptcy to cut about eighteen billion dollars of debt. Now the forecast. Markets rest this weekend. The big swell comes Wednesday at seven thirty A M Central, with P C E inflation, durable goods and final G D P. Stocks close early at noon Central on Christmas Eve, and markets are closed Friday for Christmas. So wax that board and catch the Dawn Patrol on Monday. Got a stock, E T F or futures contract on your mind? Look it up in the Check a Wave box on the page, and Surf Daddy will call it for you. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
  "audio": "report.mp3",
  "captions": [
   {
@@ -191,229 +186,301 @@
   },
   {
    "start": 11.57,
-   "end": 17.8,
-   "text": "It's Friday, December eighteenth, twenty twenty-six, and this is your Market Surf Report.",
+   "end": 19.7,
+   "text": "It's Friday, December eighteenth, twenty twenty-six, and this is your Sunset Session, the full wrap of today's market.",
    "speaker": "surf"
   },
   {
-   "start": 18.08,
-   "end": 22.96,
-   "text": "My co-anchor Gus the wonder dog is here in his holiday bandana.",
+   "start": 19.98,
+   "end": 23.92,
+   "text": "The sun is sliding into the water on the last set of the week.",
    "speaker": "surf"
   },
   {
-   "start": 23.24,
-   "end": 25.63,
-   "text": "Give the crew a holiday hello, Gus!",
+   "start": 24.2,
+   "end": 31.93,
+   "text": "Gus the wonder dog is curled up on his beach towel with sand on his nose after a long day of wave watching.",
    "speaker": "surf"
   },
   {
-   "start": 25.91,
-   "end": 26.46,
+   "start": 32.21,
+   "end": 33.87,
+   "text": "Say good evening, Gus!",
+   "speaker": "surf"
+  },
+  {
+   "start": 34.15,
+   "end": 34.7,
    "text": "Woof! Woof!",
    "speaker": "gus"
   },
   {
-   "start": 26.74,
-   "end": 29.52,
-   "text": "Conditions on this Dawn Patrol are fair.",
+   "start": 34.98,
+   "end": 37.86,
+   "text": "Now let's paddle out through the final set.",
    "speaker": "surf"
   },
   {
-   "start": 29.8,
-   "end": 32.06,
-   "text": "Stock futures are slightly lower.",
+   "start": 38.14,
+   "end": 39.89,
+   "text": "This was a big one, folks.",
    "speaker": "surf"
   },
   {
-   "start": 32.34,
-   "end": 37.58,
-   "text": "S and P five hundred futures are down about two tenths of a percent.",
+   "start": 40.17,
+   "end": 46.95,
+   "text": "The S and P five hundred rose one and a half percent to about seven thousand three hundred one.",
    "speaker": "surf"
   },
   {
-   "start": 37.86,
-   "end": 42.11,
-   "text": "Nasdaq one hundred futures are down about half a percent.",
+   "start": 47.23,
+   "end": 50.6,
+   "text": "That's its third straight day up more than one percent.",
    "speaker": "surf"
   },
   {
-   "start": 42.39,
-   "end": 46.02,
-   "text": "Dow and Russell two thousand futures are about flat.",
+   "start": 50.88,
+   "end": 59.31,
+   "text": "The Nasdaq jumped almost two percent to about twenty four thousand eight hundred eighty eight, and it closed near the high of the day.",
    "speaker": "surf"
   },
   {
-   "start": 46.3,
-   "end": 55.51,
-   "text": "That's after a gnarly rally yesterday, with the Nasdaq up four percent and chip stocks posting their best day in more than twenty years.",
+   "start": 59.59,
+   "end": 68.14,
+   "text": "The Dow added about six hundred points, or one point two percent, to forty nine thousand five hundred seventy five.",
    "speaker": "surf"
   },
   {
-   "start": 55.79,
-   "end": 60.27,
-   "text": "The ten year Treasury yield is near four point nine seven percent.",
+   "start": 68.42,
+   "end": 74.76,
+   "text": "Small caps came along too, with the Russell two thousand up about seven tenths of a percent.",
    "speaker": "surf"
   },
   {
-   "start": 60.55,
-   "end": 64.35,
-   "text": "Crude oil is down about one percent, near eighty dollars.",
+   "start": 75.04,
+   "end": 82.98,
+   "text": "It was triple witching Friday, so options expiration brought heavy volume and some gnarly chop along the way.",
    "speaker": "surf"
   },
   {
-   "start": 64.63,
-   "end": 66.98,
-   "text": "Gold is down about one percent.",
+   "start": 83.26,
+   "end": 87.91,
+   "text": "But breadth was strong, with most stocks in the S and P riding higher.",
    "speaker": "surf"
   },
   {
-   "start": 67.26,
-   "end": 72.16,
-   "text": "Bitcoin is off about one percent, near forty four thousand dollars.",
+   "start": 88.19,
+   "end": 92.84,
+   "text": "Consumer stocks and cybersecurity led, and we're totally stoked.",
    "speaker": "surf"
   },
   {
-   "start": 72.44,
-   "end": 82.24,
-   "text": "Overseas, Japan rose about one percent even after the Bank of Japan raised rates to their highest level since nineteen ninety five.",
+   "start": 93.12,
+   "end": 96.55,
+   "text": "Chip stocks took a breather after a huge two-day run.",
    "speaker": "surf"
   },
   {
-   "start": 82.52,
-   "end": 84.29,
+   "start": 96.83,
+   "end": 98.6,
    "text": "Now the wind and weather.",
    "speaker": "surf"
   },
   {
-   "start": 84.57,
-   "end": 91.01,
-   "text": "At nine A M Central comes final consumer sentiment from the University of Michigan.",
+   "start": 98.88,
+   "end": 104.34,
+   "text": "Consumer sentiment from the University of Michigan came in better than expected.",
    "speaker": "surf"
   },
   {
-   "start": 91.29,
-   "end": 94.81,
-   "text": "At ten A M Central, Fed Governor Bowman speaks.",
+   "start": 104.62,
+   "end": 113.88,
+   "text": "New York Fed President John Williams said rates likely need to go somewhat higher, because demand from A I is outpacing supply.",
    "speaker": "surf"
   },
   {
-   "start": 95.09,
-   "end": 100.76,
-   "text": "The Fed raised rates last week, and markets are betting on another hike in January.",
+   "start": 114.16,
+   "end": 119.82,
+   "text": "The ten-year Treasury yield ended little changed near four point nine eight percent.",
    "speaker": "surf"
   },
   {
-   "start": 101.04,
-   "end": 107.27,
-   "text": "And today is triple witching, with more than nine trillion dollars in options expiring.",
+   "start": 120.1,
+   "end": 123.15,
+   "text": "The dollar rose about four tenths of a percent.",
    "speaker": "surf"
   },
   {
-   "start": 107.55,
-   "end": 109.88,
-   "text": "That can stir up some choppy sets.",
+   "start": 123.43,
+   "end": 130.49,
+   "text": "Crude oil finished near eighty one dollars, slightly lower today but up about five percent for the week.",
    "speaker": "surf"
   },
   {
-   "start": 110.16,
-   "end": 119.93,
-   "text": "Over on the tide chart, Micron posted a record quarter and beat estimates, but the stock is down about five percent before the bell.",
+   "start": 130.77,
+   "end": 133.33,
+   "text": "Gold slipped about one and a half percent.",
    "speaker": "surf"
   },
   {
-   "start": 120.21,
-   "end": 123.69,
-   "text": "Investors are taking profits after a huge ride.",
+   "start": 133.61,
+   "end": 136.85,
+   "text": "Bitcoin hovered near forty six thousand dollars.",
    "speaker": "surf"
   },
   {
-   "start": 123.97,
-   "end": 127.64,
-   "text": "Even Soul Surfers take a breather after a big set.",
+   "start": 137.13,
+   "end": 141.4,
+   "text": "And the VIX, the fear gauge, dropped about fifteen percent.",
    "speaker": "surf"
   },
   {
-   "start": 127.92,
-   "end": 134.44,
-   "text": "Nike missed on sales, with a steep drop in China, and is down about two to three percent.",
+   "start": 141.68,
+   "end": 143.3,
+   "text": "Let's check the lineup.",
    "speaker": "surf"
   },
   {
-   "start": 134.72,
-   "end": 138.14,
-   "text": "Carnival and Darden report before the open.",
+   "start": 143.58,
+   "end": 155.87,
+   "text": "Carnival hung ten on record results and a thirty three percent dividend hike, up about seven percent, and it pulled Norwegian Cruise Line up about seven percent too.",
    "speaker": "surf"
   },
   {
-   "start": 138.42,
-   "end": 143.71,
-   "text": "In the lineup, Strategy is down about four and a half percent as bitcoin slips.",
+   "start": 156.15,
+   "end": 160.22,
+   "text": "Gus, those cruise ships rode that wave right into the harbor.",
    "speaker": "surf"
   },
   {
-   "start": 143.99,
-   "end": 153.8,
-   "text": "Novo Nordisk fans are stoked, with the stock up nearly one percent after the F D A approved a new weight loss combination therapy.",
+   "start": 160.5,
+   "end": 162.08,
+   "text": "That's worth a biscuit!",
    "speaker": "surf"
   },
   {
-   "start": 154.08,
-   "end": 162.76,
-   "text": "And NextDecade is catching a wave after TotalEnergies agreed to take stakes in two of its gas export projects.",
-   "speaker": "surf"
-  },
-  {
-   "start": 163.04,
-   "end": 164.98,
-   "text": "That calls for a treat, Gus!",
-   "speaker": "surf"
-  },
-  {
-   "start": 165.26,
-   "end": 166.72,
+   "start": 162.36,
+   "end": 163.81,
    "text": "Here you go, buddy!",
    "speaker": "surf"
   },
   {
-   "start": 167.0,
-   "end": 168.97,
+   "start": 164.09,
+   "end": 166.06,
    "text": "Woof! Crunch, crunch, crunch.",
    "speaker": "snack"
   },
   {
-   "start": 169.25,
-   "end": 177.8,
-   "text": "On the beach, the Commerce Secretary faced tough Senate questions about Nvidia chips allegedly diverted to China.",
+   "start": 166.34,
+   "end": 171.25,
+   "text": "AppLovin was the top gainer in the S and P, up about nine percent.",
    "speaker": "surf"
   },
   {
-   "start": 178.08,
-   "end": 188.26,
-   "text": "Sets to watch today: triple witching swings at the open and close, whether chip stocks hold yesterday's gains, and Governor Bowman at ten.",
+   "start": 171.53,
+   "end": 176.48,
+   "text": "CrowdStrike climbed about six percent as cybersecurity stayed hot.",
    "speaker": "surf"
   },
   {
-   "start": 188.54,
-   "end": 192.7,
-   "text": "Want my call on a stock, E T F or futures contract?",
+   "start": 176.76,
+   "end": 180.49,
+   "text": "BlackBerry popped on record sales of its car software.",
    "speaker": "surf"
   },
   {
-   "start": 192.98,
-   "end": 199.59,
-   "text": "Type it into the Check a Wave box on the page, and I'll tell you how that wave is breaking.",
+   "start": 180.77,
+   "end": 184.4,
+   "text": "Cisco hit a new all-time high and led the Dow.",
    "speaker": "surf"
   },
   {
-   "start": 199.87,
-   "end": 202.47,
+   "start": 184.68,
+   "end": 190.74,
+   "text": "On the wipeout side, Micron fell about six percent on worries about memory demand.",
+   "speaker": "surf"
+  },
+  {
+   "start": 191.02,
+   "end": 197.18,
+   "text": "And Nike fell about six percent after revenue dropped eleven percent and missed estimates.",
+   "speaker": "surf"
+  },
+  {
+   "start": 197.46,
+   "end": 206.25,
+   "text": "Over on the tide chart, Darden Restaurants beat on sales and raised its outlook, and the stock rallied about seven percent.",
+   "speaker": "surf"
+  },
+  {
+   "start": 206.53,
+   "end": 209.28,
+   "text": "Winnebago missed and cut its outlook.",
+   "speaker": "surf"
+  },
+  {
+   "start": 209.56,
+   "end": 216.52,
+   "text": "In beach talk, AstraZeneca agreed to buy Rhythm Pharmaceuticals for about ten billion dollars.",
+   "speaker": "surf"
+  },
+  {
+   "start": 216.8,
+   "end": 223.56,
+   "text": "Cable company Optimum filed for bankruptcy to cut about eighteen billion dollars of debt.",
+   "speaker": "surf"
+  },
+  {
+   "start": 223.84,
+   "end": 225.42,
+   "text": "Now the forecast.",
+   "speaker": "surf"
+  },
+  {
+   "start": 225.7,
+   "end": 227.53,
+   "text": "Markets rest this weekend.",
+   "speaker": "surf"
+  },
+  {
+   "start": 227.81,
+   "end": 237.26,
+   "text": "The big swell comes Wednesday at seven thirty A M Central, with P C E inflation, durable goods and final G D P.",
+   "speaker": "surf"
+  },
+  {
+   "start": 237.54,
+   "end": 244.22,
+   "text": "Stocks close early at noon Central on Christmas Eve, and markets are closed Friday for Christmas.",
+   "speaker": "surf"
+  },
+  {
+   "start": 244.5,
+   "end": 248.6,
+   "text": "So wax that board and catch the Dawn Patrol on Monday.",
+   "speaker": "surf"
+  },
+  {
+   "start": 248.88,
+   "end": 253.12,
+   "text": "Got a stock, E T F or futures contract on your mind?",
+   "speaker": "surf"
+  },
+  {
+   "start": 253.4,
+   "end": 259.06,
+   "text": "Look it up in the Check a Wave box on the page, and Surf Daddy will call it for you.",
+   "speaker": "surf"
+  },
+  {
+   "start": 259.34,
+   "end": 261.94,
    "text": "This is information, not advice.",
    "speaker": "surf"
   },
   {
-   "start": 202.75,
-   "end": 207.96,
+   "start": 262.22,
+   "end": 267.42,
    "text": "This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
    "speaker": "surf"
   }
