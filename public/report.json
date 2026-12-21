@@ -1,115 +1,117 @@
 {
  "date": "2026-12-21",
- "title": "Market Surf Report",
- "edition": "Dawn Patrol Edition · Week Ahead",
+ "slot": "evening",
+ "title": "Sunset Session",
+ "edition": "Sunset Session",
  "is_sample": false,
- "updated": "Dec 21, 5:55 AM CT",
+ "updated": "Dec 21, 4:58 PM CT",
  "conditions": {
-  "rating": "Fair",
-  "headline": "Chip and megacap swell rolls into a short Christmas week",
-  "summary": "Futures are modestly higher, led by Nasdaq, after a strong Friday. The 10-year yield sits near 5 percent and Wednesday's PCE inflation report is the week's big test."
+  "rating": "Good",
+  "headline": "Four in a row: megacaps and motors carry the swell as yields top 5%",
+  "summary": "Stocks rose for a fourth straight day, led by Alphabet, Meta and a surge in automakers, while chip stocks lagged. The 10-year Treasury yield climbed back above 5% as markets braced for Fed rate hikes in 2027."
  },
  "tape": [
   {
-   "label": "S&P fut",
-   "value": "+0.4%",
+   "label": "S&P 500",
+   "value": "+0.66%",
    "dir": "up"
   },
   {
-   "label": "Nasdaq fut",
-   "value": "+0.6%",
+   "label": "Nasdaq",
+   "value": "+0.52%",
    "dir": "up"
   },
   {
-   "label": "Dow fut",
-   "value": "+0.1%",
+   "label": "Dow",
+   "value": "+0.45%",
    "dir": "up"
   },
   {
-   "label": "Russell fut",
-   "value": "+0.2%",
+   "label": "Russell 2000",
+   "value": "+0.32%",
    "dir": "up"
   },
   {
    "label": "10-yr",
-   "value": "4.98%",
+   "value": "5.01%",
    "dir": "up"
   },
   {
    "label": "Dollar",
-   "value": "106.3",
-   "dir": "flat"
-  },
-  {
-   "label": "Crude",
-   "value": "-0.5%",
+   "value": "-0.1%",
    "dir": "down"
   },
   {
+   "label": "Crude",
+   "value": "+1.2%",
+   "dir": "up"
+  },
+  {
    "label": "Gold",
-   "value": "-0.8%",
+   "value": "-1.1%",
    "dir": "down"
   },
   {
    "label": "Bitcoin",
-   "value": "-2.4%",
+   "value": "-3.2%",
    "dir": "down"
   },
   {
    "label": "VIX",
-   "value": "17.7",
-   "dir": "up"
+   "value": "17.00",
+   "dir": "down"
   }
  ],
  "sections": [
   {
-   "id": "swell",
-   "surf": "The Swell",
-   "title": "Futures & Overnight",
+   "id": "close",
+   "surf": "The Final Set",
+   "title": "Closing Bell",
    "items": [
-    "Around 5:20 AM ET, S&P 500 futures were up about 0.4%, Nasdaq-100 futures up about 0.6% and Dow futures up about 0.1%; Russell 2000 futures were up about 0.2%.",
-    "This follows a strong Friday: the S&P 500 rose 1.5% to 7,301 and the Dow gained 1.2% to 49,575.",
-    "The 10-year Treasury yield is near 4.98% and the 2-year near 4.81%; the dollar index is little changed around 106.3.",
-    "WTI crude is down about 0.5% near $80.30, gold is off about 0.8% near $3,646, and bitcoin is down about 2.4% near $45,300.",
-    "The VIX is up about 1.8% to 17.7.",
-    "Asia rose: Japan's Nikkei gained about 1.6% and Hong Kong's Hang Seng about 1%; European stocks were higher in early trading."
+    "The S&P 500 rose 0.66% to 7,349.16, its fourth straight gain and longest win streak since early October.",
+    "The Nasdaq Composite added 0.52% to 25,017.28, the Dow gained 0.45% to 49,799.83 and the Russell 2000 rose 0.32% to 2,695.66.",
+    "Megacap tech led: Alphabet, Meta, Microsoft and Amazon all rose between 1.4% and 2.7%, while chip stocks slipped and the Philadelphia Semiconductor Index fell 0.7%.",
+    "Communication services was the best sector, up about 2%, with consumer discretionary next on big gains in GM and Ford; consumer staples lagged.",
+    "Breadth was positive: NYSE advancers beat decliners about 1.7 to 1, but volume was light at 17.75 billion shares versus a 20.4 billion 20-day average.",
+    "The S&P 500 is still about 6% below its October 6 record and on track for a fourth straight monthly decline."
    ]
   },
   {
    "id": "wind",
    "surf": "Wind & Weather",
-   "title": "Macro & Economic Calendar",
+   "title": "Macro & Fed",
    "items": [
-    "No major US economic releases are scheduled today; Treasury auctions 13- and 26-week bills.",
-    "The Fed raised rates a quarter point on Dec. 9 to a 4% to 4.25% range, and CME FedWatch shows roughly 83% odds of another quarter-point hike in January.",
-    "President Trump called for a three-point Fed rate cut over the weekend and said he would like to remove Governor Lisa Cook; markets still price hikes, not cuts.",
-    "The S&P 500 is on pace for a fourth straight monthly decline, which would be the first such streak to end a year since 1941."
-   ]
-  },
-  {
-   "id": "tide",
-   "surf": "Tide Chart",
-   "title": "Earnings",
-   "items": [
-    "No major companies reported since Friday's close or before today's open.",
-    "Last week Micron, Nike and Accenture disappointed investors, while Jabil jumped on upbeat guidance.",
-    "After today's close: RF Industries (RFIL), consensus EPS about $0.18.",
-    "Paychex reports Tuesday before the open and KB Home Tuesday after the close."
+    "There were no major US economic releases today, so rates and the Fed outlook set the tone.",
+    "The 10-year Treasury yield rose about 3 to 4 basis points to roughly 5.01%, back above 5% for the first time since December 8; the 2-year rose 5 basis points to 4.86%.",
+    "Markets are widely pricing a quarter-point Fed rate hike in January, and many Fed officials expect at least two hikes next year as inflation stays well above 2%.",
+    "WTI crude rose about 1.2% to near $81.67 a barrel and Brent gained 0.7% to $90.61, adding to inflation worries; gold fell about 1.1% to around $3,636.",
+    "The Senate passed a bill over the weekend to restrict advanced AI chip exports to foreign adversaries, and Congress is probing whether Nvidia chips reached China.",
+    "Overseas stocks rallied: South Korea's Kospi rose 2.7%, Japan's Nikkei 1.6% and Germany's DAX 1.3%."
    ]
   },
   {
    "id": "lineup",
    "surf": "The Lineup",
-   "title": "Stocks in the News",
+   "title": "Biggest Movers",
    "items": [
-    "GOOGL (Alphabet): about +3.6% — rallying after Friday's launch of its Gemini Helium AI model.",
-    "NVDA (Nvidia): about +2% to +3% — rising despite a Senate-passed chip-export bill; the House is expected to vote on chip export bills starting today.",
-    "TSLA (Tesla): about +2.1% — extending last week's rally of more than 12%.",
-    "META (Meta Platforms): about +1.9% — riding the megacap rebound.",
-    "ANT (Anthropic): about -2% — joins the Nasdaq-100 today under Nasdaq's fast-entry rule.",
-    "RCAT (Red Cat): about +6% — its takeover offer for Germany's Steyr Motors passed the 50% acceptance threshold.",
-    "CSBR (Champions Oncology): about +41% — signed an exclusive licensing deal with Ipsen worth up to $880 million.",
-    "DXLG (Destination XL): about +52% — FullBeauty Investors plans a tender offer at $0.85 a share, a 113% premium."
+    "CARS (Cars.com): +32% — Capital One agreed to buy it for $17 a share in cash, about $993 million.",
+    "GM (General Motors): +7.4% — top S&P 500 gainer and a fourth straight rise after joining the Nasdaq-100.",
+    "STLA (Stellantis): +7.7% — skipping CES to cut costs and may raise US prices about 2% in January.",
+    "VST (Vistra): +6.5% — studying new nuclear power at its Shippingport, Pennsylvania plant with X-Energy, which rose about 9%.",
+    "MLYS (Mineralys Therapeutics): +8.2% — FDA approved its blood pressure drug.",
+    "GOOGL (Alphabet): +2.7% — early praise for its new Gemini Helium AI model.",
+    "ANT (Anthropic): -4.2% — slipped in its first day as a Nasdaq-100 member after a strong run-up.",
+    "AMD: -1.5% and Micron lower — chips lagged; Argus cut its Micron price target to $1,200 from $1,500."
+   ]
+  },
+  {
+   "id": "tide",
+   "surf": "Tide Chart",
+   "title": "Earnings Today & Tonight",
+   "items": [
+    "It was a very quiet earnings day with no large companies reporting.",
+    "Outlook Therapeutics reported before the open; RF Industries, Anavex, Sidus Space and Bridgeline Digital were scheduled after the close, with results not yet available at writing.",
+    "A Morgan Stanley strategist noted that many companies have beaten estimates this year while their stocks went nowhere, which he called unusual."
    ]
   },
   {
@@ -117,98 +119,66 @@
    "surf": "Beach Talk",
    "title": "Business News",
    "items": [
-    "The Senate passed a package tightening export controls on advanced AI chips; the House votes on five chip bills on a fast track that needs two-thirds support.",
-    "The Nasdaq-100 reshuffle takes effect today: Anthropic, General Motors, Hilton, Kimberly-Clark and Medline join, while CoreWeave, DexCom, Alnylam, Microchip and Old Dominion leave.",
-    "JPMorgan estimates about $140 billion of year-end rebalancing buying, mostly expected by the end of this week.",
-    "Tesla shares rose sharply last week after its merger talks with SpaceX ended on Dec. 7.",
-    "Lawmakers want Nvidia's board to testify about chip smuggling to China and CEO Jensen Huang's reinstatement."
+    "Capital One agreed to buy Cars.com for $17 a share in cash, a deal valued at about $993 million.",
+    "Vistra and X-Energy are studying new nuclear power in Pennsylvania whose electricity could go to Amazon.",
+    "Stellantis is skipping CES 2027, canceled its CEO's keynote and may raise US vehicle prices if memory-chip costs stay high.",
+    "Anthropic and General Motors began trading as new Nasdaq-100 members, prompting index-fund buying.",
+    "Washington is tightening the screws on AI chip exports, with the Senate passing a restriction bill and a congressional probe of Nvidia."
    ]
   },
   {
-   "id": "watch",
-   "surf": "Sets to Watch",
-   "title": "What to Watch Today",
+   "id": "tomorrow",
+   "surf": "Tomorrow's Forecast",
+   "title": "On Deck",
    "items": [
-    "8:30 AM CT open: whether the chip and megacap lead holds, with Nasdaq-100 index changes live at the open.",
-    "The House votes on the chip-export bills, a headline risk for Nvidia and other chipmakers.",
-    "The 10-year yield near 5%: a push above that level could weigh on rate-sensitive stocks. Pre-market quotes are early and holiday volume may be thin."
-   ]
-  },
-  {
-   "id": "week-earnings",
-   "surf": "This Week's Swell",
-   "title": "Earnings This Week",
-   "items": [
-    "Mon: RF Industries (RFIL), after close — small-cap; a quiet start to the week.",
-    "Tue: Paychex (PAYX), before open — the only S&P 500 report; watch small-business hiring trends and whether it keeps full-year guidance (consensus EPS about $1.29).",
-    "Tue: KB Home (KBH), after close — homebuilder demand and margins with mortgage rates elevated (consensus EPS about $1.19).",
-    "Tue: SRX Global (SRXH), time not announced — call at 4:30 PM ET."
-   ]
-  },
-  {
-   "id": "week-economy",
-   "surf": "Weekly Forecast",
-   "title": "Economic Calendar This Week",
-   "items": [
-    "Mon: No major US data; Nasdaq-100 reconstitution at the open; House votes on chip-export bills.",
-    "Tue 9:00 AM CT: Conference Board consumer confidence (Dec) — consensus 101.8, prior 103.3. 20-year bond reopening auction.",
-    "Wed 7:30 AM CT: Q3 GDP third estimate — consensus 4.3% annualized.",
-    "Wed 7:30 AM CT: November PCE prices — core consensus +0.2% m/m, 3.3% y/y; personal income consensus +0.3%.",
-    "Wed 7:30 AM CT: November durable goods — consensus -0.5%; weekly jobless claims (moved up for the holiday; prior 181,000).",
-    "Wed 9:00 AM CT: November new home sales — consensus about 655,000 annual pace, prior 701,000.",
-    "Thu: Stocks close early at 12:00 PM CT (bonds at 1:00 PM CT).",
-    "Fri: US markets closed for Christmas. Fed minutes from the December meeting come Dec. 30; the next FOMC meeting is Jan. 26–27."
+    "9:00 AM CT: Conference Board consumer confidence and Richmond Fed manufacturing index for December.",
+    "Before the open: Paychex reports (consensus EPS about $1.29).",
+    "12:00 PM CT: Treasury auctions $16 billion of 20-year bonds; after the close, KB Home reports (consensus EPS about $1.19).",
+    "No Fed speakers are scheduled; Wednesday at 7:30 AM CT brings November PCE inflation, Q3 GDP and durable goods.",
+    "Holiday hours: stocks close early at noon CT Thursday and markets are shut Friday for Christmas."
    ]
   }
  ],
- "script": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Monday, December twenty-first, twenty twenty-six, and this is your Market Surf Report. Christmas week is here, and my co-anchor Gus the wonder dog is wearing his little Santa bandana. Give everybody a holiday hello, Gus! Okay, let's paddle out on this Dawn Patrol. Conditions today are fair. Futures are drifting higher after a strong Friday. Around five twenty A M Eastern, S and P 500 futures were up about four tenths of a percent. Nasdaq 100 futures were up about six tenths of a percent. Dow futures were up about one tenth, and the Russell 2000 was up about two tenths. On Friday, the S and P jumped one and a half percent. The ten-year Treasury yield is near four point nine eight percent, knocking on the door of five. The dollar is flat. Crude oil is down about half a percent near eighty dollars. Gold is off almost one percent. Bitcoin is down more than two percent, near forty-five thousand dollars. Over in Asia, Japan's Nikkei rose about one and a half percent, and Europe opened higher. Now the wind and weather. There's no big economic data today. The Fed raised rates last week, and traders see roughly an eighty-three percent chance of another hike in January. On the tide chart, earnings are quiet. Last week Micron, Nike and Accenture wiped out after their reports. Now the lineup. Alphabet is up about three and a half percent after launching its new Gemini Helium A I model. That's a clean wave, so that calls for a treat, Gus! Here you go, buddy! Nvidia is up about two to three percent, even as the House takes up bills to tighten A I chip exports to China. Tesla and Meta are each up about two percent. Anthropic, the newest grom in the Nasdaq 100, joins the index today and is down about two percent. Red Cat is up about six percent as its takeover of Steyr Motors clears a key hurdle. In beach talk, J P Morgan expects about one hundred forty billion dollars of year-end rebalancing buying, mostly this week. Today, watch the open for whether chips keep the lead, watch the House chip votes, and watch that ten-year yield near five percent. And now, the week's swell forecast. It's a short week. Earnings are light. Paychex reports Tuesday before the open, and KB Home reports Tuesday after the close. Tuesday at nine A M Central brings consumer confidence. Wednesday is the gnarly one. At seven thirty A M Central we get third quarter G D P, the November P C E inflation report, durable goods, and jobless claims, all at once. New home sales follow at nine A M Central. On Thursday, Christmas Eve, stocks close early at noon Central. Friday the market is closed for Christmas. The P C E report is the big set to watch, with core inflation expected at three point three percent from a year ago. With rate hikes on the table, a hot number could make waves. Soul surfers, enjoy the holiday and don't chase thin holiday tape. Want Surf Daddy to call a wave for you? Look up any stock, E T F or futures contract in the Check a Wave box on the page, and I'll tell you how it's breaking. I'm stoked to have you in the lineup. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
+ "script": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Monday, December twenty-first, twenty twenty-six, and this is your Sunset Session, the full wrap of today's market. The sun is sliding down over the water, and it's the shortest day of the year, so let's ride this last set before dark. Gus the wonder dog spent the afternoon chasing sandpipers and he's finally settled on his beach towel. Say good evening to everybody, Gus! Good boy. Let's paddle out to the final set. Stocks rose for a fourth straight day. That's the longest winning streak since early October. The S and P five hundred gained about two thirds of a percent to seven thousand three hundred forty-nine. The Nasdaq Composite rose about half a percent to twenty-five thousand seventeen. The Dow added about half a percent to just under forty-nine thousand eight hundred. And the Russell two thousand picked up about a third of a percent. The big tech names did the heavy lifting. Alphabet, Meta, Microsoft and Amazon all caught clean waves. Communication services was the best sector, up about two percent. But chip stocks wiped out a bit, with the semiconductor index down about seven tenths of a percent. Volume was light, like a sleepy holiday swell. Now the wind and weather. There was no major economic data today. But the ten year Treasury yield climbed about three basis points to roughly five point zero one percent. That's back above five percent for the first time since December eighth. Traders are betting the Fed raises rates in January, and many Fed officials expect at least two hikes next year. Crude oil rose about one percent to near eighty-one dollars and sixty-seven cents. Gold slipped about one percent. Bitcoin dropped about three percent, a gnarly year for that board. The fear gauge, the VIX, eased to seventeen. Now the lineup. Cars dot com shot up thirty-two percent after Capital One agreed to buy it for seventeen dollars a share in cash. Stellantis jumped nearly eight percent on cost cutting and possible price hikes. General Motors rode a monster wave, up seven point four percent, the top gainer in the S and P five hundred after joining the Nasdaq one hundred. Gus, that's worth a biscuit! Here you go, buddy! Vistra rose six and a half percent on plans to study new nuclear power in Pennsylvania. Alphabet rose almost three percent on early praise for its new Gemini Helium model. On the flip side, Anthropic fell about four percent in its first day in the Nasdaq one hundred. That's like a grom getting tossed on the first big set. A M D lost one and a half percent. On the tide chart, earnings were flat as a lake today, with no big names reporting. Beach talk. Washington keeps tightening the rules on advanced chip exports, and Congress is asking questions about chips that reached China. Now tomorrow's forecast. At nine A M Central we get consumer confidence and the Richmond Fed index. Paychex reports before the open, and K B Home reports after the close. At noon Central, the Treasury sells twenty-year bonds. Wednesday brings the big inflation report, and markets close early Thursday. Soul surfers, stay stoked but keep your eyes on that rate swell. Got a stock, an E T F or a futures contract on your mind? Type it in the Check a Wave box on the page, and Surf Daddy will call it for you. Catch the Dawn Patrol tomorrow morning. Time to wax the board for another day. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
  "sources": [
   {
-   "title": "Reuters via Investing.com: Wall St futures edge up",
-   "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-edge-up-as-chips-megacaps-fuel-yearend-rally-hopes-5097760"
+   "title": "Reuters via MarketScreener: Wall St closes higher for fourth straight day",
+   "url": "https://www.marketscreener.com/news/wall-st-closes-higher-for-fourth-straight-day-as-alphabet-meta-climb-ce7850d3dd88f223"
   },
   {
-   "title": "Yahoo Finance: Stock market today",
-   "url": "https://finance.yahoo.com/markets/article/stock-market-today-dow-sp-500-nasdaq-edge-higher-to-kick-off-shortened-christmas-trading-week-090000428.html"
+   "title": "AP: The Closing Bell",
+   "url": "https://www.rockfmtriangle.com/2026/12/21/20158/"
   },
   {
-   "title": "TipRanks: Stock Market Today, Dec. 21",
-   "url": "https://www.tipranks.com/news/stock-market-today-dec-21-holiday-shortened-week-kicks-off-with-pce-data-ahead"
+   "title": "The Company Chronicle: S&P 500 gains a fourth day",
+   "url": "https://thecompanychronicle.com/story/stocks-close-sp500-fourth-gain-10-year-back-above-5-percent-december-21-2026"
   },
   {
-   "title": "Benzinga: Stock Market Today",
-   "url": "https://www.benzinga.com/markets/equities/26/12/64329494/stock-market-today-dow-jones-sp-500-futures-rise-after-trump-calls-for-3-point-fed-rate-cut-nvda-ant-spcx-in-focus"
+   "title": "Investrade: Market Review Dec 21",
+   "url": "https://investrade.com/market-review-december-21-2026/"
   },
   {
-   "title": "Benzinga: 20 stocks moving premarket",
-   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64329696/why-red-cat-shares-are-trading-higher-by-6-here-are-20-stocks-moving-premarket"
+   "title": "Motley Fool: Stellantis rises",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-stellantis-rises-as-it-focuses-on-core-business-and-may-raise-u-s-prices/"
   },
   {
-   "title": "Plus500: Week Ahead",
-   "url": "https://us.plus500.com/en/newsandmarketinsights/21-dec-week-ahead-pce-inflation-gdp-yields"
+   "title": "XTB: Economic calendar Dec 21",
+   "url": "https://xtb.com/en/market-analysis/economic-calendar-a-quiet-start-to-the-christmas-week-21-12-2026"
   },
   {
-   "title": "Trading Economics: Week Ahead",
-   "url": "https://tradingeconomics.com/articles/12182026183700.htm"
+   "title": "eOption: Weekly event calendar",
+   "url": "https://www.eoption.com/weekly-event-calendar-12-21-2026-12-25-2026/"
   },
   {
-   "title": "Financial Frontier: Week Ahead",
-   "url": "https://kellyabbott1.substack.com/p/financial-frontier-daily-2026-12-20"
-  },
-  {
-   "title": "Bullish Gator: Stocks to Watch This Week",
-   "url": "https://bullishgator.com/articles/2026-12-20/stocks-to-watch-this-week-december-21-2026/"
-  },
-  {
-   "title": "StockTitan: Earnings Calendar",
+   "title": "Stock Titan: Earnings week of Dec 21",
    "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-21-2026"
   },
   {
-   "title": "FinanceFeeds: House chip bill votes",
-   "url": "https://financefeeds.com/nvidia-nvda-stock-141-sunday-house-votes-on-five-chip-export-bills-monday-bull-150-bear-123/"
+   "title": "Fortune: Bitcoin price Dec 21",
+   "url": "https://fortune.com/article/price-of-bitcoin-12-21-2026/"
   }
  ],
- "script_source": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Monday, December twenty-first, twenty twenty-six, and this is your Market Surf Report. Christmas week is here, and my co-anchor Gus the wonder dog is wearing his little Santa bandana. Give everybody a holiday hello, Gus! [BARK] Okay, let's paddle out on this Dawn Patrol. Conditions today are fair. Futures are drifting higher after a strong Friday. Around five twenty A M Eastern, S and P 500 futures were up about four tenths of a percent. Nasdaq 100 futures were up about six tenths of a percent. Dow futures were up about one tenth, and the Russell 2000 was up about two tenths. On Friday, the S and P jumped one and a half percent. The ten-year Treasury yield is near four point nine eight percent, knocking on the door of five. The dollar is flat. Crude oil is down about half a percent near eighty dollars. Gold is off almost one percent. Bitcoin is down more than two percent, near forty-five thousand dollars. Over in Asia, Japan's Nikkei rose about one and a half percent, and Europe opened higher. Now the wind and weather. There's no big economic data today. The Fed raised rates last week, and traders see roughly an eighty-three percent chance of another hike in January. On the tide chart, earnings are quiet. Last week Micron, Nike and Accenture wiped out after their reports. Now the lineup. Alphabet is up about three and a half percent after launching its new Gemini Helium A I model. That's a clean wave, so that calls for a treat, Gus! Here you go, buddy! [SNACK] Nvidia is up about two to three percent, even as the House takes up bills to tighten A I chip exports to China. Tesla and Meta are each up about two percent. Anthropic, the newest grom in the Nasdaq 100, joins the index today and is down about two percent. Red Cat is up about six percent as its takeover of Steyr Motors clears a key hurdle. In beach talk, J P Morgan expects about one hundred forty billion dollars of year-end rebalancing buying, mostly this week. Today, watch the open for whether chips keep the lead, watch the House chip votes, and watch that ten-year yield near five percent. And now, the week's swell forecast. It's a short week. Earnings are light. Paychex reports Tuesday before the open, and KB Home reports Tuesday after the close. Tuesday at nine A M Central brings consumer confidence. Wednesday is the gnarly one. At seven thirty A M Central we get third quarter G D P, the November P C E inflation report, durable goods, and jobless claims, all at once. New home sales follow at nine A M Central. On Thursday, Christmas Eve, stocks close early at noon Central. Friday the market is closed for Christmas. The P C E report is the big set to watch, with core inflation expected at three point three percent from a year ago. With rate hikes on the table, a hot number could make waves. Soul surfers, enjoy the holiday and don't chase thin holiday tape. Want Surf Daddy to call a wave for you? Look up any stock, E T F or futures contract in the Check a Wave box on the page, and I'll tell you how it's breaking. I'm stoked to have you in the lineup. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
+ "script_source": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Monday, December twenty-first, twenty twenty-six, and this is your Sunset Session, the full wrap of today's market. The sun is sliding down over the water, and it's the shortest day of the year, so let's ride this last set before dark. Gus the wonder dog spent the afternoon chasing sandpipers and he's finally settled on his beach towel. Say good evening to everybody, Gus! [BARK] Good boy. Let's paddle out to the final set. Stocks rose for a fourth straight day. That's the longest winning streak since early October. The S and P five hundred gained about two thirds of a percent to seven thousand three hundred forty-nine. The Nasdaq Composite rose about half a percent to twenty-five thousand seventeen. The Dow added about half a percent to just under forty-nine thousand eight hundred. And the Russell two thousand picked up about a third of a percent. The big tech names did the heavy lifting. Alphabet, Meta, Microsoft and Amazon all caught clean waves. Communication services was the best sector, up about two percent. But chip stocks wiped out a bit, with the semiconductor index down about seven tenths of a percent. Volume was light, like a sleepy holiday swell. Now the wind and weather. There was no major economic data today. But the ten year Treasury yield climbed about three basis points to roughly five point zero one percent. That's back above five percent for the first time since December eighth. Traders are betting the Fed raises rates in January, and many Fed officials expect at least two hikes next year. Crude oil rose about one percent to near eighty-one dollars and sixty-seven cents. Gold slipped about one percent. Bitcoin dropped about three percent, a gnarly year for that board. The fear gauge, the VIX, eased to seventeen. Now the lineup. Cars dot com shot up thirty-two percent after Capital One agreed to buy it for seventeen dollars a share in cash. Stellantis jumped nearly eight percent on cost cutting and possible price hikes. General Motors rode a monster wave, up seven point four percent, the top gainer in the S and P five hundred after joining the Nasdaq one hundred. Gus, that's worth a biscuit! Here you go, buddy! [SNACK] Vistra rose six and a half percent on plans to study new nuclear power in Pennsylvania. Alphabet rose almost three percent on early praise for its new Gemini Helium model. On the flip side, Anthropic fell about four percent in its first day in the Nasdaq one hundred. That's like a grom getting tossed on the first big set. A M D lost one and a half percent. On the tide chart, earnings were flat as a lake today, with no big names reporting. Beach talk. Washington keeps tightening the rules on advanced chip exports, and Congress is asking questions about chips that reached China. Now tomorrow's forecast. At nine A M Central we get consumer confidence and the Richmond Fed index. Paychex reports before the open, and K B Home reports after the close. At noon Central, the Treasury sells twenty-year bonds. Wednesday brings the big inflation report, and markets close early Thursday. Soul surfers, stay stoked but keep your eyes on that rate swell. Got a stock, an E T F or a futures contract on your mind? Type it in the Check a Wave box on the page, and Surf Daddy will call it for you. Catch the Dawn Patrol tomorrow morning. Time to wax the board for another day. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
  "audio": "report.mp3",
  "captions": [
   {
@@ -225,307 +195,325 @@
   },
   {
    "start": 11.57,
-   "end": 18.01,
-   "text": "It's Monday, December twenty-first, twenty twenty-six, and this is your Market Surf Report.",
+   "end": 19.91,
+   "text": "It's Monday, December twenty-first, twenty twenty-six, and this is your Sunset Session, the full wrap of today's market.",
    "speaker": "surf"
   },
   {
-   "start": 18.29,
-   "end": 24.88,
-   "text": "Christmas week is here, and my co-anchor Gus the wonder dog is wearing his little Santa bandana.",
+   "start": 20.19,
+   "end": 28.49,
+   "text": "The sun is sliding down over the water, and it's the shortest day of the year, so let's ride this last set before dark.",
    "speaker": "surf"
   },
   {
-   "start": 25.16,
-   "end": 27.87,
-   "text": "Give everybody a holiday hello, Gus!",
+   "start": 28.77,
+   "end": 35.66,
+   "text": "Gus the wonder dog spent the afternoon chasing sandpipers and he's finally settled on his beach towel.",
    "speaker": "surf"
   },
   {
-   "start": 28.15,
-   "end": 28.7,
+   "start": 35.94,
+   "end": 38.39,
+   "text": "Say good evening to everybody, Gus!",
+   "speaker": "surf"
+  },
+  {
+   "start": 38.67,
+   "end": 39.22,
    "text": "Woof! Woof!",
    "speaker": "gus"
   },
   {
-   "start": 28.98,
-   "end": 31.99,
-   "text": "Okay, let's paddle out on this Dawn Patrol.",
+   "start": 39.5,
+   "end": 40.61,
+   "text": "Good boy.",
    "speaker": "surf"
   },
   {
-   "start": 32.27,
-   "end": 34.32,
-   "text": "Conditions today are fair.",
+   "start": 40.89,
+   "end": 43.13,
+   "text": "Let's paddle out to the final set.",
    "speaker": "surf"
   },
   {
-   "start": 34.6,
-   "end": 38.08,
-   "text": "Futures are drifting higher after a strong Friday.",
+   "start": 43.41,
+   "end": 45.76,
+   "text": "Stocks rose for a fourth straight day.",
    "speaker": "surf"
   },
   {
-   "start": 38.36,
-   "end": 46.42,
-   "text": "Around five twenty A M Eastern, S and P 500 futures were up about four tenths of a percent.",
+   "start": 46.04,
+   "end": 49.2,
+   "text": "That's the longest winning streak since early October.",
    "speaker": "surf"
   },
   {
-   "start": 46.7,
-   "end": 51.35,
-   "text": "Nasdaq 100 futures were up about six tenths of a percent.",
+   "start": 49.48,
+   "end": 57.09,
+   "text": "The S and P five hundred gained about two thirds of a percent to seven thousand three hundred forty-nine.",
    "speaker": "surf"
   },
   {
-   "start": 51.63,
-   "end": 58.05,
-   "text": "Dow futures were up about one tenth, and the Russell 2000 was up about two tenths.",
+   "start": 57.37,
+   "end": 63.22,
+   "text": "The Nasdaq Composite rose about half a percent to twenty-five thousand seventeen.",
    "speaker": "surf"
   },
   {
-   "start": 58.33,
-   "end": 62.19,
-   "text": "On Friday, the S and P jumped one and a half percent.",
+   "start": 63.5,
+   "end": 68.98,
+   "text": "The Dow added about half a percent to just under forty-nine thousand eight hundred.",
    "speaker": "surf"
   },
   {
-   "start": 62.47,
-   "end": 68.77,
-   "text": "The ten-year Treasury yield is near four point nine eight percent, knocking on the door of five.",
+   "start": 69.26,
+   "end": 73.18,
+   "text": "And the Russell two thousand picked up about a third of a percent.",
    "speaker": "surf"
   },
   {
-   "start": 69.05,
-   "end": 70.6,
-   "text": "The dollar is flat.",
+   "start": 73.46,
+   "end": 75.83,
+   "text": "The big tech names did the heavy lifting.",
    "speaker": "surf"
   },
   {
-   "start": 70.88,
-   "end": 74.47,
-   "text": "Crude oil is down about half a percent near eighty dollars.",
+   "start": 76.11,
+   "end": 80.93,
+   "text": "Alphabet, Meta, Microsoft and Amazon all caught clean waves.",
    "speaker": "surf"
   },
   {
-   "start": 74.75,
-   "end": 77.12,
-   "text": "Gold is off almost one percent.",
+   "start": 81.21,
+   "end": 85.76,
+   "text": "Communication services was the best sector, up about two percent.",
    "speaker": "surf"
   },
   {
-   "start": 77.4,
-   "end": 82.54,
-   "text": "Bitcoin is down more than two percent, near forty-five thousand dollars.",
+   "start": 86.04,
+   "end": 92.67,
+   "text": "But chip stocks wiped out a bit, with the semiconductor index down about seven tenths of a percent.",
    "speaker": "surf"
   },
   {
-   "start": 82.82,
-   "end": 89.49,
-   "text": "Over in Asia, Japan's Nikkei rose about one and a half percent, and Europe opened higher.",
+   "start": 92.95,
+   "end": 96.47,
+   "text": "Volume was light, like a sleepy holiday swell.",
    "speaker": "surf"
   },
   {
-   "start": 89.77,
-   "end": 91.54,
+   "start": 96.75,
+   "end": 98.52,
    "text": "Now the wind and weather.",
    "speaker": "surf"
   },
   {
-   "start": 91.82,
-   "end": 94.73,
-   "text": "There's no big economic data today.",
+   "start": 98.8,
+   "end": 102.02,
+   "text": "There was no major economic data today.",
    "speaker": "surf"
   },
   {
-   "start": 95.01,
-   "end": 102.71,
-   "text": "The Fed raised rates last week, and traders see roughly an eighty-three percent chance of another hike in January.",
+   "start": 102.3,
+   "end": 109.52,
+   "text": "But the ten year Treasury yield climbed about three basis points to roughly five point zero one percent.",
    "speaker": "surf"
   },
   {
-   "start": 102.99,
-   "end": 105.82,
-   "text": "On the tide chart, earnings are quiet.",
+   "start": 109.8,
+   "end": 114.1,
+   "text": "That's back above five percent for the first time since December eighth.",
    "speaker": "surf"
   },
   {
-   "start": 106.1,
-   "end": 111.08,
-   "text": "Last week Micron, Nike and Accenture wiped out after their reports.",
+   "start": 114.38,
+   "end": 122.04,
+   "text": "Traders are betting the Fed raises rates in January, and many Fed officials expect at least two hikes next year.",
    "speaker": "surf"
   },
   {
-   "start": 111.36,
-   "end": 112.72,
+   "start": 122.32,
+   "end": 128.19,
+   "text": "Crude oil rose about one percent to near eighty-one dollars and sixty-seven cents.",
+   "speaker": "surf"
+  },
+  {
+   "start": 128.47,
+   "end": 130.58,
+   "text": "Gold slipped about one percent.",
+   "speaker": "surf"
+  },
+  {
+   "start": 130.86,
+   "end": 135.24,
+   "text": "Bitcoin dropped about three percent, a gnarly year for that board.",
+   "speaker": "surf"
+  },
+  {
+   "start": 135.52,
+   "end": 138.59,
+   "text": "The fear gauge, the VIX, eased to seventeen.",
+   "speaker": "surf"
+  },
+  {
+   "start": 138.87,
+   "end": 140.23,
    "text": "Now the lineup.",
    "speaker": "surf"
   },
   {
-   "start": 113.0,
-   "end": 119.74,
-   "text": "Alphabet is up about three and a half percent after launching its new Gemini Helium A I model.",
+   "start": 140.51,
+   "end": 149.05,
+   "text": "Cars dot com shot up thirty-two percent after Capital One agreed to buy it for seventeen dollars a share in cash.",
    "speaker": "surf"
   },
   {
-   "start": 120.02,
-   "end": 123.61,
-   "text": "That's a clean wave, so that calls for a treat, Gus!",
+   "start": 149.33,
+   "end": 154.7,
+   "text": "Stellantis jumped nearly eight percent on cost cutting and possible price hikes.",
    "speaker": "surf"
   },
   {
-   "start": 123.89,
-   "end": 125.34,
+   "start": 154.98,
+   "end": 166.44,
+   "text": "General Motors rode a monster wave, up seven point four percent, the top gainer in the S and P five hundred after joining the Nasdaq one hundred.",
+   "speaker": "surf"
+  },
+  {
+   "start": 166.72,
+   "end": 168.47,
+   "text": "Gus, that's worth a biscuit!",
+   "speaker": "surf"
+  },
+  {
+   "start": 168.75,
+   "end": 170.2,
    "text": "Here you go, buddy!",
    "speaker": "surf"
   },
   {
-   "start": 125.62,
-   "end": 127.59,
+   "start": 170.48,
+   "end": 172.45,
    "text": "Woof! Crunch, crunch, crunch.",
    "speaker": "snack"
   },
   {
-   "start": 127.87,
-   "end": 136.14,
-   "text": "Nvidia is up about two to three percent, even as the House takes up bills to tighten A I chip exports to China.",
+   "start": 172.73,
+   "end": 179.02,
+   "text": "Vistra rose six and a half percent on plans to study new nuclear power in Pennsylvania.",
    "speaker": "surf"
   },
   {
-   "start": 136.42,
-   "end": 139.79,
-   "text": "Tesla and Meta are each up about two percent.",
+   "start": 179.3,
+   "end": 185.47,
+   "text": "Alphabet rose almost three percent on early praise for its new Gemini Helium model.",
    "speaker": "surf"
   },
   {
-   "start": 140.07,
-   "end": 148.18,
-   "text": "Anthropic, the newest grom in the Nasdaq 100, joins the index today and is down about two percent.",
+   "start": 185.75,
+   "end": 192.3,
+   "text": "On the flip side, Anthropic fell about four percent in its first day in the Nasdaq one hundred.",
    "speaker": "surf"
   },
   {
-   "start": 148.46,
-   "end": 154.56,
-   "text": "Red Cat is up about six percent as its takeover of Steyr Motors clears a key hurdle.",
+   "start": 192.58,
+   "end": 196.01,
+   "text": "That's like a grom getting tossed on the first big set.",
    "speaker": "surf"
   },
   {
-   "start": 154.84,
-   "end": 164.31,
-   "text": "In beach talk, J P Morgan expects about one hundred forty billion dollars of year-end rebalancing buying, mostly this week.",
+   "start": 196.29,
+   "end": 198.79,
+   "text": "A M D lost one and a half percent.",
    "speaker": "surf"
   },
   {
-   "start": 164.59,
-   "end": 173.58,
-   "text": "Today, watch the open for whether chips keep the lead, watch the House chip votes, and watch that ten-year yield near five percent.",
+   "start": 199.07,
+   "end": 205.1,
+   "text": "On the tide chart, earnings were flat as a lake today, with no big names reporting.",
    "speaker": "surf"
   },
   {
-   "start": 173.86,
-   "end": 176.25,
-   "text": "And now, the week's swell forecast.",
+   "start": 205.38,
+   "end": 206.56,
+   "text": "Beach talk.",
    "speaker": "surf"
   },
   {
-   "start": 176.53,
-   "end": 178.06,
-   "text": "It's a short week.",
+   "start": 206.84,
+   "end": 215.52,
+   "text": "Washington keeps tightening the rules on advanced chip exports, and Congress is asking questions about chips that reached China.",
    "speaker": "surf"
   },
   {
-   "start": 178.34,
-   "end": 179.86,
-   "text": "Earnings are light.",
+   "start": 215.8,
+   "end": 217.83,
+   "text": "Now tomorrow's forecast.",
    "speaker": "surf"
   },
   {
-   "start": 180.14,
-   "end": 186.66,
-   "text": "Paychex reports Tuesday before the open, and KB Home reports Tuesday after the close.",
+   "start": 218.11,
+   "end": 223.85,
+   "text": "At nine A M Central we get consumer confidence and the Richmond Fed index.",
    "speaker": "surf"
   },
   {
-   "start": 186.94,
-   "end": 191.06,
-   "text": "Tuesday at nine A M Central brings consumer confidence.",
+   "start": 224.13,
+   "end": 229.48,
+   "text": "Paychex reports before the open, and K B Home reports after the close.",
    "speaker": "surf"
   },
   {
-   "start": 191.34,
-   "end": 193.5,
-   "text": "Wednesday is the gnarly one.",
+   "start": 229.76,
+   "end": 233.41,
+   "text": "At noon Central, the Treasury sells twenty-year bonds.",
    "speaker": "surf"
   },
   {
-   "start": 193.78,
-   "end": 205.55,
-   "text": "At seven thirty A M Central we get third quarter G D P, the November P C E inflation report, durable goods, and jobless claims, all at once.",
+   "start": 233.69,
+   "end": 239.13,
+   "text": "Wednesday brings the big inflation report, and markets close early Thursday.",
    "speaker": "surf"
   },
   {
-   "start": 205.83,
-   "end": 209.29,
-   "text": "New home sales follow at nine A M Central.",
+   "start": 239.41,
+   "end": 243.85,
+   "text": "Soul surfers, stay stoked but keep your eyes on that rate swell.",
    "speaker": "surf"
   },
   {
-   "start": 209.57,
-   "end": 214.11,
-   "text": "On Thursday, Christmas Eve, stocks close early at noon Central.",
+   "start": 244.13,
+   "end": 248.63,
+   "text": "Got a stock, an E T F or a futures contract on your mind?",
    "speaker": "surf"
   },
   {
-   "start": 214.39,
-   "end": 217.14,
-   "text": "Friday the market is closed for Christmas.",
+   "start": 248.91,
+   "end": 254.5,
+   "text": "Type it in the Check a Wave box on the page, and Surf Daddy will call it for you.",
    "speaker": "surf"
   },
   {
-   "start": 217.42,
-   "end": 226.15,
-   "text": "The P C E report is the big set to watch, with core inflation expected at three point three percent from a year ago.",
+   "start": 254.78,
+   "end": 257.51,
+   "text": "Catch the Dawn Patrol tomorrow morning.",
    "speaker": "surf"
   },
   {
-   "start": 226.43,
-   "end": 230.5,
-   "text": "With rate hikes on the table, a hot number could make waves.",
+   "start": 257.79,
+   "end": 260.43,
+   "text": "Time to wax the board for another day.",
    "speaker": "surf"
   },
   {
-   "start": 230.78,
-   "end": 235.82,
-   "text": "Soul surfers, enjoy the holiday and don't chase thin holiday tape.",
-   "speaker": "surf"
-  },
-  {
-   "start": 236.1,
-   "end": 238.68,
-   "text": "Want Surf Daddy to call a wave for you?",
-   "speaker": "surf"
-  },
-  {
-   "start": 238.96,
-   "end": 248.33,
-   "text": "Look up any stock, E T F or futures contract in the Check a Wave box on the page, and I'll tell you how it's breaking.",
-   "speaker": "surf"
-  },
-  {
-   "start": 248.61,
-   "end": 250.78,
-   "text": "I'm stoked to have you in the lineup.",
-   "speaker": "surf"
-  },
-  {
-   "start": 251.06,
-   "end": 253.66,
+   "start": 260.71,
+   "end": 263.31,
    "text": "This is information, not advice.",
    "speaker": "surf"
   },
   {
-   "start": 253.94,
-   "end": 259.15,
+   "start": 263.59,
+   "end": 268.8,
    "text": "This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
    "speaker": "surf"
   }
