@@ -1,117 +1,117 @@
 {
  "date": "2026-12-22",
- "title": "Market Surf Report",
- "edition": "Dawn Patrol Edition",
+ "slot": "evening",
+ "title": "Sunset Session",
+ "edition": "Sunset Session",
  "is_sample": false,
- "updated": "Dec 22, 5:58 AM CT",
+ "updated": "Dec 22, 5:05 PM CT",
  "conditions": {
-  "rating": "Fair",
-  "headline": "Chip-curb chop splits the break",
-  "summary": "Nasdaq futures are down about 1% as chip stocks slide on a new US export-control bill, while Dow futures edge higher. The 10-year yield is back above 5% ahead of tomorrow's PCE and GDP data."
+  "rating": "Poor",
+  "headline": "Chip Bill Rips Through the Lineup, Rare Earths Catch the Swell",
+  "summary": "A China chip-export bill sent semiconductors tumbling, pulling the Nasdaq down 1.1% and ending a four-day winning streak. Energy and rare-earth stocks rallied as oil jumped, and the Dow finished nearly flat."
  },
  "tape": [
   {
-   "label": "S&P fut",
-   "value": "-0.3%",
+   "label": "S&P 500",
+   "value": "-0.4%",
    "dir": "down"
   },
   {
-   "label": "Nasdaq fut",
-   "value": "-1.0%",
+   "label": "Nasdaq",
+   "value": "-1.1%",
    "dir": "down"
   },
   {
-   "label": "Dow fut",
-   "value": "+0.2%",
-   "dir": "up"
-  },
-  {
-   "label": "Russell fut",
-   "value": "-0.1%",
+   "label": "Dow",
+   "value": "-0.04%",
    "dir": "flat"
   },
   {
+   "label": "Russell 2000",
+   "value": "-0.7%",
+   "dir": "down"
+  },
+  {
    "label": "10-yr",
-   "value": "5.02%",
+   "value": "5.01%",
    "dir": "up"
   },
   {
    "label": "Dollar",
-   "value": "+0.1%",
-   "dir": "up"
-  },
-  {
-   "label": "Crude",
-   "value": "$81.78",
+   "value": "106.2",
    "dir": "flat"
   },
   {
+   "label": "Crude",
+   "value": "+3.3%",
+   "dir": "up"
+  },
+  {
    "label": "Gold",
-   "value": "-0.8%",
+   "value": "-0.6%",
    "dir": "down"
   },
   {
    "label": "Bitcoin",
-   "value": "-2.3%",
-   "dir": "down"
+   "value": "+5.4%",
+   "dir": "up"
   },
   {
    "label": "VIX",
-   "value": "17",
-   "dir": "flat"
+   "value": "17.18",
+   "dir": "up"
   }
  ],
  "sections": [
   {
-   "id": "swell",
-   "surf": "The Swell",
-   "title": "Futures & Overnight",
+   "id": "close",
+   "surf": "The Final Set",
+   "title": "Closing Bell",
    "items": [
-    "Nasdaq-100 futures are down about 1.0% and S&P 500 futures about 0.3% as of 5 AM ET; Dow futures are up about 0.2%.",
-    "Russell 2000 futures are roughly flat, down about 0.1% in early trade.",
-    "The 10-year Treasury yield is back above 5%, near 5.02%, its first move above that level since Dec. 9.",
-    "WTI crude is near $81.78; gold fell about 0.8% toward $3,600; bitcoin is down about 2.3% near $44,800.",
-    "Asia: Korea's KOSPI fell 2.2% and Taiwan 2.2% on chip-curb worries; the Nikkei slipped 0.7%; Hang Seng was flat.",
-    "Europe: the STOXX 600 is up about 0.6%, near a two-week high, led by autos and banks, while European tech fell about 1.2%.",
-    "The S&P 500 rose 0.66% Monday for a fourth straight gain; the VIX closed near 17. Pre-market quotes are early and holiday-thin."
+    "The S&P 500 fell 0.4% to 7,318, the Nasdaq Composite dropped 1.1% to 24,746, the Dow slipped 0.04% to 49,781 and the Russell 2000 lost 0.7% to 2,677.",
+    "All three major indexes snapped four-day winning streaks.",
+    "The driver was Congress sending the Export Controls Modernization Act to the president, tightening limits on advanced AI chip sales to China.",
+    "Semiconductors led the slide, with the VanEck Semiconductor ETF down nearly 5% and the Philadelphia chip index off almost 6% at midday.",
+    "Tech was the worst sector, while energy and consumer staples gained as oil rallied.",
+    "Breadth was better than the headlines: the equal-weight S&P 500 fell far less, and most S&P 500 stocks were higher at midday."
    ]
   },
   {
    "id": "wind",
    "surf": "Wind & Weather",
-   "title": "Macro & Economic Calendar",
+   "title": "Macro & Fed",
    "items": [
-    "Main story: the House passed a chip export-control bill 331-0, sending it to President Trump after the Senate approved it.",
-    "The bill bars licenses for the most powerful AI chips to China and tightens licensing on chipmaking tools; China threatened retaliation.",
-    "9:00 AM CT: Conference Board consumer confidence for December, consensus about 101.5 versus 103.3 prior.",
-    "Also today: Richmond Fed manufacturing and a $13 billion 20-year Treasury auction.",
-    "Tomorrow at 7:30 AM CT: November PCE inflation (core seen +0.2% m/m), Q3 GDP third estimate (+4.3% expected) and durable goods.",
-    "The Fed raised rates by a quarter point to 4.00%-4.25% on Dec. 9; no Fed speakers are scheduled this holiday week."
-   ]
-  },
-  {
-   "id": "tide",
-   "surf": "Tide Chart",
-   "title": "Earnings",
-   "items": [
-    "Paychex reports before the open; consensus is about $1.28 a share on $1.62 billion in revenue, and guidance is the focus.",
-    "RF Industries reported last night: results were in line and sales beat, but a lower gross margin sent shares down about 14% pre-market.",
-    "KB Home reports after today's close, with consensus near $1.19 a share.",
-    "Earnings are light this holiday-shortened week."
+    "Conference Board consumer confidence fell to 92.2 in December from 102.4 in November, well below forecasts near 101.5 to 103.",
+    "The 10-year Treasury yield held near 5.01%, up about 2 basis points, and the dollar index was little changed near 106.2.",
+    "WTI crude jumped about 3.3% to roughly $84 a barrel after tanker attacks near the Strait of Hormuz.",
+    "Gold slipped about 0.6% to near $3,610 an ounce, while bitcoin rebounded about 5% to around $47,300.",
+    "The VIX rose about 1% to 17.18, its first gain in four days.",
+    "Traders are looking to Wednesday's PCE inflation report for clues on the Fed's path into 2027."
    ]
   },
   {
    "id": "lineup",
    "surf": "The Lineup",
-   "title": "Stocks in the News",
+   "title": "Biggest Movers",
    "items": [
-    "NVDA (Nvidia): about -4.7% — leads chip losses after Congress passed the China export-control bill.",
-    "AMD (Advanced Micro Devices): about -4.8% — hit by the same chip-curb bill.",
-    "MRVL (Marvell): about -6.4% — AI data center suppliers are among the hardest hit.",
-    "AVGO (Broadcom): about -3.8% — chip-curb selloff; Lam Research, Applied Materials and KLA are each down about 4.5% to 5%.",
-    "AMRZ (Amrize): about +4.8% — Elliott Investment Management disclosed a significant stake.",
-    "VOYG (Voyager Technologies): about +6.1% — won a contract supporting lunar habitat connectivity work.",
-    "AIOT (PowerFleet): about -13% — CEO Steve Towe will step down at the end of January."
+    "MP (MP Materials): +16% — rare-earth stocks rallied on worries about Chinese retaliation through critical minerals.",
+    "FLO (Flowers Foods): +16% — an activist shareholder with about 7% called for new directors and a new strategy.",
+    "AMRZ (Amrize): +4% — Elliott Investment Management disclosed a significant stake.",
+    "GILD (Gilead): +4% — the FDA granted accelerated approval to its CAR T cell therapy.",
+    "COHR (Coherent): -14% — optical-component makers sank in the chip selloff.",
+    "CDNS (Cadence Design): -13% — chip design software fell with the semiconductor group.",
+    "FMC (FMC Corp): -11% — suspended its dividend and withdrew its 2026 free cash flow outlook.",
+    "NVDA (Nvidia): -4.6% — hit by the export bill and an S&P credit rating cut to AA- from AA."
+   ]
+  },
+  {
+   "id": "tide",
+   "surf": "Tide Chart",
+   "title": "Earnings Today & Tonight",
+   "items": [
+    "Paychex reported fiscal second-quarter results before the open and the stock rose about 3%.",
+    "KB Home reported after the close: earnings of $1.07 a share missed the roughly $1.21 estimate and revenue fell 9% to $1.54 billion.",
+    "KB Home net orders dropped 24% and cancellations rose; the stock traded about 4.5% lower after hours."
    ]
   },
   {
@@ -119,80 +119,65 @@
    "surf": "Beach Talk",
    "title": "Business News",
    "items": [
-    "SAP entered exclusive talks to buy French AI planning startup Pigment; terms were not disclosed and closing is targeted for the first half of 2027.",
-    "Societe Generale warned the renewed US-China chip fight threatens Asia's AI-driven tech cycle; one estimate put overnight Asian tech losses near $250 billion.",
-    "A tanker was struck by an unknown projectile near Saudi Arabia's Jazan oil terminal, adding to shipping risk.",
-    "In Europe, Reckitt fell about 7% after a trading update and Puma dropped about 18% on an impairment.",
-    "Swiss utility BKW fell about 9% after cutting its 2026 earnings outlook."
+    "The chip-export bill passed the House 331-0 and now awaits the president's signature; China criticized the move.",
+    "S&P Global cut Nvidia's long-term credit rating to AA- with a negative outlook, citing export-control risks.",
+    "ASML said the vote does not by itself bring immediate changes to its operations.",
+    "Elliott took a stake in building-materials maker Amrize, and Flowers Foods faces an activist push.",
+    "Attacks on tankers near the Strait of Hormuz pushed oil higher for a fifth straight session."
    ]
   },
   {
-   "id": "watch",
-   "surf": "Sets to Watch",
-   "title": "What to Watch Today",
+   "id": "tomorrow",
+   "surf": "Tomorrow's Forecast",
+   "title": "On Deck",
    "items": [
-    "9:00 AM CT consumer confidence, ahead of tomorrow's 7:30 AM CT PCE and GDP data.",
-    "Whether chip stocks stabilize after the opening bell, and any comment from President Trump on the export bill.",
-    "The 10-year yield around 5%; a push higher could weigh on rate-sensitive stocks."
+    "7:30 AM CT: November PCE inflation with personal income and spending.",
+    "7:30 AM CT: Third estimate of Q3 GDP, durable goods orders and weekly jobless claims.",
+    "9:00 AM CT: New home sales.",
+    "No major earnings are scheduled; markets close early at noon CT on Thursday, Christmas Eve, and are shut Friday."
    ]
   }
  ],
- "script": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Tuesday, December twenty-second, twenty twenty-six, and this is your Market Surf Report. Gus the wonder dog is curled up under the cabana with a little Santa hat on his head. Give the people a holiday hello, Gus! Let's check the swell. It's a choppy, split break on the Dawn Patrol. Nasdaq one hundred futures are down about one percent. S and P five hundred futures are off about three tenths of a percent. Dow futures are up about two tenths. The ten year Treasury yield is back above five percent, at about five point oh two. Crude is near eighty two dollars. Gold slipped about eight tenths of a percent, toward thirty six hundred. Overnight, Korea and Taiwan each fell about two percent on chip worries. Europe is up about six tenths of a percent, led by banks and autos. Now the wind and weather. The big storm is in Washington. The House passed a chip export bill three hundred thirty one to zero, and it now heads to the President. It bans sales of the most powerful A I chips to China. China is threatening to hit back. On the calendar, consumer confidence lands at nine A M Central, with a forecast of about one oh one and a half. Tomorrow morning brings the big one: P C E inflation, G D P and durable goods at seven thirty A M Central. Over at the tide chart, Paychex reports before the open, with the street looking for about a dollar twenty eight a share. K B Home reports after the close. Paddling through the lineup, the chip crowd is wiping out. Nvidia is down about five percent before the bell. A M D is down about five percent, Marvell about six percent, and Broadcom almost four. That's a gnarly set for semis. On the flip side, Amrize is up about five percent after activist Elliott took a big stake. That calls for a treat, Gus! Here you go, buddy! On beach talk, S A P is in exclusive talks to buy the French A I planning startup Pigment. Sets to watch today: consumer confidence at nine A M Central, whether chip stocks find their footing, and the ten year yield near five percent. Soul surfers, remember: one choppy morning doesn't make the season. And no kook moves chasing the dip before the data. Want a read on a different break? Type any stock, E T F or futures contract into the Check a Wave box on the page, and Surf Daddy will call it for you. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
+ "script": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Tuesday, December twenty-second, twenty twenty-six, and this is your Sunset Session, the full wrap of today's market. The sun is sliding down into the water, the last set is rolling in, and I've got my board across my knees. Gus the wonder dog spent the afternoon chasing sandpipers up and down the beach, and he's finally back at the cabana. Give the folks a howdy, Gus! Alright, let's paddle out. Today was a choppy one. The S and P five hundred fell four tenths of a percent to seven thousand three hundred eighteen. The Nasdaq dropped one point one percent to twenty four thousand seven hundred forty six. The Dow was nearly flat, down just eighteen points to forty nine thousand seven hundred eighty one. The Russell two thousand slipped seven tenths of a percent. That snapped a four day winning streak. The gnarly wave was in chip stocks. Congress sent a bill to the president that tightens limits on advanced A I chip sales to China. The chip group fell about five percent. Tech was the worst sector, while energy and consumer staples held up. Under the surface, most stocks actually did fine, so this was a chip wipeout more than a market wipeout. Now the wind and weather. Consumer confidence fell hard, to ninety two point two from one hundred two point four. That was well below forecasts. The ten year Treasury yield sat near five point zero one percent, up about two basis points. The dollar barely moved. Oil jumped about three percent to around eighty four dollars, after tanker attacks near the Strait of Hormuz. Gold slipped about six tenths of a percent. Bitcoin bounced about five percent. And the VIX, the fear gauge, ticked up to seventeen. Let's check the lineup. Rare earth stocks were stoked, on worries that China could hit back with critical minerals. M P Materials hung ten all the way to the beach, up about sixteen percent. Gus, that's worth a biscuit! Here you go, buddy! Flowers Foods also rose about sixteen percent, after an activist investor called for a new board and a new plan. Amrize rose about four percent after Elliott took a stake. Gilead gained about four percent on an F D A approval for its cell therapy. On the wipeout side, Coherent fell about fourteen percent and Cadence Design about thirteen percent in the chip selloff. F M C sank about eleven percent after suspending its dividend. And Nvidia, the Kahuna of A I chips, fell over four percent after the bill and a credit rating cut from S and P. On the tide chart, Paychex reported before the open and rose about three percent. After the close, K B Home missed earnings estimates. Revenue fell nine percent and orders dropped twenty four percent. The stock slid about four and a half percent after hours. Now tomorrow's forecast. At seven thirty A M Central we get the P C E inflation report, the final look at third quarter G D P, durable goods and jobless claims. At nine A M Central, new home sales. Then Thursday is a half day, closing at noon Central for Christmas Eve, and the market is closed Friday. Catch the Dawn Patrol tomorrow morning for the early read. And remember, the soul surfer doesn't let one choppy afternoon shake him off his board. Got a stock, E T F or futures contract on your mind? Look it up in the Check a Wave box on the page, and Surf Daddy will call it for you. The sun's down, so I'm waxing the board for tomorrow. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
  "sources": [
   {
-   "title": "StockAnalysis: chip stocks fall on export bill",
-   "url": "https://stockanalysis.com/news/chip-stocks-fall-house-export-bill/"
+   "title": "Yahoo Finance / AP: How major US stock indexes fared",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212427266.html"
   },
   {
-   "title": "PreMarket Daily: Congress sends chip curbs to Trump",
-   "url": "https://premarketdaily.com/2026/12/22/congress-sends-chip-export-controls-to-trump-as-nvidia-leads-tech-selloff/"
+   "title": "Stock Titan: Stock Market Today Live, Dec 22",
+   "url": "https://stocktitan.net/articles/stock-market-today-live-december-22-2026"
   },
   {
-   "title": "SquawkNews LiveCast brief",
-   "url": "https://squawknews.com/brief/livecast/2026-12-22"
+   "title": "TheStreet Pro: Stock Market Today, Dec 22",
+   "url": "https://pro.thestreet.com/stock-market-today/2026-12-22"
   },
   {
-   "title": "IC Markets: US futures",
-   "url": "https://www.ic.com/blog/u-s-stock-futures-edge-higher-as-tech-rally-continues-22nd-december-2026-ic/"
+   "title": "Vista Global: Wall Street slips as chip curbs end rally",
+   "url": "https://vistapglobal.com/wall-street-slips-as-chip-curbs-nvidia-downgrade-higher-oil-and-weak-confidence-end-four-day-rally-tuesday-december-22-2026-amrz-ant-cibr-eprx-hstxf-modd-nvda-ser-spcx-tenb-well/"
   },
   {
-   "title": "Rio Times: Global economy briefing",
-   "url": "https://www.riotimesonline.com/global-economy-briefing-december-22-2026/"
+   "title": "Invezz: Nasdaq closes lower on chip export controls",
+   "url": "https://invezz.com/news/2026/12/22/nasdaq-closes-lower-as-us-chip-export-controls-hit-nvidia-and-ai-stocks/"
   },
   {
-   "title": "Reuters via WHTC: European shares",
-   "url": "https://whtc.com/2026/12/22/european-shares-rise-as-banks-defence-stocks-gain-tech-lags/"
+   "title": "TalkMarkets: Export bill ends 4-day win streak",
+   "url": "https://talkmarkets.com/article/export-bill-ends-wall-streets-4-day-win-streak"
   },
   {
-   "title": "Cryptonews: Bitcoin under $45,000",
-   "url": "https://cryptonews.com/news/bitcoin-under-45000-ether-drops-pce"
+   "title": "MLQ: KB Home orders fall 24%",
+   "url": "https://mlq.ai/news/kb-home-orders-fall-24-as-it-sees-q1-housing-revenue-of-900m-950m/"
   },
   {
-   "title": "ZeroHedge: Key events this week",
-   "url": "https://www.zerohedge.com/markets/key-events-holiday-shortened-week-core-pce-gdp-and-durable-goods"
-  },
-  {
-   "title": "Stock Titan: Earnings calendar",
+   "title": "Stock Titan: Earnings calendar week of Dec 21",
    "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-21-2026"
   },
   {
-   "title": "Investing.com: Paychex preview",
-   "url": "https://www.investing.com/news/stock-market-news/weekly-earnings-preview-paychex-guidance-in-focus-ahead-of-dec-22-report-93CH-5098823"
-  },
-  {
-   "title": "Benzinga: Premarket movers",
-   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64366168/why-amrize-shares-are-trading-higher-by-around-5-here-are-20-stocks-moving-premarket"
-  },
-  {
-   "title": "Yahoo Finance: SAP and Pigment",
-   "url": "https://finance.yahoo.com/technology/ai/articles/sap-talks-buy-ai-planning-110329223.html"
-  },
-  {
-   "title": "Everhint: Pre-market news",
-   "url": "https://www.everhint.com/stock-market-news-december-22-2026-pre-market-last-9-hours-pacific-time/"
+   "title": "Gotrade: Weekly economic outlook",
+   "url": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-21/"
   }
  ],
- "script_source": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Tuesday, December twenty-second, twenty twenty-six, and this is your Market Surf Report. Gus the wonder dog is curled up under the cabana with a little Santa hat on his head. Give the people a holiday hello, Gus! [BARK]\n\nLet's check the swell. It's a choppy, split break on the Dawn Patrol. Nasdaq one hundred futures are down about one percent. S and P five hundred futures are off about three tenths of a percent. Dow futures are up about two tenths. The ten year Treasury yield is back above five percent, at about five point oh two. Crude is near eighty two dollars. Gold slipped about eight tenths of a percent, toward thirty six hundred. Overnight, Korea and Taiwan each fell about two percent on chip worries. Europe is up about six tenths of a percent, led by banks and autos.\n\nNow the wind and weather. The big storm is in Washington. The House passed a chip export bill three hundred thirty one to zero, and it now heads to the President. It bans sales of the most powerful A I chips to China. China is threatening to hit back. On the calendar, consumer confidence lands at nine A M Central, with a forecast of about one oh one and a half. Tomorrow morning brings the big one: P C E inflation, G D P and durable goods at seven thirty A M Central.\n\nOver at the tide chart, Paychex reports before the open, with the street looking for about a dollar twenty eight a share. K B Home reports after the close.\n\nPaddling through the lineup, the chip crowd is wiping out. Nvidia is down about five percent before the bell. A M D is down about five percent, Marvell about six percent, and Broadcom almost four. That's a gnarly set for semis. On the flip side, Amrize is up about five percent after activist Elliott took a big stake. That calls for a treat, Gus! Here you go, buddy! [SNACK]\n\nOn beach talk, S A P is in exclusive talks to buy the French A I planning startup Pigment.\n\nSets to watch today: consumer confidence at nine A M Central, whether chip stocks find their footing, and the ten year yield near five percent. Soul surfers, remember: one choppy morning doesn't make the season. And no kook moves chasing the dip before the data.\n\nWant a read on a different break? Type any stock, E T F or futures contract into the Check a Wave box on the page, and Surf Daddy will call it for you.\n\nThis is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
+ "script_source": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Tuesday, December twenty-second, twenty twenty-six, and this is your Sunset Session, the full wrap of today's market. The sun is sliding down into the water, the last set is rolling in, and I've got my board across my knees. Gus the wonder dog spent the afternoon chasing sandpipers up and down the beach, and he's finally back at the cabana. Give the folks a howdy, Gus! [BARK] Alright, let's paddle out. Today was a choppy one. The S and P five hundred fell four tenths of a percent to seven thousand three hundred eighteen. The Nasdaq dropped one point one percent to twenty four thousand seven hundred forty six. The Dow was nearly flat, down just eighteen points to forty nine thousand seven hundred eighty one. The Russell two thousand slipped seven tenths of a percent. That snapped a four day winning streak. The gnarly wave was in chip stocks. Congress sent a bill to the president that tightens limits on advanced A I chip sales to China. The chip group fell about five percent. Tech was the worst sector, while energy and consumer staples held up. Under the surface, most stocks actually did fine, so this was a chip wipeout more than a market wipeout. Now the wind and weather. Consumer confidence fell hard, to ninety two point two from one hundred two point four. That was well below forecasts. The ten year Treasury yield sat near five point zero one percent, up about two basis points. The dollar barely moved. Oil jumped about three percent to around eighty four dollars, after tanker attacks near the Strait of Hormuz. Gold slipped about six tenths of a percent. Bitcoin bounced about five percent. And the VIX, the fear gauge, ticked up to seventeen. Let's check the lineup. Rare earth stocks were stoked, on worries that China could hit back with critical minerals. M P Materials hung ten all the way to the beach, up about sixteen percent. Gus, that's worth a biscuit! Here you go, buddy! [SNACK] Flowers Foods also rose about sixteen percent, after an activist investor called for a new board and a new plan. Amrize rose about four percent after Elliott took a stake. Gilead gained about four percent on an F D A approval for its cell therapy. On the wipeout side, Coherent fell about fourteen percent and Cadence Design about thirteen percent in the chip selloff. F M C sank about eleven percent after suspending its dividend. And Nvidia, the Kahuna of A I chips, fell over four percent after the bill and a credit rating cut from S and P. On the tide chart, Paychex reported before the open and rose about three percent. After the close, K B Home missed earnings estimates. Revenue fell nine percent and orders dropped twenty four percent. The stock slid about four and a half percent after hours. Now tomorrow's forecast. At seven thirty A M Central we get the P C E inflation report, the final look at third quarter G D P, durable goods and jobless claims. At nine A M Central, new home sales. Then Thursday is a half day, closing at noon Central for Christmas Eve, and the market is closed Friday. Catch the Dawn Patrol tomorrow morning for the early read. And remember, the soul surfer doesn't let one choppy afternoon shake him off his board. Got a stock, E T F or futures contract on your mind? Look it up in the Check a Wave box on the page, and Surf Daddy will call it for you. The sun's down, so I'm waxing the board for tomorrow. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
  "audio": "report.mp3",
  "captions": [
   {
@@ -209,235 +194,319 @@
   },
   {
    "start": 11.57,
-   "end": 18.18,
-   "text": "It's Tuesday, December twenty-second, twenty twenty-six, and this is your Market Surf Report.",
+   "end": 20.12,
+   "text": "It's Tuesday, December twenty-second, twenty twenty-six, and this is your Sunset Session, the full wrap of today's market.",
    "speaker": "surf"
   },
   {
-   "start": 18.46,
-   "end": 24.11,
-   "text": "Gus the wonder dog is curled up under the cabana with a little Santa hat on his head.",
+   "start": 20.4,
+   "end": 28.23,
+   "text": "The sun is sliding down into the water, the last set is rolling in, and I've got my board across my knees.",
    "speaker": "surf"
   },
   {
-   "start": 24.39,
-   "end": 26.95,
-   "text": "Give the people a holiday hello, Gus!",
+   "start": 28.51,
+   "end": 36.47,
+   "text": "Gus the wonder dog spent the afternoon chasing sandpipers up and down the beach, and he's finally back at the cabana.",
    "speaker": "surf"
   },
   {
-   "start": 27.23,
-   "end": 27.78,
+   "start": 36.75,
+   "end": 38.63,
+   "text": "Give the folks a howdy, Gus!",
+   "speaker": "surf"
+  },
+  {
+   "start": 38.91,
+   "end": 39.46,
    "text": "Woof! Woof!",
    "speaker": "gus"
   },
   {
-   "start": 28.06,
-   "end": 29.64,
-   "text": "Let's check the swell.",
+   "start": 39.74,
+   "end": 41.66,
+   "text": "Alright, let's paddle out.",
    "speaker": "surf"
   },
   {
-   "start": 29.92,
-   "end": 33.23,
-   "text": "It's a choppy, split break on the Dawn Patrol.",
+   "start": 41.94,
+   "end": 43.69,
+   "text": "Today was a choppy one.",
    "speaker": "surf"
   },
   {
-   "start": 33.51,
-   "end": 37.76,
-   "text": "Nasdaq one hundred futures are down about one percent.",
+   "start": 43.97,
+   "end": 50.73,
+   "text": "The S and P five hundred fell four tenths of a percent to seven thousand three hundred eighteen.",
    "speaker": "surf"
   },
   {
-   "start": 38.04,
-   "end": 43.5,
-   "text": "S and P five hundred futures are off about three tenths of a percent.",
+   "start": 51.01,
+   "end": 56.96,
+   "text": "The Nasdaq dropped one point one percent to twenty four thousand seven hundred forty six.",
    "speaker": "surf"
   },
   {
-   "start": 43.78,
-   "end": 46.51,
-   "text": "Dow futures are up about two tenths.",
+   "start": 57.24,
+   "end": 64.02,
+   "text": "The Dow was nearly flat, down just eighteen points to forty nine thousand seven hundred eighty one.",
    "speaker": "surf"
   },
   {
-   "start": 46.79,
-   "end": 52.57,
-   "text": "The ten year Treasury yield is back above five percent, at about five point oh two.",
+   "start": 64.3,
+   "end": 67.89,
+   "text": "The Russell two thousand slipped seven tenths of a percent.",
    "speaker": "surf"
   },
   {
-   "start": 52.85,
-   "end": 55.07,
-   "text": "Crude is near eighty two dollars.",
+   "start": 68.17,
+   "end": 70.62,
+   "text": "That snapped a four day winning streak.",
    "speaker": "surf"
   },
   {
-   "start": 55.35,
-   "end": 60.1,
-   "text": "Gold slipped about eight tenths of a percent, toward thirty six hundred.",
+   "start": 70.9,
+   "end": 73.36,
+   "text": "The gnarly wave was in chip stocks.",
    "speaker": "surf"
   },
   {
-   "start": 60.38,
-   "end": 65.61,
-   "text": "Overnight, Korea and Taiwan each fell about two percent on chip worries.",
+   "start": 73.64,
+   "end": 79.97,
+   "text": "Congress sent a bill to the president that tightens limits on advanced A I chip sales to China.",
    "speaker": "surf"
   },
   {
-   "start": 65.89,
-   "end": 70.88,
-   "text": "Europe is up about six tenths of a percent, led by banks and autos.",
+   "start": 80.25,
+   "end": 82.73,
+   "text": "The chip group fell about five percent.",
    "speaker": "surf"
   },
   {
-   "start": 71.16,
-   "end": 72.93,
+   "start": 83.01,
+   "end": 87.78,
+   "text": "Tech was the worst sector, while energy and consumer staples held up.",
+   "speaker": "surf"
+  },
+  {
+   "start": 88.06,
+   "end": 95.47,
+   "text": "Under the surface, most stocks actually did fine, so this was a chip wipeout more than a market wipeout.",
+   "speaker": "surf"
+  },
+  {
+   "start": 95.75,
+   "end": 97.52,
    "text": "Now the wind and weather.",
    "speaker": "surf"
   },
   {
-   "start": 73.21,
-   "end": 75.26,
-   "text": "The big storm is in Washington.",
+   "start": 97.8,
+   "end": 103.96,
+   "text": "Consumer confidence fell hard, to ninety two point two from one hundred two point four.",
    "speaker": "surf"
   },
   {
-   "start": 75.54,
-   "end": 82.37,
-   "text": "The House passed a chip export bill three hundred thirty one to zero, and it now heads to the President.",
+   "start": 104.24,
+   "end": 106.33,
+   "text": "That was well below forecasts.",
    "speaker": "surf"
   },
   {
-   "start": 82.65,
-   "end": 86.47,
-   "text": "It bans sales of the most powerful A I chips to China.",
+   "start": 106.61,
+   "end": 113.33,
+   "text": "The ten year Treasury yield sat near five point zero one percent, up about two basis points.",
    "speaker": "surf"
   },
   {
-   "start": 86.75,
-   "end": 88.9,
-   "text": "China is threatening to hit back.",
+   "start": 113.61,
+   "end": 115.19,
+   "text": "The dollar barely moved.",
    "speaker": "surf"
   },
   {
-   "start": 89.18,
-   "end": 97.25,
-   "text": "On the calendar, consumer confidence lands at nine A M Central, with a forecast of about one oh one and a half.",
+   "start": 115.47,
+   "end": 122.64,
+   "text": "Oil jumped about three percent to around eighty four dollars, after tanker attacks near the Strait of Hormuz.",
    "speaker": "surf"
   },
   {
-   "start": 97.53,
-   "end": 106.57,
-   "text": "Tomorrow morning brings the big one: P C E inflation, G D P and durable goods at seven thirty A M Central.",
+   "start": 122.92,
+   "end": 125.72,
+   "text": "Gold slipped about six tenths of a percent.",
    "speaker": "surf"
   },
   {
-   "start": 106.85,
-   "end": 115.13,
-   "text": "Over at the tide chart, Paychex reports before the open, with the street looking for about a dollar twenty eight a share.",
+   "start": 126.0,
+   "end": 128.38,
+   "text": "Bitcoin bounced about five percent.",
    "speaker": "surf"
   },
   {
-   "start": 115.41,
-   "end": 117.99,
-   "text": "K B Home reports after the close.",
+   "start": 128.66,
+   "end": 132.55,
+   "text": "And the VIX, the fear gauge, ticked up to seventeen.",
    "speaker": "surf"
   },
   {
-   "start": 118.27,
-   "end": 121.9,
-   "text": "Paddling through the lineup, the chip crowd is wiping out.",
+   "start": 132.83,
+   "end": 134.45,
+   "text": "Let's check the lineup.",
    "speaker": "surf"
   },
   {
-   "start": 122.18,
-   "end": 125.85,
-   "text": "Nvidia is down about five percent before the bell.",
+   "start": 134.73,
+   "end": 140.55,
+   "text": "Rare earth stocks were stoked, on worries that China could hit back with critical minerals.",
    "speaker": "surf"
   },
   {
-   "start": 126.13,
-   "end": 132.95,
-   "text": "A M D is down about five percent, Marvell about six percent, and Broadcom almost four.",
-   "speaker": "surf"
-  },
-  {
-   "start": 133.23,
-   "end": 135.45,
-   "text": "That's a gnarly set for semis.",
-   "speaker": "surf"
-  },
-  {
-   "start": 135.73,
-   "end": 142.45,
-   "text": "On the flip side, Amrize is up about five percent after activist Elliott took a big stake.",
-   "speaker": "surf"
-  },
-  {
-   "start": 142.73,
-   "end": 144.67,
-   "text": "That calls for a treat, Gus!",
-   "speaker": "surf"
-  },
-  {
-   "start": 144.95,
+   "start": 140.83,
    "end": 146.4,
-   "text": "Here you go, buddy!",
+   "text": "M P Materials hung ten all the way to the beach, up about sixteen percent.",
    "speaker": "surf"
   },
   {
    "start": 146.68,
-   "end": 148.65,
+   "end": 148.43,
+   "text": "Gus, that's worth a biscuit!",
+   "speaker": "surf"
+  },
+  {
+   "start": 148.71,
+   "end": 150.16,
+   "text": "Here you go, buddy!",
+   "speaker": "surf"
+  },
+  {
+   "start": 150.44,
+   "end": 152.41,
    "text": "Woof! Crunch, crunch, crunch.",
    "speaker": "snack"
   },
   {
-   "start": 148.93,
-   "end": 155.4,
-   "text": "On beach talk, S A P is in exclusive talks to buy the French A I planning startup Pigment.",
+   "start": 152.69,
+   "end": 161.18,
+   "text": "Flowers Foods also rose about sixteen percent, after an activist investor called for a new board and a new plan.",
    "speaker": "surf"
   },
   {
-   "start": 155.68,
-   "end": 166.05,
-   "text": "Sets to watch today: consumer confidence at nine A M Central, whether chip stocks find their footing, and the ten year yield near five percent.",
+   "start": 161.46,
+   "end": 165.6,
+   "text": "Amrize rose about four percent after Elliott took a stake.",
    "speaker": "surf"
   },
   {
-   "start": 166.33,
-   "end": 171.32,
-   "text": "Soul surfers, remember: one choppy morning doesn't make the season.",
+   "start": 165.88,
+   "end": 171.43,
+   "text": "Gilead gained about four percent on an F D A approval for its cell therapy.",
    "speaker": "surf"
   },
   {
-   "start": 171.6,
-   "end": 175.01,
-   "text": "And no kook moves chasing the dip before the data.",
+   "start": 171.71,
+   "end": 180.15,
+   "text": "On the wipeout side, Coherent fell about fourteen percent and Cadence Design about thirteen percent in the chip selloff.",
    "speaker": "surf"
   },
   {
-   "start": 175.29,
-   "end": 177.4,
-   "text": "Want a read on a different break?",
+   "start": 180.43,
+   "end": 185.51,
+   "text": "F M C sank about eleven percent after suspending its dividend.",
    "speaker": "surf"
   },
   {
-   "start": 177.68,
-   "end": 187.24,
-   "text": "Type any stock, E T F or futures contract into the Check a Wave box on the page, and Surf Daddy will call it for you.",
+   "start": 185.79,
+   "end": 194.43,
+   "text": "And Nvidia, the Kahuna of A I chips, fell over four percent after the bill and a credit rating cut from S and P.",
    "speaker": "surf"
   },
   {
-   "start": 187.52,
-   "end": 190.12,
+   "start": 194.71,
+   "end": 200.66,
+   "text": "On the tide chart, Paychex reported before the open and rose about three percent.",
+   "speaker": "surf"
+  },
+  {
+   "start": 200.94,
+   "end": 204.74,
+   "text": "After the close, K B Home missed earnings estimates.",
+   "speaker": "surf"
+  },
+  {
+   "start": 205.02,
+   "end": 209.42,
+   "text": "Revenue fell nine percent and orders dropped twenty four percent.",
+   "speaker": "surf"
+  },
+  {
+   "start": 209.7,
+   "end": 213.24,
+   "text": "The stock slid about four and a half percent after hours.",
+   "speaker": "surf"
+  },
+  {
+   "start": 213.52,
+   "end": 215.54,
+   "text": "Now tomorrow's forecast.",
+   "speaker": "surf"
+  },
+  {
+   "start": 215.82,
+   "end": 227.19,
+   "text": "At seven thirty A M Central we get the P C E inflation report, the final look at third quarter G D P, durable goods and jobless claims.",
+   "speaker": "surf"
+  },
+  {
+   "start": 227.47,
+   "end": 230.38,
+   "text": "At nine A M Central, new home sales.",
+   "speaker": "surf"
+  },
+  {
+   "start": 230.66,
+   "end": 238.23,
+   "text": "Then Thursday is a half day, closing at noon Central for Christmas Eve, and the market is closed Friday.",
+   "speaker": "surf"
+  },
+  {
+   "start": 238.51,
+   "end": 242.31,
+   "text": "Catch the Dawn Patrol tomorrow morning for the early read.",
+   "speaker": "surf"
+  },
+  {
+   "start": 242.59,
+   "end": 248.2,
+   "text": "And remember, the soul surfer doesn't let one choppy afternoon shake him off his board.",
+   "speaker": "surf"
+  },
+  {
+   "start": 248.48,
+   "end": 252.72,
+   "text": "Got a stock, E T F or futures contract on your mind?",
+   "speaker": "surf"
+  },
+  {
+   "start": 253.0,
+   "end": 258.66,
+   "text": "Look it up in the Check a Wave box on the page, and Surf Daddy will call it for you.",
+   "speaker": "surf"
+  },
+  {
+   "start": 258.94,
+   "end": 262.61,
+   "text": "The sun's down, so I'm waxing the board for tomorrow.",
+   "speaker": "surf"
+  },
+  {
+   "start": 262.89,
+   "end": 265.49,
    "text": "This is information, not advice.",
    "speaker": "surf"
   },
   {
-   "start": 190.4,
-   "end": 195.61,
+   "start": 265.77,
+   "end": 270.97,
    "text": "This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
    "speaker": "surf"
   }
