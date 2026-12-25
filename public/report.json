@@ -1,117 +1,100 @@
 {
- "date": "2026-12-24",
- "slot": "evening",
- "title": "Sunset Session",
- "edition": "Sunset Session",
+ "date": "2026-12-25",
+ "title": "Market Surf Report",
+ "edition": "Dawn Patrol Edition",
  "is_sample": false,
- "updated": "Dec 24, 4:55 PM CT",
+ "updated": "Dec 25, 5:50 AM CT",
  "conditions": {
-  "rating": "Good",
-  "headline": "Santa Swell: Trade Truce Carries Stocks Into Christmas",
-  "summary": "Stocks rose across the board in a holiday-shortened session as the extended US-China trade truce lifted sentiment, with every S&P 500 sector finishing higher. Chip stocks lagged on a pending US bill to limit advanced AI chip sales to China."
+  "rating": "Flat",
+  "headline": "Christmas Day: the beach is closed, the waves are flat",
+  "summary": "US stock and bond markets are closed today for Christmas. Regular trading resumes Monday, December 28."
  },
  "tape": [
   {
-   "label": "S&P 500",
-   "value": "+0.7%",
-   "dir": "up"
+   "label": "S&P fut",
+   "value": "Closed",
+   "dir": "flat"
   },
   {
-   "label": "Nasdaq",
-   "value": "+0.6%",
-   "dir": "up"
+   "label": "Nasdaq fut",
+   "value": "Closed",
+   "dir": "flat"
   },
   {
-   "label": "Dow",
-   "value": "+0.9%",
-   "dir": "up"
+   "label": "Dow fut",
+   "value": "Closed",
+   "dir": "flat"
   },
   {
-   "label": "Russell 2000",
-   "value": "+0.5%",
-   "dir": "up"
+   "label": "Russell fut",
+   "value": "Closed",
+   "dir": "flat"
   },
   {
    "label": "10-yr",
-   "value": "5.03%",
+   "value": "Closed",
    "dir": "flat"
   },
   {
    "label": "Dollar",
-   "value": "106.25",
-   "dir": "down"
+   "value": "Closed",
+   "dir": "flat"
   },
   {
    "label": "Crude",
-   "value": "$81.12",
+   "value": "Closed",
    "dir": "flat"
   },
   {
    "label": "Gold",
-   "value": "+0.8%",
-   "dir": "up"
+   "value": "Closed",
+   "dir": "flat"
   },
   {
    "label": "Bitcoin",
-   "value": "+3.3%",
-   "dir": "up"
+   "value": "Trades 24/7",
+   "dir": "flat"
   },
   {
    "label": "VIX",
-   "value": "14.86",
-   "dir": "down"
+   "value": "Closed",
+   "dir": "flat"
   }
  ],
  "sections": [
   {
-   "id": "close",
-   "surf": "The Final Set",
-   "title": "Closing Bell",
+   "id": "swell",
+   "surf": "The Swell",
+   "title": "Futures & Overnight",
    "items": [
-    "Markets closed early at noon Central for Christmas Eve and stay shut Friday; trading resumes Monday, December 28.",
-    "The S&P 500 rose 0.7% to 7,430.93, up 1.8% for the week and about 8.6% for 2026.",
-    "The Dow gained 433 points, or 0.9%, to 50,539.15; the Nasdaq rose 0.6% to 25,187.15; the Russell 2000 added 0.5% to 2,701.40.",
-    "The extended US-China trade truce, now running to July 10, 2027, drove the gains, along with strength in megacap stocks.",
-    "All 11 S&P 500 sectors rose; communication services and real estate led with gains of about 1.2%, while tech was the laggard at about 0.4%.",
-    "Breadth was strong: advancers beat decliners nearly 4 to 1 on the NYSE, though volume was light at about 10.4 billion shares."
+    "US stock markets are closed today for the Christmas holiday.",
+    "Many overseas markets are also closed or quiet for the holiday.",
+    "Bitcoin trades around the clock, but holiday volume is usually thin."
    ]
   },
   {
    "id": "wind",
    "surf": "Wind & Weather",
-   "title": "Macro & Fed",
+   "title": "Macro & Economic Calendar",
    "items": [
-    "Weekly jobless claims held at 181,000, unchanged from the prior week, and the four-week average fell to 184,500.",
-    "Continuing claims fell 19,000 to 1.65 million, another sign of a tight labor market.",
-    "Futures markets are largely pricing in a quarter-point Fed rate hike at the January meeting after this week's sticky inflation readings.",
-    "Late in the session, reports said President Trump will sign a bill banning sales of the most powerful AI chips to China, and Beijing has threatened countermeasures.",
-    "The 10-year Treasury yield held near 5.03%, while the VIX eased to 14.86, near its lowest in about two months."
-   ]
-  },
-  {
-   "id": "lineup",
-   "surf": "The Lineup",
-   "title": "Biggest Movers",
-   "items": [
-    "XIFR (XPLR Infrastructure): +95.6% — an Ares fund agreed to buy its public units for $11 each in cash.",
-    "RGP (Resources Connection): +42.1% — announced a $74 million asset sale.",
-    "CMRC (Commerce.com): +28.0% — Haveli Investments agreed to buy it for $4.15 a share in cash.",
-    "MSTR (Strategy): +7.3% — rose alongside a rally in bitcoin.",
-    "ANT (Anthropic): +2.7% — closed at a record high of $157.05.",
-    "META (Meta Platforms): +1.2% — helped lead communication services higher.",
-    "WYFI (WhiteFiber): -11.2% — cut its cloud revenue outlook and filed to sell up to $500 million in securities.",
-    "MRVL (Marvell Technology): -2.4% — chip stocks slipped on the pending China AI chip bill."
+    "No US economic releases are scheduled for today.",
+    "Government offices are closed for the federal holiday."
    ]
   },
   {
    "id": "tide",
    "surf": "Tide Chart",
-   "title": "Earnings Today & Tonight",
+   "title": "Earnings",
    "items": [
-    "The holiday earnings calendar was nearly empty, with no major companies reporting before the open or after the close.",
-    "Goosehead Insurance fell 6.7% after releasing delayed third-quarter results and restating its accounts for 2023 through mid-2026.",
-    "Goosehead's quarterly revenue rose 17% to $110.1 million, but net income slipped to $12.4 million.",
-    "In after-hours trading, rare earth stocks such as MP Materials and USA Rare Earth rose on the chip bill news."
+    "No notable earnings reports today."
+   ]
+  },
+  {
+   "id": "lineup",
+   "surf": "The Lineup",
+   "title": "Stocks in the News",
+   "items": [
+    "No pre-market trading today; the lineup is empty for the holiday."
    ]
   },
   {
@@ -119,74 +102,33 @@
    "surf": "Beach Talk",
    "title": "Business News",
    "items": [
-    "The US and China extended their trade truce by six months, to July 10, 2027.",
-    "Reuters reported Intel won purchase commitments for more than 2 million of its new AI chips from Chinese tech giants, though no firm orders have been placed.",
-    "Ares agreed to buy XPLR Infrastructure's public units, a deal expected to close in the second quarter of 2027.",
-    "Oil steadied near $81 a barrel for WTI after a selloff of more than 3% on Wednesday, as President Trump said there were no immediate plans for more military action against Iran.",
-    "Visa and Mastercard both closed at record highs."
+    "Holiday shopping results and year-end positioning are the stories to watch when trading resumes.",
+    "The final trading days of 2026 run Monday through Thursday next week."
    ]
   },
   {
-   "id": "tomorrow",
-   "surf": "Tomorrow's Forecast",
-   "title": "On Deck",
+   "id": "watch",
+   "surf": "Sets to Watch",
+   "title": "What to Watch Today",
    "items": [
-    "Markets are closed Friday for Christmas; the next session is Monday, December 28.",
-    "Monday 7:30 AM CT: November advance goods trade balance.",
-    "Monday 9:30 AM CT: Dallas Fed manufacturing index for December.",
-    "Monday 12:00 PM CT: Treasury auctions of 2-year and 5-year notes.",
-    "Watch for President Trump's signing of the China AI chip bill and any response from Beijing."
+    "Markets reopen Monday, December 28, at the regular 8:30 AM CT open.",
+    "Year-end trading is often light, which can make moves look bigger than they are.",
+    "The last trading day of 2026 is Thursday, December 31; markets close Friday, January 1, for New Year's Day."
    ]
   }
  ],
- "script": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Thursday, December twenty-fourth, twenty twenty-six, and this is your Sunset Session, the full wrap of today's market. Gus the wonder dog is wearing his little Santa hat and he's been guarding the cookie plate all afternoon. Say merry Christmas Eve, Gus! The sun is sinking over the water, so here's the final set. Markets closed early today, at noon Central, for Christmas Eve. The S and P five hundred rose seven tenths of a percent to seven thousand four hundred thirty. The Dow gained four hundred thirty three points, or nine tenths of a percent, to fifty thousand five hundred thirty nine. The Nasdaq added six tenths of a percent to twenty five thousand one hundred eighty seven. The Russell two thousand rose half a percent. The big swell came from the US and China extending their trade truce out to July of twenty twenty-seven. Every single sector finished higher, led by communication services and real estate. Tech brought up the rear. Breadth was strong, with nearly four stocks rising for every one falling on the New York Stock Exchange. Now the wind and weather. Weekly jobless claims held at one hundred eighty one thousand, a glassy, steady job market. Traders are bracing for a quarter point Fed rate hike in January, after this week's sticky inflation numbers. Late in the day, reports said President Trump will sign a bill banning sales of the most powerful A I chips to China, and Beijing is threatening to push back. The ten year Treasury yield sat near five point zero three percent. The dollar index eased to about one hundred six. Oil steadied near eighty one dollars a barrel. Gold rose about eight tenths of a percent, bitcoin jumped about three percent, and the fear gauge, the VIX, slipped below fifteen. Over in the lineup, X P L R Infrastructure nearly doubled after an Ares fund agreed to buy its public units for eleven dollars each in cash. Commerce dot com jumped twenty eight percent on a buyout deal. Anthropic hung ten all the way to a record high, up almost three percent. Gus, that's worth a Christmas cookie! Here you go, buddy! On the wipeout side, WhiteFiber dropped eleven percent after cutting its outlook. Marvell slid two percent as chip stocks felt the gnarly chop from that China chip bill. On the tide chart, the earnings calendar was nearly empty for the holiday. Goosehead Insurance fell almost seven percent after delayed results and a restatement of past accounts. In beach talk, Reuters reported Intel landed big purchase commitments for its new A I chips from Chinese tech giants, though no firm orders yet. Now tomorrow's forecast. The beach is closed Friday for Christmas. We paddle back out Monday. At seven thirty A M Central, we get the November goods trade balance. At nine thirty A M Central, the Dallas Fed manufacturing index. At noon Central, the Treasury auctions two year and five year notes. I'm stoked to wax the board for Monday, and I'll see you on the Dawn Patrol. Got a stock, an E T F, or a futures contract on your mind? Look it up in the Check a Wave box on the page, and Surf Daddy will call it for you. Merry Christmas to every soul surfer out there. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
+ "script": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Friday, December twenty-fifth, twenty twenty-six, and this is your Market Surf Report. Merry Christmas! My co-anchor Gus the wonder dog is wearing a little Santa hat this morning, and he is stoked about it. Give everybody a holiday hello, Gus! Here's the deal, Trade Wind surfers. The stock market is closed today for Christmas, so the ocean is flat and glassy. No futures to call, no economic numbers, and no earnings reports. Most overseas markets are taking the day off too. Bitcoin never sleeps, but holiday trading is thin, so don't read too much into any wiggles. Still, the market caught a nice wave this year, and that calls for a treat, Gus! Here you go, buddy, merry Christmas! When we paddle back out on Monday, December twenty-eighth, we get the last four trading days of the year. Year-end sessions are often quiet, and thin volume can make small moves look gnarly, so keep a soul surfer mindset. The final trading day of twenty twenty-six is Thursday, December thirty-first, and markets close Friday for New Year's Day. Want a read on a particular stock, E T F or futures contract? Type it into the Check a Wave box on the page, and Surf Daddy will call it for you. Enjoy the holiday with the people you love. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
  "sources": [
   {
-   "title": "Spokesman-Review (Reuters): Wall Street ends higher on Christmas Eve",
-   "url": "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/"
+   "title": "NYSE holidays and trading hours",
+   "url": "https://www.nyse.com/markets/hours-calendars"
   },
   {
-   "title": "Stock Titan: Stock Market Today, Dec 24",
-   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
-  },
-  {
-   "title": "Motley Fool: Stock Market Today, Dec 24",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/"
-  },
-  {
-   "title": "The Company Chronicle: Stocks end Christmas Eve half-day higher",
-   "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026"
-  },
-  {
-   "title": "Unusual Whales: Stocks end higher on Christmas Eve",
-   "url": "https://unusualwhales.com/news/stock-market-close-christmas-eve-trade-truce-2026-12-24"
-  },
-  {
-   "title": "Kalkine: Meta and Alphabet lead communication services",
-   "url": "https://kalkine.com/news/general-news/how-did-meta-nasdaqmeta-and-alphabet-lead-communication-services-higher-on-christmas-eve"
-  },
-  {
-   "title": "Trend and Ticker: Jobless claims hold at 181,000",
-   "url": "https://trendandticker.com/news/markets/capital-markets/2026-12-24/jobless-claims-181000-seasonal-factors-four-claims"
-  },
-  {
-   "title": "EnergyNow: Oil prices stabilize in Christmas Eve trading",
-   "url": "https://energynow.com/2026/12/the-day-before-christmas-oil-prices-stabilize-in-christmas-eve-trading-after-sharp-selloff-as-middle-east-supply-risks-persist/"
-  },
-  {
-   "title": "FinScans: US Dollar softens to 106.25",
-   "url": "https://finscans.com/news/2026/12/24/us-dollar-softens-to-10625-as-holiday-trading-thins-markets"
-  },
-  {
-   "title": "AOL (Reuters): Intel wins major China AI chip commitments",
-   "url": "https://www.aol.com/articles/exclusive-intel-wins-major-china-063206000.html"
-  },
-  {
-   "title": "eOption: Weekly Event Calendar 12/27-12/31/2026",
-   "url": "https://www.eoption.com/weekly-event-calendar-12-27-2026-12-31-2026/"
+   "title": "Nasdaq trading calendar",
+   "url": "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule"
   }
  ],
- "script_source": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Thursday, December twenty-fourth, twenty twenty-six, and this is your Sunset Session, the full wrap of today's market. Gus the wonder dog is wearing his little Santa hat and he's been guarding the cookie plate all afternoon. Say merry Christmas Eve, Gus! [BARK] The sun is sinking over the water, so here's the final set. Markets closed early today, at noon Central, for Christmas Eve. The S and P five hundred rose seven tenths of a percent to seven thousand four hundred thirty. The Dow gained four hundred thirty three points, or nine tenths of a percent, to fifty thousand five hundred thirty nine. The Nasdaq added six tenths of a percent to twenty five thousand one hundred eighty seven. The Russell two thousand rose half a percent. The big swell came from the US and China extending their trade truce out to July of twenty twenty-seven. Every single sector finished higher, led by communication services and real estate. Tech brought up the rear. Breadth was strong, with nearly four stocks rising for every one falling on the New York Stock Exchange. Now the wind and weather. Weekly jobless claims held at one hundred eighty one thousand, a glassy, steady job market. Traders are bracing for a quarter point Fed rate hike in January, after this week's sticky inflation numbers. Late in the day, reports said President Trump will sign a bill banning sales of the most powerful A I chips to China, and Beijing is threatening to push back. The ten year Treasury yield sat near five point zero three percent. The dollar index eased to about one hundred six. Oil steadied near eighty one dollars a barrel. Gold rose about eight tenths of a percent, bitcoin jumped about three percent, and the fear gauge, the VIX, slipped below fifteen. Over in the lineup, X P L R Infrastructure nearly doubled after an Ares fund agreed to buy its public units for eleven dollars each in cash. Commerce dot com jumped twenty eight percent on a buyout deal. Anthropic hung ten all the way to a record high, up almost three percent. Gus, that's worth a Christmas cookie! Here you go, buddy! [SNACK] On the wipeout side, WhiteFiber dropped eleven percent after cutting its outlook. Marvell slid two percent as chip stocks felt the gnarly chop from that China chip bill. On the tide chart, the earnings calendar was nearly empty for the holiday. Goosehead Insurance fell almost seven percent after delayed results and a restatement of past accounts. In beach talk, Reuters reported Intel landed big purchase commitments for its new A I chips from Chinese tech giants, though no firm orders yet. Now tomorrow's forecast. The beach is closed Friday for Christmas. We paddle back out Monday. At seven thirty A M Central, we get the November goods trade balance. At nine thirty A M Central, the Dallas Fed manufacturing index. At noon Central, the Treasury auctions two year and five year notes. I'm stoked to wax the board for Monday, and I'll see you on the Dawn Patrol. Got a stock, an E T F, or a futures contract on your mind? Look it up in the Check a Wave box on the page, and Surf Daddy will call it for you. Merry Christmas to every soul surfer out there. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
+ "script_source": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Friday, December twenty-fifth, twenty twenty-six, and this is your Market Surf Report. Merry Christmas! My co-anchor Gus the wonder dog is wearing a little Santa hat this morning, and he is stoked about it. Give everybody a holiday hello, Gus! [BARK] Here's the deal, Trade Wind surfers. The stock market is closed today for Christmas, so the ocean is flat and glassy. No futures to call, no economic numbers, and no earnings reports. Most overseas markets are taking the day off too. Bitcoin never sleeps, but holiday trading is thin, so don't read too much into any wiggles. Still, the market caught a nice wave this year, and that calls for a treat, Gus! Here you go, buddy, merry Christmas! [SNACK] When we paddle back out on Monday, December twenty-eighth, we get the last four trading days of the year. Year-end sessions are often quiet, and thin volume can make small moves look gnarly, so keep a soul surfer mindset. The final trading day of twenty twenty-six is Thursday, December thirty-first, and markets close Friday for New Year's Day. Want a read on a particular stock, E T F or futures contract? Type it into the Check a Wave box on the page, and Surf Daddy will call it for you. Enjoy the holiday with the people you love. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
  "audio": "report.mp3",
  "captions": [
   {
@@ -203,271 +145,127 @@
   },
   {
    "start": 11.57,
-   "end": 19.95,
-   "text": "It's Thursday, December twenty-fourth, twenty twenty-six, and this is your Sunset Session, the full wrap of today's market.",
+   "end": 17.9,
+   "text": "It's Friday, December twenty-fifth, twenty twenty-six, and this is your Market Surf Report.",
    "speaker": "surf"
   },
   {
-   "start": 20.23,
-   "end": 27.23,
-   "text": "Gus the wonder dog is wearing his little Santa hat and he's been guarding the cookie plate all afternoon.",
+   "start": 18.18,
+   "end": 19.49,
+   "text": "Merry Christmas!",
    "speaker": "surf"
   },
   {
-   "start": 27.51,
-   "end": 29.56,
-   "text": "Say merry Christmas Eve, Gus!",
+   "start": 19.77,
+   "end": 26.23,
+   "text": "My co-anchor Gus the wonder dog is wearing a little Santa hat this morning, and he is stoked about it.",
    "speaker": "surf"
   },
   {
-   "start": 29.84,
-   "end": 30.39,
+   "start": 26.51,
+   "end": 29.22,
+   "text": "Give everybody a holiday hello, Gus!",
+   "speaker": "surf"
+  },
+  {
+   "start": 29.5,
+   "end": 30.05,
    "text": "Woof! Woof!",
    "speaker": "gus"
   },
   {
-   "start": 30.67,
-   "end": 34.61,
-   "text": "The sun is sinking over the water, so here's the final set.",
+   "start": 30.33,
+   "end": 32.95,
+   "text": "Here's the deal, Trade Wind surfers.",
    "speaker": "surf"
   },
   {
-   "start": 34.89,
-   "end": 39.33,
-   "text": "Markets closed early today, at noon Central, for Christmas Eve.",
+   "start": 33.23,
+   "end": 38.59,
+   "text": "The stock market is closed today for Christmas, so the ocean is flat and glassy.",
    "speaker": "surf"
   },
   {
-   "start": 39.61,
-   "end": 46.67,
-   "text": "The S and P five hundred rose seven tenths of a percent to seven thousand four hundred thirty.",
+   "start": 38.87,
+   "end": 43.86,
+   "text": "No futures to call, no economic numbers, and no earnings reports.",
    "speaker": "surf"
   },
   {
-   "start": 46.95,
-   "end": 55.21,
-   "text": "The Dow gained four hundred thirty three points, or nine tenths of a percent, to fifty thousand five hundred thirty nine.",
+   "start": 44.14,
+   "end": 47.49,
+   "text": "Most overseas markets are taking the day off too.",
    "speaker": "surf"
   },
   {
-   "start": 55.49,
-   "end": 61.44,
-   "text": "The Nasdaq added six tenths of a percent to twenty five thousand one hundred eighty seven.",
+   "start": 47.77,
+   "end": 54.25,
+   "text": "Bitcoin never sleeps, but holiday trading is thin, so don't read too much into any wiggles.",
    "speaker": "surf"
   },
   {
-   "start": 61.72,
-   "end": 64.66,
-   "text": "The Russell two thousand rose half a percent.",
+   "start": 54.53,
+   "end": 59.61,
+   "text": "Still, the market caught a nice wave this year, and that calls for a treat, Gus!",
    "speaker": "surf"
   },
   {
-   "start": 64.94,
-   "end": 72.52,
-   "text": "The big swell came from the US and China extending their trade truce out to July of twenty twenty-seven.",
+   "start": 59.89,
+   "end": 61.94,
+   "text": "Here you go, buddy, merry Christmas!",
    "speaker": "surf"
   },
   {
-   "start": 72.8,
-   "end": 78.81,
-   "text": "Every single sector finished higher, led by communication services and real estate.",
-   "speaker": "surf"
-  },
-  {
-   "start": 79.09,
-   "end": 80.61,
-   "text": "Tech brought up the rear.",
-   "speaker": "surf"
-  },
-  {
-   "start": 80.89,
-   "end": 87.95,
-   "text": "Breadth was strong, with nearly four stocks rising for every one falling on the New York Stock Exchange.",
-   "speaker": "surf"
-  },
-  {
-   "start": 88.23,
-   "end": 90.0,
-   "text": "Now the wind and weather.",
-   "speaker": "surf"
-  },
-  {
-   "start": 90.28,
-   "end": 97.06,
-   "text": "Weekly jobless claims held at one hundred eighty one thousand, a glassy, steady job market.",
-   "speaker": "surf"
-  },
-  {
-   "start": 97.34,
-   "end": 104.62,
-   "text": "Traders are bracing for a quarter point Fed rate hike in January, after this week's sticky inflation numbers.",
-   "speaker": "surf"
-  },
-  {
-   "start": 104.9,
-   "end": 115.86,
-   "text": "Late in the day, reports said President Trump will sign a bill banning sales of the most powerful A I chips to China, and Beijing is threatening to push back.",
-   "speaker": "surf"
-  },
-  {
-   "start": 116.14,
-   "end": 120.77,
-   "text": "The ten year Treasury yield sat near five point zero three percent.",
-   "speaker": "surf"
-  },
-  {
-   "start": 121.05,
-   "end": 124.19,
-   "text": "The dollar index eased to about one hundred six.",
-   "speaker": "surf"
-  },
-  {
-   "start": 124.47,
-   "end": 127.46,
-   "text": "Oil steadied near eighty one dollars a barrel.",
-   "speaker": "surf"
-  },
-  {
-   "start": 127.74,
-   "end": 137.19,
-   "text": "Gold rose about eight tenths of a percent, bitcoin jumped about three percent, and the fear gauge, the VIX, slipped below fifteen.",
-   "speaker": "surf"
-  },
-  {
-   "start": 137.47,
-   "end": 148.58,
-   "text": "Over in the lineup, X P L R Infrastructure nearly doubled after an Ares fund agreed to buy its public units for eleven dollars each in cash.",
-   "speaker": "surf"
-  },
-  {
-   "start": 148.86,
-   "end": 153.17,
-   "text": "Commerce dot com jumped twenty eight percent on a buyout deal.",
-   "speaker": "surf"
-  },
-  {
-   "start": 153.45,
-   "end": 158.83,
-   "text": "Anthropic hung ten all the way to a record high, up almost three percent.",
-   "speaker": "surf"
-  },
-  {
-   "start": 159.11,
-   "end": 161.35,
-   "text": "Gus, that's worth a Christmas cookie!",
-   "speaker": "surf"
-  },
-  {
-   "start": 161.63,
-   "end": 163.08,
-   "text": "Here you go, buddy!",
-   "speaker": "surf"
-  },
-  {
-   "start": 163.36,
-   "end": 165.33,
+   "start": 62.22,
+   "end": 64.19,
    "text": "Woof! Crunch, crunch, crunch.",
    "speaker": "snack"
   },
   {
-   "start": 165.61,
-   "end": 171.13,
-   "text": "On the wipeout side, WhiteFiber dropped eleven percent after cutting its outlook.",
+   "start": 64.47,
+   "end": 71.53,
+   "text": "When we paddle back out on Monday, December twenty-eighth, we get the last four trading days of the year.",
    "speaker": "surf"
   },
   {
-   "start": 171.41,
-   "end": 177.32,
-   "text": "Marvell slid two percent as chip stocks felt the gnarly chop from that China chip bill.",
+   "start": 71.81,
+   "end": 80.37,
+   "text": "Year-end sessions are often quiet, and thin volume can make small moves look gnarly, so keep a soul surfer mindset.",
    "speaker": "surf"
   },
   {
-   "start": 177.6,
-   "end": 182.77,
-   "text": "On the tide chart, the earnings calendar was nearly empty for the holiday.",
+   "start": 80.65,
+   "end": 89.48,
+   "text": "The final trading day of twenty twenty-six is Thursday, December thirty-first, and markets close Friday for New Year's Day.",
    "speaker": "surf"
   },
   {
-   "start": 183.05,
-   "end": 190.13,
-   "text": "Goosehead Insurance fell almost seven percent after delayed results and a restatement of past accounts.",
+   "start": 89.76,
+   "end": 94.66,
+   "text": "Want a read on a particular stock, E T F or futures contract?",
    "speaker": "surf"
   },
   {
-   "start": 190.41,
-   "end": 201.05,
-   "text": "In beach talk, Reuters reported Intel landed big purchase commitments for its new A I chips from Chinese tech giants, though no firm orders yet.",
+   "start": 94.94,
+   "end": 100.85,
+   "text": "Type it into the Check a Wave box on the page, and Surf Daddy will call it for you.",
    "speaker": "surf"
   },
   {
-   "start": 201.33,
-   "end": 203.36,
-   "text": "Now tomorrow's forecast.",
+   "start": 101.13,
+   "end": 103.97,
+   "text": "Enjoy the holiday with the people you love.",
    "speaker": "surf"
   },
   {
-   "start": 203.64,
-   "end": 206.31,
-   "text": "The beach is closed Friday for Christmas.",
-   "speaker": "surf"
-  },
-  {
-   "start": 206.59,
-   "end": 208.61,
-   "text": "We paddle back out Monday.",
-   "speaker": "surf"
-  },
-  {
-   "start": 208.89,
-   "end": 213.8,
-   "text": "At seven thirty A M Central, we get the November goods trade balance.",
-   "speaker": "surf"
-  },
-  {
-   "start": 214.08,
-   "end": 218.99,
-   "text": "At nine thirty A M Central, the Dallas Fed manufacturing index.",
-   "speaker": "surf"
-  },
-  {
-   "start": 219.27,
-   "end": 223.79,
-   "text": "At noon Central, the Treasury auctions two year and five year notes.",
-   "speaker": "surf"
-  },
-  {
-   "start": 224.07,
-   "end": 229.0,
-   "text": "I'm stoked to wax the board for Monday, and I'll see you on the Dawn Patrol.",
-   "speaker": "surf"
-  },
-  {
-   "start": 229.28,
-   "end": 233.89,
-   "text": "Got a stock, an E T F, or a futures contract on your mind?",
-   "speaker": "surf"
-  },
-  {
-   "start": 234.17,
-   "end": 239.82,
-   "text": "Look it up in the Check a Wave box on the page, and Surf Daddy will call it for you.",
-   "speaker": "surf"
-  },
-  {
-   "start": 240.1,
-   "end": 243.28,
-   "text": "Merry Christmas to every soul surfer out there.",
-   "speaker": "surf"
-  },
-  {
-   "start": 243.56,
-   "end": 246.16,
+   "start": 104.25,
+   "end": 106.85,
    "text": "This is information, not advice.",
    "speaker": "surf"
   },
   {
-   "start": 246.44,
-   "end": 251.65,
+   "start": 107.13,
+   "end": 112.34,
    "text": "This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
    "speaker": "surf"
   }
