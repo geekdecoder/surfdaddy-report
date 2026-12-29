@@ -1,115 +1,115 @@
 {
  "date": "2026-12-29",
- "title": "Market Surf Report",
- "edition": "Dawn Patrol Edition",
+ "slot": "evening",
+ "title": "Sunset Session",
+ "edition": "Sunset Session",
  "is_sample": false,
- "updated": "Dec 29, 5:58 AM CT",
+ "updated": "Dec 29, 5:10 PM CT",
  "conditions": {
   "rating": "Fair",
-  "headline": "Glassy but choppy: thin year-end swell with a Cuba crosswind",
-  "summary": "US stock futures are near flat in thin holiday trading after Monday's tech-led dip, with the 10-year yield near 5.1 percent and oil up on Middle East tanker attacks. Asia rallied on chip stocks; Fed minutes on Wednesday are the week's big wave."
+  "headline": "Chip Chop Knocks Tech Off Its Board as Yields Swell Past 5%",
+  "summary": "Stocks slipped for a second straight day as a Micron-led chip selloff and a 10-year yield above 5% weighed on tech. The Dow barely moved, and markets largely shrugged off the US strike on Cuba."
  },
  "tape": [
   {
-   "label": "S&P fut",
-   "value": "-0.1%",
+   "label": "S&P 500",
+   "value": "-0.34%",
    "dir": "down"
   },
   {
-   "label": "Nasdaq fut",
-   "value": "-0.1%",
+   "label": "Nasdaq",
+   "value": "-0.61%",
    "dir": "down"
   },
   {
-   "label": "Dow fut",
-   "value": "-0.2%",
-   "dir": "down"
+   "label": "Dow",
+   "value": "-0.05%",
+   "dir": "flat"
   },
   {
-   "label": "Russell fut",
-   "value": "-0.3%",
+   "label": "Russell 2000",
+   "value": "-0.22%",
    "dir": "down"
   },
   {
    "label": "10-yr",
-   "value": "5.09%",
+   "value": "5.06%",
    "dir": "up"
   },
   {
    "label": "Dollar",
-   "value": "106.36",
+   "value": "106.4",
    "dir": "flat"
   },
   {
    "label": "Crude",
-   "value": "$81.08 +1.5%",
-   "dir": "up"
+   "value": "~$80",
+   "dir": "flat"
   },
   {
    "label": "Gold",
-   "value": "$3,614 +0.3%",
-   "dir": "up"
+   "value": "-0.9%",
+   "dir": "down"
   },
   {
    "label": "Bitcoin",
-   "value": "$48,762 -0.4%",
+   "value": "-1.0%",
    "dir": "down"
   },
   {
    "label": "VIX",
-   "value": "15.43",
+   "value": "15.55",
    "dir": "up"
   }
  ],
  "sections": [
   {
-   "id": "swell",
-   "surf": "The Swell",
-   "title": "Futures & Overnight",
+   "id": "close",
+   "surf": "The Final Set",
+   "title": "Closing Bell",
    "items": [
-    "Stock futures are near flat in early, thin trading: S&P 500 about -0.1%, Nasdaq-100 about -0.1%, Dow about -0.2%, Russell 2000 about -0.3%; some earlier reads had Nasdaq futures slightly higher.",
-    "Monday's close: S&P 500 7,418.97 (-0.16%), Nasdaq 25,090.63 (-0.38%), Dow 50,481.92 (-0.11%); Meta, Alphabet, Oracle and Netflix led tech lower.",
-    "The 10-year Treasury yield is near 5.09%, up from about 5.04% on Monday, after soft demand at Monday's 2-year and 5-year auctions.",
-    "WTI crude is up about 1.5% near $81 after attacks on two more tankers in the Strait of Hormuz; gold is up about 0.3% near $3,614.",
-    "The dollar index is flat near 106.36, bitcoin is down about 0.4% near $48,762, and the VIX closed Monday at 15.43, up 4%.",
-    "Asia rallied on chip stocks: Nikkei +1.4%, Kospi +1.9%, Taiwan +2.4%, Hang Seng +0.5%.",
-    "Europe is modestly higher: DAX +0.3%, FTSE 100 +0.3%, CAC 40 +0.1%."
+    "The S&P 500 fell 0.34% to 7,393.40, its second straight loss.",
+    "The Nasdaq Composite dropped 0.61% to 24,936.33, and the Russell 2000 slipped 0.22% to 2,686.33.",
+    "The Dow was nearly flat, down 0.05% at 50,455.94.",
+    "A chip selloff led by Micron drove the decline, with the SMH chip fund down 1.7% on China competition and export-bill worries.",
+    "Cybersecurity was a bright spot, with the BUG fund up 2.3%, while travel stocks lagged on the Cuba news.",
+    "The S&P 500's 50-day average crossed below its 200-day, a 'death cross' signal last seen in April 2025."
    ]
   },
   {
    "id": "wind",
    "surf": "Wind & Weather",
-   "title": "Macro & Economic Calendar",
+   "title": "Macro & Fed",
    "items": [
-    "A light US calendar today: October Case-Shiller home prices are scheduled around 8:00 AM CT; no consensus was found.",
-    "The Treasury sells $44 billion of 7-year notes at about 12:00 PM CT, a test of bond demand after weak 2-year and 5-year sales.",
-    "The main macro story is rates: the Fed raised rates in December, and futures markets price a high chance of another hike after the January meeting.",
-    "Monday's data were soft: the November goods trade deficit widened to a record $162.7 billion and the Dallas Fed factory index fell to -1.9.",
-    "Geopolitics: the US struck military sites in Cuba, Cuba cut its remaining diplomatic ties, and the FAA closed Cuban airspace to US aircraft.",
-    "Fed minutes from the December meeting come Wednesday; US markets are closed Friday for New Year's Day."
-   ]
-  },
-  {
-   "id": "tide",
-   "surf": "Tide Chart",
-   "title": "Earnings",
-   "items": [
-    "No significant earnings reports came out after Monday's close or before today's open.",
-    "No major companies are scheduled to report after today's close; the earnings calendar stays quiet through year-end."
+    "The 10-year Treasury yield rose about 3 basis points to roughly 5.06%, its highest since early December.",
+    "A $44 billion seven-year note auction drew weak demand, with the lowest bid-to-cover for that maturity since December 2021.",
+    "The FHFA house price index fell 0.6% in October, a bigger drop than forecast.",
+    "Futures markets put better than 80% odds on another quarter-point Fed rate hike in January.",
+    "Markets largely shrugged off the US strike on Cuba, though President Trump signaled more could follow; oil held near $80 as tanker attacks near Hormuz added supply worries."
    ]
   },
   {
    "id": "lineup",
    "surf": "The Lineup",
-   "title": "Stocks in the News",
+   "title": "Biggest Movers",
    "items": [
-    "IONQ (IonQ): +5.6% — set to join the S&P MidCap 400 before the open on January 4.",
-    "XRX (Xerox): +17.5% — speculative buying on talk that AI-driven cyberattack fears could revive paper recordkeeping.",
-    "SKHY (SK hynix): +0.9% — Pentagon is removing Chinese rival ChangXin Memory from its military-company list; SK hynix also began early mass production of HBM4E chips.",
-    "ARM (Arm Holdings): +0.1% — steady as investors weigh tighter chip export rules against AI growth.",
-    "AVAH (Aveanna Healthcare): about +7% after hours Monday — set to join the S&P SmallCap 600 on January 5.",
-    "DAIC (CID HoldCo): -19.2% — filed for Chapter 7 bankruptcy and expects a Nasdaq delisting notice.",
-    "IPDN (Professional Diversity Network): about -10% — announced a $2.0 million private stock placement."
+    "MRNA (Moderna): +6.9% — a federal appeals court ruled in its favor in a vaccine patent case.",
+    "ABUS (Arbutus Biopharma): -18.2% — it lost that same patent appeal to Moderna.",
+    "IONQ (IonQ): +8.4% — the quantum computing company is set to join the S&P MidCap 400.",
+    "NGL (NGL Energy Partners): +12.4% — agreed to sell its Grand Mesa Pipeline and other assets for about $500 million.",
+    "OKTA (Okta): +5.0% — cybersecurity stocks rallied as a group.",
+    "MU (Micron): -4.5% — led chips lower on competition worries from Chinese memory maker CXMT.",
+    "GOOGL (Alphabet): -1.6% — disclosed a cyber intrusion that copied code from two Gemini AI models.",
+    "WRLD (World Acceptance): -9.3% — set to leave the S&P SmallCap 600."
+   ]
+  },
+  {
+   "id": "tide",
+   "surf": "Tide Chart",
+   "title": "Earnings Today & Tonight",
+   "items": [
+    "No major companies reported before the open or after the close in this holiday-shortened week.",
+    "The earnings calendar stays quiet until RPM International reports on Tuesday, January 5."
    ]
   },
   {
@@ -117,72 +117,65 @@
    "surf": "Beach Talk",
    "title": "Business News",
    "items": [
-    "New US limits on Chinese access to advanced chips and chipmaking equipment take effect Friday, weighing on US chip and AI names.",
-    "Corebridge Financial's all-stock merger with Equitable Holdings has all approvals and is expected to close January 1.",
-    "Flex is set to join the S&P 500 on January 4, replacing Aptiv, once its spin-off is completed.",
-    "Airlines are rerouting and canceling some flights after the FAA banned US aircraft from Cuban airspace.",
-    "Global merger value topped $5.1 trillion in 2026, led by AI deals."
+    "Cuba cut diplomatic ties with the US after American strikes on a military site in Havana; airlines canceled some US-Cuba flights.",
+    "A US bill limiting AI chip sales to China is due to become law Friday, keeping pressure on semiconductor stocks.",
+    "Alphabet said hackers copied code from two of its Gemini AI models in a cyber intrusion.",
+    "NGL Energy Partners struck a roughly $500 million deal to sell its Grand Mesa Pipeline and other assets.",
+    "Rare-earth stocks jumped on fears China could restrict exports, with Critical Metals up about 19%."
    ]
   },
   {
-   "id": "watch",
-   "surf": "Sets to Watch",
-   "title": "What to Watch Today",
+   "id": "tomorrow",
+   "surf": "Tomorrow's Forecast",
+   "title": "On Deck",
    "items": [
-    "12:00 PM CT: the $44 billion 7-year note auction; weak demand could push the 10-year yield further above 5%.",
-    "S&P 500 near 7,419: watch whether thin year-end trading keeps chip stocks under pressure ahead of Friday's export rules.",
-    "Oil near $81 and any new Strait of Hormuz or Cuba headlines."
+    "Wednesday 1:00 PM CT: minutes from the Fed's December meeting, watched for clues on a January hike.",
+    "Wednesday: weekly EIA crude oil inventory report.",
+    "No major earnings are scheduled before the open or after the close.",
+    "Thursday: bond markets close early at 1:00 PM CT; all US markets are closed Friday for New Year's Day."
    ]
   }
  ],
- "script": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Tuesday, December twenty-ninth, twenty twenty-six, and this is your Market Surf Report. Riding shotgun in the cabana this morning is my co-anchor, Gus the wonder dog, wearing his little holiday bandana. Gus, give the Dawn Patrol a big hello! Alright, let's paddle out. The swell is small and a little choppy. Stock futures are close to flat in thin, early trading. S and P five hundred futures are off about a tenth of a percent, Nasdaq futures about the same, and Dow futures are down about two tenths. Monday, the S and P five hundred slipped a sixth of a percent, and the Nasdaq lost almost four tenths, as Meta, Alphabet and Oracle wiped out. The ten-year Treasury yield is up near five point oh nine percent, about five basis points higher than Monday. Crude oil is up one and a half percent, near eighty-one dollars, after attacks on two more tankers in the Strait of Hormuz. Gold is up a little, and bitcoin is down a little, near forty-nine thousand dollars. Over in Asia, chip stocks were stoked, and Taiwan jumped more than two percent. Europe is up modestly. Now the wind and weather. The United States struck military sites in Cuba, and Cuba cut its remaining diplomatic ties. So far, markets are mostly looking past it. Today's calendar is light. Home price data lands around eight A M Central, and the Treasury sells forty-four billion dollars of seven-year notes around noon Central. Monday's two-year and five-year auctions were soft, so watch that one. The Fed minutes arrive Wednesday. The tide chart is empty today, with no big earnings before the bell or after the close. On to the lineup. Ion Q is up more than five percent before the bell. It is joining the S and P mid cap four hundred index next week. That grom just caught a real wave. That calls for a treat, Gus! Here you go, buddy! Xerox is up about seventeen percent on speculative buying, which smells a little like a hodad to me. S K hynix is up almost one percent after the Pentagon moved to drop a Chinese rival from its military list. And C I D HoldCo is down about nineteen percent after filing for bankruptcy. That's a gnarly wipeout. On the beach, new limits on Chinese access to advanced chips take effect Friday, and Flex is set to join the S and P five hundred next week. Sets to watch today: the seven-year note auction at noon Central, chip stocks into Friday's export rules, and oil headlines. Remember, it's a short, thin holiday week, and markets are closed Friday for New Year's Day. Got a stock, an E T F or a futures contract on your mind? Type it into the Check a Wave box on the page, and Surf Daddy will call it for you. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
+ "script": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Tuesday, December twenty-ninth, twenty twenty-six, and this is your Sunset Session, the full wrap of today's market. The sun is sliding into the water, the last set is rolling in, and I'm waxing the board for tomorrow. Gus the wonder dog spent the afternoon chasing sandpipers down the beach. Give everybody a sunset howdy, Gus! Here's the final set. Stocks slipped for a second straight day. The S and P five hundred fell about a third of a percent, to seven thousand three hundred ninety-three. The Nasdaq dropped six tenths of a percent, to twenty-four thousand nine hundred thirty-six. The Dow was basically flat, near fifty thousand four hundred fifty-six. The Russell two thousand eased two tenths of a percent. Chip stocks took the gnarly wipeout. Micron fell about four and a half percent, on worries about competition from a Chinese memory maker and a chip export bill. Cybersecurity stocks caught a nice swell instead. Now the wind and weather. The ten-year Treasury yield rose about three basis points, to around five point oh six percent, its highest since early December. A seven-year note auction drew weak demand. Home prices fell six tenths of a percent in October, more than expected. And traders still see better than an eighty percent chance the Fed raises rates again in January. The market mostly shrugged off the US strike on Cuba. Oil stayed near eighty dollars as tanker attacks near the Strait of Hormuz kept everyone watching. Gold slipped almost one percent, and bitcoin dipped about one percent, to around forty-eight thousand dollars. The Vix volatility gauge ticked up to about fifteen and a half. Let's check the lineup. I on Q rode a big wave, up more than eight percent, as it heads into the S and P midcap four hundred. Way to hang ten, I on Q! Gus, that's worth a biscuit! Here you go, buddy! Moderna climbed almost seven percent after winning a patent appeal, and Arbutus Biopharma sank eighteen percent on the same ruling. N G L Energy Partners jumped twelve percent on a pipeline sale worth about five hundred million dollars. Okta rose five percent. Alphabet fell about one and a half percent after saying hackers copied code from two Gemini A I models. And World Acceptance dropped nine percent as it leaves a small cap index. On the tide chart, it's a holiday week, so no major companies reported today. Over on the beach, Cuba cut diplomatic ties with the US, and some airlines canceled Cuba flights. A bill limiting A I chip sales to China is due to become law Friday. And rare earth stocks got stoked on fears of Chinese export limits. Tomorrow's forecast. At one P M Central, we get the minutes from the Fed's December meeting. That's the big swell to watch. There's also the weekly oil inventory report, and no major earnings. Thursday, bond markets close early, and Friday, everything's closed for New Year's Day. Soul surfers, don't let one choppy day knock you off the board. Got a stock, E T F, or futures contract on your mind? Look it up in the Check a Wave box on the page, and Surf Daddy will call it for you. Catch the Dawn Patrol tomorrow morning. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
  "sources": [
   {
-   "title": "Benzinga: Stock Market Today, Dec 29",
-   "url": "https://www.benzinga.com/markets/equities/26/12/64471016/stock-market-today-dow-jones-sp-500-futures-fall-as-trump-faces-backlash-on-cuba-attacks-ionq-and-skhy-in-focus"
+   "title": "Yahoo Finance: Stock market today, Dec 29",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
   },
   {
-   "title": "Benzinga: 20 Stocks Moving Premarket",
-   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64470807/why-ionq-shares-are-trading-higher-by-over-5-here-are-20-stocks-moving-premarket"
+   "title": "Stock Titan: Market Today Live, Dec 29",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
   },
   {
-   "title": "Benzinga: Arm Holdings Tuesday",
-   "url": "https://www.benzinga.com/markets/tech/26/12/64471046/whats-going-on-with-arm-holdings-stock-tuesday-4"
+   "title": "Schwab: U.S. Strikes Cuba, Stocks Fall",
+   "url": "https://www.schwab.com/learn/story/stock-market-update-open"
   },
   {
-   "title": "Premarket Daily, Dec 29",
-   "url": "https://premarketdaily.com/2026/12/29/treasuries-fall-while-nasdaq-futures-edge-higher-after-u-s-strike-on-cuba/"
+   "title": "Trading Economics: FHFA house prices",
+   "url": "https://tradingeconomics.com/united-states/house-price-index-mom/news/513354"
   },
   {
-   "title": "CP24/AP: World shares advance",
-   "url": "https://www.cp24.com/news/money/2026/12/29/world-shares-advance-despite-losses-in-us-technology-stocks-after-strikes-on-cuba/"
+   "title": "GoldPrice.com: Gold price today",
+   "url": "https://www.goldprice.com/gold-price-today"
   },
   {
-   "title": "Rio Times: Global Economy Briefing",
-   "url": "https://www.riotimesonline.com/global-economy-briefing-december-29-2026/"
+   "title": "Hawksmoor Capital: Daily standup",
+   "url": "https://hawksmoorcapital.substack.com/p/daily-standup-dec-29"
   },
   {
-   "title": "OnInvest: Morning in New York",
-   "url": "https://en.oninvest.com/article/morning-in-new-york-geopolitics-won-t-get-in-the-way-of-the-bulls"
+   "title": "Eastern Herald: Oil prices Dec 29",
+   "url": "https://easternherald.com/market/oil-prices-today-december-29-2026/"
   },
   {
-   "title": "Macro Bullseye: Dec 29 calendar",
-   "url": "https://macrobullseye.com/calendar/2026/12/29/"
+   "title": "Regards of Wall Street: FOMC minutes timing",
+   "url": "https://www.regardsofwallstreet.com/news/fomc-minutes-december-30-2026-what-time-january-hike"
   },
   {
-   "title": "Business Wire: Corebridge and Equitable approvals",
-   "url": "https://www.businesswire.com/news/home/20261221004962/en/Corebridge-Financial-and-Equitable-Holdings-Receive-All-Required-Approvals-and-Consents-Merger-Transaction-Expected-to-Close-on-January-1-2027"
-  },
-  {
-   "title": "Reuters via WSJ press digest",
-   "url": "https://1001rss.com/article/4868148-press-digest-wall-street-journal-december-29"
-  },
-  {
-   "title": "Quartz: Global merger value 2026",
-   "url": "https://qz.com/global-merger-deal-value-tops-5-trillion-ai-deals-lead-122826"
+   "title": "Yahoo Finance/Zacks: Stock Market News Dec 29",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-29-092800861.html"
   }
  ],
- "script_source": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Tuesday, December twenty-ninth, twenty twenty-six, and this is your Market Surf Report. Riding shotgun in the cabana this morning is my co-anchor, Gus the wonder dog, wearing his little holiday bandana. Gus, give the Dawn Patrol a big hello! [BARK] Alright, let's paddle out. The swell is small and a little choppy. Stock futures are close to flat in thin, early trading. S and P five hundred futures are off about a tenth of a percent, Nasdaq futures about the same, and Dow futures are down about two tenths. Monday, the S and P five hundred slipped a sixth of a percent, and the Nasdaq lost almost four tenths, as Meta, Alphabet and Oracle wiped out. The ten-year Treasury yield is up near five point oh nine percent, about five basis points higher than Monday. Crude oil is up one and a half percent, near eighty-one dollars, after attacks on two more tankers in the Strait of Hormuz. Gold is up a little, and bitcoin is down a little, near forty-nine thousand dollars. Over in Asia, chip stocks were stoked, and Taiwan jumped more than two percent. Europe is up modestly. Now the wind and weather. The United States struck military sites in Cuba, and Cuba cut its remaining diplomatic ties. So far, markets are mostly looking past it. Today's calendar is light. Home price data lands around eight A M Central, and the Treasury sells forty-four billion dollars of seven-year notes around noon Central. Monday's two-year and five-year auctions were soft, so watch that one. The Fed minutes arrive Wednesday. The tide chart is empty today, with no big earnings before the bell or after the close. On to the lineup. Ion Q is up more than five percent before the bell. It is joining the S and P mid cap four hundred index next week. That grom just caught a real wave. That calls for a treat, Gus! Here you go, buddy! [SNACK] Xerox is up about seventeen percent on speculative buying, which smells a little like a hodad to me. S K hynix is up almost one percent after the Pentagon moved to drop a Chinese rival from its military list. And C I D HoldCo is down about nineteen percent after filing for bankruptcy. That's a gnarly wipeout. On the beach, new limits on Chinese access to advanced chips take effect Friday, and Flex is set to join the S and P five hundred next week. Sets to watch today: the seven-year note auction at noon Central, chip stocks into Friday's export rules, and oil headlines. Remember, it's a short, thin holiday week, and markets are closed Friday for New Year's Day. Got a stock, an E T F or a futures contract on your mind? Type it into the Check a Wave box on the page, and Surf Daddy will call it for you. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
+ "script_source": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Tuesday, December twenty-ninth, twenty twenty-six, and this is your Sunset Session, the full wrap of today's market. The sun is sliding into the water, the last set is rolling in, and I'm waxing the board for tomorrow. Gus the wonder dog spent the afternoon chasing sandpipers down the beach. Give everybody a sunset howdy, Gus! [BARK] Here's the final set. Stocks slipped for a second straight day. The S and P five hundred fell about a third of a percent, to seven thousand three hundred ninety-three. The Nasdaq dropped six tenths of a percent, to twenty-four thousand nine hundred thirty-six. The Dow was basically flat, near fifty thousand four hundred fifty-six. The Russell two thousand eased two tenths of a percent. Chip stocks took the gnarly wipeout. Micron fell about four and a half percent, on worries about competition from a Chinese memory maker and a chip export bill. Cybersecurity stocks caught a nice swell instead. Now the wind and weather. The ten-year Treasury yield rose about three basis points, to around five point oh six percent, its highest since early December. A seven-year note auction drew weak demand. Home prices fell six tenths of a percent in October, more than expected. And traders still see better than an eighty percent chance the Fed raises rates again in January. The market mostly shrugged off the US strike on Cuba. Oil stayed near eighty dollars as tanker attacks near the Strait of Hormuz kept everyone watching. Gold slipped almost one percent, and bitcoin dipped about one percent, to around forty-eight thousand dollars. The Vix volatility gauge ticked up to about fifteen and a half. Let's check the lineup. I on Q rode a big wave, up more than eight percent, as it heads into the S and P midcap four hundred. Way to hang ten, I on Q! Gus, that's worth a biscuit! Here you go, buddy! [SNACK] Moderna climbed almost seven percent after winning a patent appeal, and Arbutus Biopharma sank eighteen percent on the same ruling. N G L Energy Partners jumped twelve percent on a pipeline sale worth about five hundred million dollars. Okta rose five percent. Alphabet fell about one and a half percent after saying hackers copied code from two Gemini A I models. And World Acceptance dropped nine percent as it leaves a small cap index. On the tide chart, it's a holiday week, so no major companies reported today. Over on the beach, Cuba cut diplomatic ties with the US, and some airlines canceled Cuba flights. A bill limiting A I chip sales to China is due to become law Friday. And rare earth stocks got stoked on fears of Chinese export limits. Tomorrow's forecast. At one P M Central, we get the minutes from the Fed's December meeting. That's the big swell to watch. There's also the weekly oil inventory report, and no major earnings. Thursday, bond markets close early, and Friday, everything's closed for New Year's Day. Soul surfers, don't let one choppy day knock you off the board. Got a stock, E T F, or futures contract on your mind? Look it up in the Check a Wave box on the page, and Surf Daddy will call it for you. Catch the Dawn Patrol tomorrow morning. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
  "audio": "report.mp3",
  "captions": [
   {
@@ -199,241 +192,295 @@
   },
   {
    "start": 11.57,
-   "end": 18.05,
-   "text": "It's Tuesday, December twenty-ninth, twenty twenty-six, and this is your Market Surf Report.",
+   "end": 19.95,
+   "text": "It's Tuesday, December twenty-ninth, twenty twenty-six, and this is your Sunset Session, the full wrap of today's market.",
    "speaker": "surf"
   },
   {
-   "start": 18.33,
-   "end": 26.63,
-   "text": "Riding shotgun in the cabana this morning is my co-anchor, Gus the wonder dog, wearing his little holiday bandana.",
+   "start": 20.23,
+   "end": 27.42,
+   "text": "The sun is sliding into the water, the last set is rolling in, and I'm waxing the board for tomorrow.",
    "speaker": "surf"
   },
   {
-   "start": 26.91,
-   "end": 29.66,
-   "text": "Gus, give the Dawn Patrol a big hello!",
+   "start": 27.7,
+   "end": 32.48,
+   "text": "Gus the wonder dog spent the afternoon chasing sandpipers down the beach.",
    "speaker": "surf"
   },
   {
-   "start": 29.94,
-   "end": 30.49,
+   "start": 32.76,
+   "end": 35.32,
+   "text": "Give everybody a sunset howdy, Gus!",
+   "speaker": "surf"
+  },
+  {
+   "start": 35.6,
+   "end": 36.15,
    "text": "Woof! Woof!",
    "speaker": "gus"
   },
   {
-   "start": 30.77,
-   "end": 32.69,
-   "text": "Alright, let's paddle out.",
+   "start": 36.43,
+   "end": 38.14,
+   "text": "Here's the final set.",
    "speaker": "surf"
   },
   {
-   "start": 32.97,
-   "end": 35.7,
-   "text": "The swell is small and a little choppy.",
+   "start": 38.42,
+   "end": 40.81,
+   "text": "Stocks slipped for a second straight day.",
    "speaker": "surf"
   },
   {
-   "start": 35.98,
-   "end": 39.7,
-   "text": "Stock futures are close to flat in thin, early trading.",
+   "start": 41.09,
+   "end": 48.04,
+   "text": "The S and P five hundred fell about a third of a percent, to seven thousand three hundred ninety-three.",
    "speaker": "surf"
   },
   {
-   "start": 39.98,
-   "end": 50.66,
-   "text": "S and P five hundred futures are off about a tenth of a percent, Nasdaq futures about the same, and Dow futures are down about two tenths.",
+   "start": 48.32,
+   "end": 54.25,
+   "text": "The Nasdaq dropped six tenths of a percent, to twenty-four thousand nine hundred thirty-six.",
    "speaker": "surf"
   },
   {
-   "start": 50.94,
-   "end": 61.85,
-   "text": "Monday, the S and P five hundred slipped a sixth of a percent, and the Nasdaq lost almost four tenths, as Meta, Alphabet and Oracle wiped out.",
+   "start": 54.53,
+   "end": 59.67,
+   "text": "The Dow was basically flat, near fifty thousand four hundred fifty-six.",
    "speaker": "surf"
   },
   {
-   "start": 62.13,
-   "end": 69.66,
-   "text": "The ten-year Treasury yield is up near five point oh nine percent, about five basis points higher than Monday.",
+   "start": 59.95,
+   "end": 63.43,
+   "text": "The Russell two thousand eased two tenths of a percent.",
    "speaker": "surf"
   },
   {
-   "start": 69.94,
-   "end": 78.3,
-   "text": "Crude oil is up one and a half percent, near eighty-one dollars, after attacks on two more tankers in the Strait of Hormuz.",
+   "start": 63.71,
+   "end": 66.18,
+   "text": "Chip stocks took the gnarly wipeout.",
    "speaker": "surf"
   },
   {
-   "start": 78.58,
-   "end": 84.6,
-   "text": "Gold is up a little, and bitcoin is down a little, near forty-nine thousand dollars.",
+   "start": 66.46,
+   "end": 75.34,
+   "text": "Micron fell about four and a half percent, on worries about competition from a Chinese memory maker and a chip export bill.",
    "speaker": "surf"
   },
   {
-   "start": 84.88,
-   "end": 90.38,
-   "text": "Over in Asia, chip stocks were stoked, and Taiwan jumped more than two percent.",
+   "start": 75.62,
+   "end": 78.78,
+   "text": "Cybersecurity stocks caught a nice swell instead.",
    "speaker": "surf"
   },
   {
-   "start": 90.66,
-   "end": 92.64,
-   "text": "Europe is up modestly.",
-   "speaker": "surf"
-  },
-  {
-   "start": 92.92,
-   "end": 94.69,
+   "start": 79.06,
+   "end": 80.83,
    "text": "Now the wind and weather.",
    "speaker": "surf"
   },
   {
-   "start": 94.97,
-   "end": 101.74,
-   "text": "The United States struck military sites in Cuba, and Cuba cut its remaining diplomatic ties.",
+   "start": 81.11,
+   "end": 90.47,
+   "text": "The ten-year Treasury yield rose about three basis points, to around five point oh six percent, its highest since early December.",
    "speaker": "surf"
   },
   {
-   "start": 102.02,
-   "end": 105.17,
-   "text": "So far, markets are mostly looking past it.",
+   "start": 90.75,
+   "end": 93.55,
+   "text": "A seven-year note auction drew weak demand.",
    "speaker": "surf"
   },
   {
-   "start": 105.45,
-   "end": 107.27,
-   "text": "Today's calendar is light.",
+   "start": 93.83,
+   "end": 98.84,
+   "text": "Home prices fell six tenths of a percent in October, more than expected.",
    "speaker": "surf"
   },
   {
-   "start": 107.55,
-   "end": 117.45,
-   "text": "Home price data lands around eight A M Central, and the Treasury sells forty-four billion dollars of seven-year notes around noon Central.",
+   "start": 99.12,
+   "end": 105.95,
+   "text": "And traders still see better than an eighty percent chance the Fed raises rates again in January.",
    "speaker": "surf"
   },
   {
-   "start": 117.73,
-   "end": 122.42,
-   "text": "Monday's two-year and five-year auctions were soft, so watch that one.",
+   "start": 106.23,
+   "end": 109.94,
+   "text": "The market mostly shrugged off the US strike on Cuba.",
    "speaker": "surf"
   },
   {
-   "start": 122.7,
-   "end": 124.7,
-   "text": "The Fed minutes arrive Wednesday.",
+   "start": 110.22,
+   "end": 117.0,
+   "text": "Oil stayed near eighty dollars as tanker attacks near the Strait of Hormuz kept everyone watching.",
    "speaker": "surf"
   },
   {
-   "start": 124.98,
-   "end": 131.17,
-   "text": "The tide chart is empty today, with no big earnings before the bell or after the close.",
+   "start": 117.28,
+   "end": 124.96,
+   "text": "Gold slipped almost one percent, and bitcoin dipped about one percent, to around forty-eight thousand dollars.",
    "speaker": "surf"
   },
   {
-   "start": 131.45,
-   "end": 132.94,
-   "text": "On to the lineup.",
+   "start": 125.24,
+   "end": 129.57,
+   "text": "The Vix volatility gauge ticked up to about fifteen and a half.",
    "speaker": "surf"
   },
   {
-   "start": 133.22,
-   "end": 137.21,
-   "text": "Ion Q is up more than five percent before the bell.",
+   "start": 129.85,
+   "end": 131.48,
+   "text": "Let's check the lineup.",
    "speaker": "surf"
   },
   {
-   "start": 137.49,
-   "end": 142.25,
-   "text": "It is joining the S and P mid cap four hundred index next week.",
+   "start": 131.76,
+   "end": 139.65,
+   "text": "I on Q rode a big wave, up more than eight percent, as it heads into the S and P midcap four hundred.",
    "speaker": "surf"
   },
   {
-   "start": 142.53,
-   "end": 144.9,
-   "text": "That grom just caught a real wave.",
+   "start": 139.93,
+   "end": 142.04,
+   "text": "Way to hang ten, I on Q!",
    "speaker": "surf"
   },
   {
-   "start": 145.18,
-   "end": 147.12,
-   "text": "That calls for a treat, Gus!",
+   "start": 142.32,
+   "end": 144.07,
+   "text": "Gus, that's worth a biscuit!",
    "speaker": "surf"
   },
   {
-   "start": 147.4,
-   "end": 148.85,
+   "start": 144.35,
+   "end": 145.8,
    "text": "Here you go, buddy!",
    "speaker": "surf"
   },
   {
-   "start": 149.13,
-   "end": 151.1,
+   "start": 146.08,
+   "end": 148.05,
    "text": "Woof! Crunch, crunch, crunch.",
    "speaker": "snack"
   },
   {
-   "start": 151.38,
-   "end": 158.59,
-   "text": "Xerox is up about seventeen percent on speculative buying, which smells a little like a hodad to me.",
+   "start": 148.33,
+   "end": 157.89,
+   "text": "Moderna climbed almost seven percent after winning a patent appeal, and Arbutus Biopharma sank eighteen percent on the same ruling.",
    "speaker": "surf"
   },
   {
-   "start": 158.87,
-   "end": 167.17,
-   "text": "S K hynix is up almost one percent after the Pentagon moved to drop a Chinese rival from its military list.",
+   "start": 158.17,
+   "end": 166.36,
+   "text": "N G L Energy Partners jumped twelve percent on a pipeline sale worth about five hundred million dollars.",
    "speaker": "surf"
   },
   {
-   "start": 167.45,
-   "end": 173.64,
-   "text": "And C I D HoldCo is down about nineteen percent after filing for bankruptcy.",
+   "start": 166.64,
+   "end": 168.69,
+   "text": "Okta rose five percent.",
    "speaker": "surf"
   },
   {
-   "start": 173.92,
-   "end": 175.71,
-   "text": "That's a gnarly wipeout.",
+   "start": 168.97,
+   "end": 176.41,
+   "text": "Alphabet fell about one and a half percent after saying hackers copied code from two Gemini A I models.",
    "speaker": "surf"
   },
   {
-   "start": 175.99,
-   "end": 187.0,
-   "text": "On the beach, new limits on Chinese access to advanced chips take effect Friday, and Flex is set to join the S and P five hundred next week.",
+   "start": 176.69,
+   "end": 181.81,
+   "text": "And World Acceptance dropped nine percent as it leaves a small cap index.",
    "speaker": "surf"
   },
   {
-   "start": 187.28,
-   "end": 196.28,
-   "text": "Sets to watch today: the seven-year note auction at noon Central, chip stocks into Friday's export rules, and oil headlines.",
+   "start": 182.09,
+   "end": 188.0,
+   "text": "On the tide chart, it's a holiday week, so no major companies reported today.",
    "speaker": "surf"
   },
   {
-   "start": 196.56,
-   "end": 203.0,
-   "text": "Remember, it's a short, thin holiday week, and markets are closed Friday for New Year's Day.",
+   "start": 188.28,
+   "end": 195.83,
+   "text": "Over on the beach, Cuba cut diplomatic ties with the US, and some airlines canceled Cuba flights.",
    "speaker": "surf"
   },
   {
-   "start": 203.28,
-   "end": 207.78,
-   "text": "Got a stock, an E T F or a futures contract on your mind?",
+   "start": 196.11,
+   "end": 201.15,
+   "text": "A bill limiting A I chip sales to China is due to become law Friday.",
    "speaker": "surf"
   },
   {
-   "start": 208.06,
-   "end": 213.97,
-   "text": "Type it into the Check a Wave box on the page, and Surf Daddy will call it for you.",
+   "start": 201.43,
+   "end": 206.06,
+   "text": "And rare earth stocks got stoked on fears of Chinese export limits.",
    "speaker": "surf"
   },
   {
-   "start": 214.25,
-   "end": 216.86,
+   "start": 206.34,
+   "end": 208.05,
+   "text": "Tomorrow's forecast.",
+   "speaker": "surf"
+  },
+  {
+   "start": 208.33,
+   "end": 213.19,
+   "text": "At one P M Central, we get the minutes from the Fed's December meeting.",
+   "speaker": "surf"
+  },
+  {
+   "start": 213.47,
+   "end": 215.43,
+   "text": "That's the big swell to watch.",
+   "speaker": "surf"
+  },
+  {
+   "start": 215.71,
+   "end": 220.68,
+   "text": "There's also the weekly oil inventory report, and no major earnings.",
+   "speaker": "surf"
+  },
+  {
+   "start": 220.96,
+   "end": 227.26,
+   "text": "Thursday, bond markets close early, and Friday, everything's closed for New Year's Day.",
+   "speaker": "surf"
+  },
+  {
+   "start": 227.54,
+   "end": 231.89,
+   "text": "Soul surfers, don't let one choppy day knock you off the board.",
+   "speaker": "surf"
+  },
+  {
+   "start": 232.17,
+   "end": 236.43,
+   "text": "Got a stock, E T F, or futures contract on your mind?",
+   "speaker": "surf"
+  },
+  {
+   "start": 236.71,
+   "end": 242.37,
+   "text": "Look it up in the Check a Wave box on the page, and Surf Daddy will call it for you.",
+   "speaker": "surf"
+  },
+  {
+   "start": 242.65,
+   "end": 245.38,
+   "text": "Catch the Dawn Patrol tomorrow morning.",
+   "speaker": "surf"
+  },
+  {
+   "start": 245.66,
+   "end": 248.26,
    "text": "This is information, not advice.",
    "speaker": "surf"
   },
   {
-   "start": 217.14,
-   "end": 222.34,
+   "start": 248.54,
+   "end": 253.75,
    "text": "This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
    "speaker": "surf"
   }
