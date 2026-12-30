@@ -1,122 +1,114 @@
 {
  "date": "2026-12-30",
- "title": "Market Surf Report",
- "edition": "Dawn Patrol Edition",
+ "slot": "evening",
+ "title": "Sunset Session",
+ "edition": "Sunset Session",
  "is_sample": false,
- "updated": "Dec 30, 5:55 AM CT",
+ "updated": "Dec 30, 5:05 PM CT",
  "conditions": {
-  "rating": "Fair",
-  "headline": "Glassy but small: thin year-end swell waits on the Fed minutes",
-  "summary": "Futures are close to flat, with the Nasdaq a touch higher on a cybersecurity bounce. Treasury yields above 5 percent and this afternoon's Fed minutes keep a lid on the session."
+  "rating": "Poor",
+  "headline": "Fed Minutes Kick Up a Rip Current",
+  "summary": "Stocks fell for a third straight day after Fed minutes showed nearly all officials expect more rate hikes, with the Dow slipping back below 50,000. Cybersecurity stocks were the one bright spot after a report that code for Google AI models was stolen."
  },
  "tape": [
   {
-   "label": "S&P fut",
-   "value": "+0.04%",
-   "dir": "flat"
+   "label": "S&P 500",
+   "value": "-0.8%",
+   "dir": "down"
   },
   {
-   "label": "Nasdaq fut",
-   "value": "+0.3%",
-   "dir": "up"
+   "label": "Nasdaq",
+   "value": "-0.8%",
+   "dir": "down"
   },
   {
-   "label": "Dow fut",
-   "value": "0.0%",
-   "dir": "flat"
-  },
-  {
-   "label": "Russell fut",
-   "value": "+0.04%",
-   "dir": "flat"
-  },
-  {
-   "label": "10-yr",
-   "value": "5.07%",
-   "dir": "up"
-  },
-  {
-   "label": "Dollar",
-   "value": "+0.1%",
-   "dir": "up"
-  },
-  {
-   "label": "Crude",
+   "label": "Dow",
    "value": "-1.0%",
    "dir": "down"
   },
   {
-   "label": "Gold",
-   "value": "0.0%",
+   "label": "Russell 2000",
+   "value": "-1.5%",
+   "dir": "down"
+  },
+  {
+   "label": "10-yr",
+   "value": "5.07%",
    "dir": "flat"
   },
   {
+   "label": "Dollar",
+   "value": "+0.2%",
+   "dir": "up"
+  },
+  {
+   "label": "Crude",
+   "value": "-2.4%",
+   "dir": "down"
+  },
+  {
+   "label": "Gold",
+   "value": "-0.9%",
+   "dir": "down"
+  },
+  {
    "label": "Bitcoin",
-   "value": "+1.4%",
+   "value": "+0.6%",
    "dir": "up"
   },
   {
    "label": "VIX",
-   "value": "15.7",
+   "value": "16.8",
    "dir": "up"
   }
  ],
  "sections": [
   {
-   "id": "swell",
-   "surf": "The Swell",
-   "title": "Futures & Overnight",
+   "id": "close",
+   "surf": "The Final Set",
+   "title": "Closing Bell",
    "items": [
-    "S&P 500 futures are about flat, up roughly 0.04% in early trade.",
-    "Nasdaq-100 futures lead, up about 0.3%, after Tuesday's tech-led drop.",
-    "Dow futures are flat and Russell 2000 futures are up about 0.04%.",
-    "On Tuesday the S&P 500 fell 0.3%, the Nasdaq 0.6% and the Dow 0.1%.",
-    "The 10-year Treasury yield is near 5.07%, and the 2-year sits near its 2026 high around 4.86%.",
-    "The dollar index is up about 0.1%; WTI crude is down about 1% near $78; gold is flat near $3,560; bitcoin is up about 1.4% near $48,900; the VIX is near 15.7.",
-    "Asia mostly rose: Hang Seng up about 1% to 1.5%, Nikkei up about 0.5%, Shanghai up; Korea's Kospi fell over 1%.",
-    "Europe is higher and on track for its best month since April.",
-    "Year-end volume is thin, so early quotes can swing."
+    "The S&P 500 fell 0.8% to 7,331.44, its third straight loss and lowest close since December 22.",
+    "The Nasdaq Composite lost 0.8% to 24,729.82, the Dow dropped 1.0% to 49,962.51, back below 50,000, and the Russell 2000 slid 1.5% to 2,645.17.",
+    "Fed minutes backing more rate hikes kept buyers on the sidelines in thin holiday trading; Nvidia fell 2.5% and chip stocks weighed on the market.",
+    "All 11 S&P sectors fell: materials was weakest (down 1.5%), followed by communication services and utilities, while health care and consumer discretionary held up best (down 0.6%).",
+    "Breadth was poor: 67 S&P 500 stocks rose and 431 fell; the equal-weight S&P 500 lost 0.9%."
    ]
   },
   {
    "id": "wind",
    "surf": "Wind & Weather",
-   "title": "Macro & Economic Calendar",
+   "title": "Macro & Fed",
    "items": [
-    "6:00 AM CT: MBA mortgage applications (prior week -6.0%).",
-    "8:45 AM CT: Chicago PMI for December, forecast about 56, down from 57.4.",
-    "9:30 AM CT: EIA weekly crude inventories, forecast a draw of about 2.1 million barrels.",
-    "1:00 PM CT: Minutes of the Fed's December 8-9 meeting, which raised rates a quarter point to 4% to 4.25%.",
-    "Futures markets price about an 85% chance of another quarter-point hike in January.",
-    "Main story: high inflation and 5% long yields have traders hunting for 2027 rate clues in the minutes.",
-    "Geopolitics: markets are still digesting U.S. strikes on Cuban military sites earlier this week.",
-    "Thursday brings jobless claims at 7:30 AM CT (consensus 190,000); markets are closed Friday for New Year's Day."
-   ]
-  },
-  {
-   "id": "tide",
-   "surf": "Tide Chart",
-   "title": "Earnings",
-   "items": [
-    "It is a quiet year-end week with no major company earnings scheduled.",
-    "Anavex Life Sciences reported a quarterly loss of 20 cents a share, wider than the 11-cent estimate, and the stock is down about 17% pre-market.",
-    "No notable reports are scheduled after today's close.",
-    "Next up: Tesla, Rivian and other carmakers are expected to post fourth-quarter delivery numbers in early January."
+    "Minutes of the December Fed meeting, when the Fed raised rates a quarter point to a 4% to 4.25% range, showed almost all officials expect more hikes, with no timing given.",
+    "CME FedWatch puts the odds of another hike at the January 26–27 meeting at about 85%.",
+    "The 10-year Treasury yield was little changed near 5.07%, ending a nine-day climb by less than a basis point.",
+    "The Chicago Business Barometer fell 3.5 points to 53.9 in December, still in growth territory.",
+    "US crude inventories rose 5.0 million barrels to 428.3 million, pushing WTI down about 2.4% to near $77; gold slipped 0.9% to about $3,532 and the dollar index rose 0.2%."
    ]
   },
   {
    "id": "lineup",
    "surf": "The Lineup",
-   "title": "Stocks in the News",
+   "title": "Biggest Movers",
    "items": [
-    "FTNT (Fortinet): +3.8% — cybersecurity names rally after a wave of global cyberattacks.",
-    "CRWD (CrowdStrike): +3.7% — extends gains tied to reports that Chinese banks plan to boost security spending.",
-    "PANW (Palo Alto Networks): +3.7% — rides the same cybersecurity bid.",
-    "GOOGL (Alphabet): -0.5% — disclosed that a hacker stole code from two Gemini AI models.",
-    "AVGO (Broadcom): +1.1% — chip stocks bounce after Tuesday's slide.",
-    "AMD (Advanced Micro Devices): +0.7% — part of the chip rebound; Intel is up 0.6% and Nvidia 0.2%.",
-    "AVXL (Anavex Life Sciences): -17% — quarterly loss wider than expected.",
-    "OMSW (Ohmyhome): +69% — small-cap jump ahead of a 1-for-40 share consolidation."
+    "OKTA (Okta): +4.8% — top S&P 500 gainer as cybersecurity stocks rallied on a report that code for two Google AI models was stolen.",
+    "RBRK (Rubrik): +10.2% — hit a record high in the cybersecurity rally.",
+    "CRWD (CrowdStrike): +3.4% — rose with cybersecurity peers; Fortinet added 3.3% and Palo Alto Networks 3.0%.",
+    "ABT (Abbott): +4.2% — Medicare raised its payment for the Cologuard Plus test.",
+    "FRMI (Fermi): down about 18% late in the session — gave up an early gain over the conditions of a data center sublease.",
+    "SKYD (Skydance): -6.3% — worst performer in the S&P 500.",
+    "LEN (Lennar): -4.2% — lowest close since July 2020.",
+    "SpaceX: -2.3% — after a New York Times report that its engineers used Anthropic models to help train Grok; Elon Musk disputed parts of the report."
+   ]
+  },
+  {
+   "id": "tide",
+   "surf": "Tide Chart",
+   "title": "Earnings Today & Tonight",
+   "items": [
+    "No major companies reported before the open or after the close, typical for the last week of the year.",
+    "No large company had confirmed a report for the rest of this holiday week."
    ]
   },
   {
@@ -124,68 +116,57 @@
    "surf": "Beach Talk",
    "title": "Business News",
    "items": [
-    "Alphabet says a hacker stole code from two Gemini models, reportedly the first such theft disclosed by a major Silicon Valley firm.",
-    "A bipartisan AI chip export bill became law, adding pressure and scrutiny on chipmakers' China sales.",
-    "Delta and American canceled U.S.-Cuba flights after the U.S. strikes, and cruise lines stayed weak.",
-    "The Pentagon removed a Chinese memory maker from its military-links list, weighing on Micron, SK Hynix and Sandisk.",
-    "Reports say China bought up to 700,000 metric tons of U.S. soybeans, putting ADM and Bunge in focus."
+    "A report that a hacker stole code for two Google Gemini AI models sent cybersecurity stocks such as Qualys, Fortinet and Rubrik to record or 52-week highs.",
+    "Samsung SDI agreed to buy Stellantis's 49% stake in their StarPlus Energy battery joint venture; terms were not disclosed.",
+    "SK Hynix plans to spend about $7 billion on ASML lithography machines.",
+    "At least a dozen regional banks, including Hancock Whitney and Commerce Bancshares, hit 52-week lows.",
+    "Riot Platforms extended its $573 million interim financing facility to February 2027."
    ]
   },
   {
-   "id": "watch",
-   "surf": "Sets to Watch",
-   "title": "What to Watch Today",
+   "id": "tomorrow",
+   "surf": "Tomorrow's Forecast",
+   "title": "On Deck",
    "items": [
-    "8:45 AM CT Chicago PMI and 9:30 AM CT oil inventories set the morning tone.",
-    "1:00 PM CT Fed minutes: any hint of more 2027 hikes could push yields further above 5%.",
-    "Santa Claus rally check: the S&P 500 needs to hold above about 7,378 through January 5."
+    "Thursday, December 31: weekly jobless claims at 7:30 AM CT; markets trade normal hours on New Year's Eve.",
+    "No major earnings or Fed speakers are on the schedule.",
+    "Markets close Friday, January 1, for New Year's Day and reopen Monday, January 4.",
+    "On January 4, IonQ joins the S&P MidCap 400."
    ]
   }
  ],
- "script": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Wednesday, December thirtieth, twenty twenty-six, and this is your Market Surf Report. Riding shotgun on the last Dawn Patrol of the week is my co-anchor, Gus the wonder dog, sporting his New Year's bandana. Give the lineup a holler, Gus! Let's check the swell. It's glassy but small out there. S and P five hundred futures are about flat. Nasdaq futures are up about three tenths of a percent, after tech wiped out on Tuesday. Dow futures are flat, and Russell two thousand futures are barely higher. The ten year Treasury yield sits near five point zero seven percent. That's a gnarly level, and it keeps a lid on stocks. Crude oil is down about one percent, near seventy eight dollars. Gold is flat. Bitcoin is up about one and a half percent. The fear gauge, the VIX, is near fifteen point seven. In Asia, Hong Kong and Tokyo rose, while Korea slipped. Europe is higher and heading for its best month since April. Year end volume is thin, so early quotes can jump around. Now the wind and weather. The Chicago purchasing managers index lands at eight forty five A M Central, expected near fifty six. Oil inventories come at nine thirty A M Central. The big wave is the Fed minutes at one P M Central. The Fed raised rates a quarter point this month, and futures price about an eighty five percent chance of another hike in January. On the tide chart, it's a quiet earnings week. Anavex Life Sciences posted a wider loss than expected, and the stock is down about seventeen percent. In the lineup, cybersecurity is catching a clean wave. Fortinet, CrowdStrike and Palo Alto Networks are each up close to four percent, after a wave of global cyberattacks. That's a set worth surfing, Gus! Here's a treat, buddy! Alphabet is down about half a percent, after it said a hacker stole code from two Gemini A I models. Broadcom and A M D are bouncing about one percent. On the beach talk, a new A I chip export law has chipmakers under scrutiny. Airlines canceled Cuba flights after the U S strikes. And China reportedly bought a big batch of U S soybeans. Sets to watch today. The Chicago number and oil data this morning. Then the Fed minutes this afternoon. Any talk of more hikes could push yields higher and make a hodad out of the Santa Claus rally. Soul surfers, stay stoked and keep your stance loose. Want me to call a wave for you? Look up any stock, E T F or futures contract in the Check a Wave box on the page, and Surf Daddy will call it for you. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
+ "script": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Wednesday, December thirtieth, twenty twenty-six, and this is your Sunset Session, the full wrap of today's market. The sun is sliding down into the water, the tiki torches are lit, and we're riding in on the last set of the day. Gus the wonder dog spent the afternoon chasing sandpipers and he's ready to work. Give the crew a howdy, Gus! Alright, the final set. It was a choppy one, folks. The S and P five hundred fell eight tenths of a percent to seven thousand three hundred thirty one. That's three losing days in a row. The Nasdaq also lost eight tenths of a percent, to twenty four thousand seven hundred thirty. The Dow dropped one percent and slipped back under fifty thousand, closing near forty nine thousand nine hundred sixty three. Small caps took the gnarly wipeout, with the Russell two thousand down one and a half percent. Every one of the eleven sectors fell, and losers beat winners by more than six to one in the S and P. Materials had the roughest ride. Now the wind and weather. The rip current came from the Fed. Minutes from the December meeting showed almost all officials think more rate hikes are likely, though they didn't say when. Traders now see about an eighty five percent chance of another hike in late January. The ten year Treasury yield hung near five point oh seven percent, basically flat. The Chicago business barometer dipped to fifty three point nine, still in growth mode. Crude oil fell about two and a half percent to near seventy seven dollars after a big build in supplies. Gold slipped almost one percent, the dollar firmed a bit, and the volatility index climbed toward seventeen. Let's check the lineup. Cybersecurity stocks were the one crew stoked to paddle out today, after a report that a hacker stole code for two Google A I models. Okta caught the best wave in the whole S and P five hundred, up nearly five percent. Gus, that's worth a biscuit! Here you go, buddy! Rubrik hung ten to a record, up about ten percent. CrowdStrike, Fortinet and Palo Alto Networks each gained around three percent. Abbott rose four percent after Medicare boosted its payment for a cancer screening test. On the wipeout side, Nvidia fell two and a half percent. Fermi, the data center grom, gave up an early pop and sank about eighteen percent. Skydance dropped six percent, and Lennar fell four percent to its lowest close since twenty twenty. SpaceX slipped about two percent on a newspaper report about how its A I model was trained. The tide chart was empty today, with no big earnings in this holiday week. Beach talk: Battery maker Samsung S D I is buying Stellantis's stake in their StarPlus Energy joint venture. Chipmaker S K Hynix plans to spend about seven billion dollars on new machines from A S M L. And a bunch of regional banks touched fifty two week lows. Tomorrow's forecast: it's New Year's Eve, with a full trading day. Jobless claims land at seven thirty A M Central. Then the beach closes Friday for New Year's Day, and we paddle back out Monday. Don't be a kook chasing every ripple in thin holiday water. Soul surfers know one choppy week doesn't make a season. Want my call on any stock, E T F or futures contract? Type it into the Check a Wave box on the page and I'll call it for you. Catch the Dawn Patrol tomorrow morning. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
  "sources": [
   {
-   "title": "Reuters via Yahoo Finance: Wall St futures subdued as AI jitters persist",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html"
+   "title": "Yahoo Finance / AP: How major US stock indexes fared 12/30/2026",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html"
   },
   {
-   "title": "TipRanks: U.S. markets await Fed minutes",
-   "url": "https://www.tipranks.com/news/u-s-markets-await-fed-minutes-and-2027-rate-clues-as-2026-winds-down"
+   "title": "TheStreet Pro: Stock Market Today, Dec 30, 2026",
+   "url": "https://pro.thestreet.com/stock-market-today/2026-12-30"
   },
   {
-   "title": "SquawkNews: Dec 30 market brief",
-   "url": "https://squawknews.com/brief/livecast/2026-12-30"
+   "title": "Stocktitan: Stock Market Today Live, Dec 30, 2026",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026"
   },
   {
-   "title": "IC Markets: U.S. futures steady ahead of Fed minutes",
-   "url": "https://www.ic.com/blog/u-s-futures-steady-ahead-of-fed-minutes-30th-december-2026-ic/"
+   "title": "Motley Fool: Markets Slide, but Cybersecurity Stocks Gain",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/30/stock-market-today-dec-30-markets-slide-but-cybersecurity-stocks-gain/"
   },
   {
-   "title": "XTB: Economic calendar Dec 30",
-   "url": "https://www.xtb.com/en/market-analysis/economic-calendar-december-fomc-meeting-minutes-in-the-spotlight-30-12-2026"
+   "title": "Swingfolio: US Close 30 Dec 2026",
+   "url": "https://swingfolio.com/daily/us/2026-12-30/afternoon"
   },
   {
-   "title": "Zero Hedge: Key events this holiday-shortened week",
-   "url": "https://www.zerohedge.com/markets/key-events-holiday-shortened-week-fed-minutes-china-pmis-and-183-billion-treasury-supply"
+   "title": "Everhint: Global Business News, Dec 30, 2026",
+   "url": "https://www.everhint.com/global-business-news-december-30-2026-evening-update-last-24-hours-pacific-time/"
   },
   {
-   "title": "Premarket Daily: Week ahead",
-   "url": "https://premarketdaily.com/2026/12/27/week-ahead-fed-minutes-test-sp-500-at-7430-as-chip-bill-awaits-trump/"
-  },
-  {
-   "title": "Benzinga: Stocks moving premarket",
-   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64497901/why-jowell-global-shares-are-trading-higher-by-over-6-here-are-20-stocks-moving-premarket"
-  },
-  {
-   "title": "Schwab: Market update",
-   "url": "https://www.schwab.com/learn/story/stock-market-update-open"
-  },
-  {
-   "title": "FX Leaders: Dow futures tread a tightrope",
-   "url": "https://www.fxleaders.com/news/2026/12/30/dow-futures-tread-a-tightrope-as-2026-closes-beneath-geopolitical-and-rate-fog/"
+   "title": "Gotrade: Weekly Economic Outlook, Dec 28, 2026",
+   "url": "https://heygotrade.com/en/news/weekly-economic-outlook-2026-12-28"
   }
  ],
- "script_source": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Wednesday, December thirtieth, twenty twenty-six, and this is your Market Surf Report. Riding shotgun on the last Dawn Patrol of the week is my co-anchor, Gus the wonder dog, sporting his New Year's bandana. Give the lineup a holler, Gus! [BARK] Let's check the swell. It's glassy but small out there. S and P five hundred futures are about flat. Nasdaq futures are up about three tenths of a percent, after tech wiped out on Tuesday. Dow futures are flat, and Russell two thousand futures are barely higher. The ten year Treasury yield sits near five point zero seven percent. That's a gnarly level, and it keeps a lid on stocks. Crude oil is down about one percent, near seventy eight dollars. Gold is flat. Bitcoin is up about one and a half percent. The fear gauge, the VIX, is near fifteen point seven. In Asia, Hong Kong and Tokyo rose, while Korea slipped. Europe is higher and heading for its best month since April. Year end volume is thin, so early quotes can jump around. Now the wind and weather. The Chicago purchasing managers index lands at eight forty five A M Central, expected near fifty six. Oil inventories come at nine thirty A M Central. The big wave is the Fed minutes at one P M Central. The Fed raised rates a quarter point this month, and futures price about an eighty five percent chance of another hike in January. On the tide chart, it's a quiet earnings week. Anavex Life Sciences posted a wider loss than expected, and the stock is down about seventeen percent. In the lineup, cybersecurity is catching a clean wave. Fortinet, CrowdStrike and Palo Alto Networks are each up close to four percent, after a wave of global cyberattacks. That's a set worth surfing, Gus! Here's a treat, buddy! [SNACK] Alphabet is down about half a percent, after it said a hacker stole code from two Gemini A I models. Broadcom and A M D are bouncing about one percent. On the beach talk, a new A I chip export law has chipmakers under scrutiny. Airlines canceled Cuba flights after the U S strikes. And China reportedly bought a big batch of U S soybeans. Sets to watch today. The Chicago number and oil data this morning. Then the Fed minutes this afternoon. Any talk of more hikes could push yields higher and make a hodad out of the Santa Claus rally. Soul surfers, stay stoked and keep your stance loose. Want me to call a wave for you? Look up any stock, E T F or futures contract in the Check a Wave box on the page, and Surf Daddy will call it for you. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
+ "script_source": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Wednesday, December thirtieth, twenty twenty-six, and this is your Sunset Session, the full wrap of today's market. The sun is sliding down into the water, the tiki torches are lit, and we're riding in on the last set of the day. Gus the wonder dog spent the afternoon chasing sandpipers and he's ready to work. Give the crew a howdy, Gus! [BARK] Alright, the final set. It was a choppy one, folks. The S and P five hundred fell eight tenths of a percent to seven thousand three hundred thirty one. That's three losing days in a row. The Nasdaq also lost eight tenths of a percent, to twenty four thousand seven hundred thirty. The Dow dropped one percent and slipped back under fifty thousand, closing near forty nine thousand nine hundred sixty three. Small caps took the gnarly wipeout, with the Russell two thousand down one and a half percent. Every one of the eleven sectors fell, and losers beat winners by more than six to one in the S and P. Materials had the roughest ride. Now the wind and weather. The rip current came from the Fed. Minutes from the December meeting showed almost all officials think more rate hikes are likely, though they didn't say when. Traders now see about an eighty five percent chance of another hike in late January. The ten year Treasury yield hung near five point oh seven percent, basically flat. The Chicago business barometer dipped to fifty three point nine, still in growth mode. Crude oil fell about two and a half percent to near seventy seven dollars after a big build in supplies. Gold slipped almost one percent, the dollar firmed a bit, and the volatility index climbed toward seventeen. Let's check the lineup. Cybersecurity stocks were the one crew stoked to paddle out today, after a report that a hacker stole code for two Google A I models. Okta caught the best wave in the whole S and P five hundred, up nearly five percent. Gus, that's worth a biscuit! Here you go, buddy! [SNACK] Rubrik hung ten to a record, up about ten percent. CrowdStrike, Fortinet and Palo Alto Networks each gained around three percent. Abbott rose four percent after Medicare boosted its payment for a cancer screening test. On the wipeout side, Nvidia fell two and a half percent. Fermi, the data center grom, gave up an early pop and sank about eighteen percent. Skydance dropped six percent, and Lennar fell four percent to its lowest close since twenty twenty. SpaceX slipped about two percent on a newspaper report about how its A I model was trained. The tide chart was empty today, with no big earnings in this holiday week. Beach talk: Battery maker Samsung S D I is buying Stellantis's stake in their StarPlus Energy joint venture. Chipmaker S K Hynix plans to spend about seven billion dollars on new machines from A S M L. And a bunch of regional banks touched fifty two week lows. Tomorrow's forecast: it's New Year's Eve, with a full trading day. Jobless claims land at seven thirty A M Central. Then the beach closes Friday for New Year's Day, and we paddle back out Monday. Don't be a kook chasing every ripple in thin holiday water. Soul surfers know one choppy week doesn't make a season. Want my call on any stock, E T F or futures contract? Type it into the Check a Wave box on the page and I'll call it for you. Catch the Dawn Patrol tomorrow morning. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
  "audio": "report.mp3",
  "captions": [
   {
@@ -202,265 +183,295 @@
   },
   {
    "start": 11.57,
-   "end": 17.65,
-   "text": "It's Wednesday, December thirtieth, twenty twenty-six, and this is your Market Surf Report.",
+   "end": 19.78,
+   "text": "It's Wednesday, December thirtieth, twenty twenty-six, and this is your Sunset Session, the full wrap of today's market.",
    "speaker": "surf"
   },
   {
-   "start": 17.93,
-   "end": 26.72,
-   "text": "Riding shotgun on the last Dawn Patrol of the week is my co-anchor, Gus the wonder dog, sporting his New Year's bandana.",
+   "start": 20.06,
+   "end": 27.85,
+   "text": "The sun is sliding down into the water, the tiki torches are lit, and we're riding in on the last set of the day.",
    "speaker": "surf"
   },
   {
-   "start": 27.0,
-   "end": 29.07,
-   "text": "Give the lineup a holler, Gus!",
+   "start": 28.13,
+   "end": 33.7,
+   "text": "Gus the wonder dog spent the afternoon chasing sandpipers and he's ready to work.",
    "speaker": "surf"
   },
   {
-   "start": 29.35,
-   "end": 29.9,
+   "start": 33.98,
+   "end": 35.83,
+   "text": "Give the crew a howdy, Gus!",
+   "speaker": "surf"
+  },
+  {
+   "start": 36.11,
+   "end": 36.66,
    "text": "Woof! Woof!",
    "speaker": "gus"
   },
   {
-   "start": 30.18,
-   "end": 31.76,
-   "text": "Let's check the swell.",
+   "start": 36.94,
+   "end": 38.8,
+   "text": "Alright, the final set.",
    "speaker": "surf"
   },
   {
-   "start": 32.04,
-   "end": 34.34,
-   "text": "It's glassy but small out there.",
+   "start": 39.08,
+   "end": 41.06,
+   "text": "It was a choppy one, folks.",
    "speaker": "surf"
   },
   {
-   "start": 34.62,
-   "end": 38.33,
-   "text": "S and P five hundred futures are about flat.",
+   "start": 41.34,
+   "end": 48.42,
+   "text": "The S and P five hundred fell eight tenths of a percent to seven thousand three hundred thirty one.",
    "speaker": "surf"
   },
   {
-   "start": 38.61,
-   "end": 44.88,
-   "text": "Nasdaq futures are up about three tenths of a percent, after tech wiped out on Tuesday.",
+   "start": 48.7,
+   "end": 50.94,
+   "text": "That's three losing days in a row.",
    "speaker": "surf"
   },
   {
-   "start": 45.16,
-   "end": 50.35,
-   "text": "Dow futures are flat, and Russell two thousand futures are barely higher.",
+   "start": 51.22,
+   "end": 57.56,
+   "text": "The Nasdaq also lost eight tenths of a percent, to twenty four thousand seven hundred thirty.",
    "speaker": "surf"
   },
   {
-   "start": 50.63,
-   "end": 55.56,
-   "text": "The ten year Treasury yield sits near five point zero seven percent.",
+   "start": 57.84,
+   "end": 66.37,
+   "text": "The Dow dropped one percent and slipped back under fifty thousand, closing near forty nine thousand nine hundred sixty three.",
    "speaker": "surf"
   },
   {
-   "start": 55.84,
-   "end": 59.27,
-   "text": "That's a gnarly level, and it keeps a lid on stocks.",
+   "start": 66.65,
+   "end": 72.69,
+   "text": "Small caps took the gnarly wipeout, with the Russell two thousand down one and a half percent.",
    "speaker": "surf"
   },
   {
-   "start": 59.55,
-   "end": 63.82,
-   "text": "Crude oil is down about one percent, near seventy eight dollars.",
+   "start": 72.97,
+   "end": 80.05,
+   "text": "Every one of the eleven sectors fell, and losers beat winners by more than six to one in the S and P.",
    "speaker": "surf"
   },
   {
-   "start": 64.1,
-   "end": 65.42,
-   "text": "Gold is flat.",
+   "start": 80.33,
+   "end": 82.55,
+   "text": "Materials had the roughest ride.",
    "speaker": "surf"
   },
   {
-   "start": 65.7,
-   "end": 68.79,
-   "text": "Bitcoin is up about one and a half percent.",
-   "speaker": "surf"
-  },
-  {
-   "start": 69.07,
-   "end": 72.85,
-   "text": "The fear gauge, the VIX, is near fifteen point seven.",
-   "speaker": "surf"
-  },
-  {
-   "start": 73.13,
-   "end": 77.33,
-   "text": "In Asia, Hong Kong and Tokyo rose, while Korea slipped.",
-   "speaker": "surf"
-  },
-  {
-   "start": 77.61,
-   "end": 81.39,
-   "text": "Europe is higher and heading for its best month since April.",
-   "speaker": "surf"
-  },
-  {
-   "start": 81.67,
-   "end": 86.02,
-   "text": "Year end volume is thin, so early quotes can jump around.",
-   "speaker": "surf"
-  },
-  {
-   "start": 86.3,
-   "end": 88.07,
+   "start": 82.83,
+   "end": 84.6,
    "text": "Now the wind and weather.",
    "speaker": "surf"
   },
   {
-   "start": 88.35,
-   "end": 96.09,
-   "text": "The Chicago purchasing managers index lands at eight forty five A M Central, expected near fifty six.",
+   "start": 84.88,
+   "end": 86.93,
+   "text": "The rip current came from the Fed.",
    "speaker": "surf"
   },
   {
-   "start": 96.37,
-   "end": 99.85,
-   "text": "Oil inventories come at nine thirty A M Central.",
+   "start": 87.21,
+   "end": 94.76,
+   "text": "Minutes from the December meeting showed almost all officials think more rate hikes are likely, though they didn't say when.",
    "speaker": "surf"
   },
   {
-   "start": 100.13,
-   "end": 103.78,
-   "text": "The big wave is the Fed minutes at one P M Central.",
+   "start": 95.04,
+   "end": 101.0,
+   "text": "Traders now see about an eighty five percent chance of another hike in late January.",
    "speaker": "surf"
   },
   {
-   "start": 104.06,
-   "end": 112.89,
-   "text": "The Fed raised rates a quarter point this month, and futures price about an eighty five percent chance of another hike in January.",
+   "start": 101.28,
+   "end": 106.84,
+   "text": "The ten year Treasury yield hung near five point oh seven percent, basically flat.",
    "speaker": "surf"
   },
   {
-   "start": 113.17,
-   "end": 116.48,
-   "text": "On the tide chart, it's a quiet earnings week.",
+   "start": 107.12,
+   "end": 112.63,
+   "text": "The Chicago business barometer dipped to fifty three point nine, still in growth mode.",
    "speaker": "surf"
   },
   {
-   "start": 116.76,
-   "end": 124.46,
-   "text": "Anavex Life Sciences posted a wider loss than expected, and the stock is down about seventeen percent.",
+   "start": 112.91,
+   "end": 119.95,
+   "text": "Crude oil fell about two and a half percent to near seventy seven dollars after a big build in supplies.",
    "speaker": "surf"
   },
   {
-   "start": 124.74,
-   "end": 128.56,
-   "text": "In the lineup, cybersecurity is catching a clean wave.",
+   "start": 120.23,
+   "end": 127.99,
+   "text": "Gold slipped almost one percent, the dollar firmed a bit, and the volatility index climbed toward seventeen.",
    "speaker": "surf"
   },
   {
-   "start": 128.84,
-   "end": 137.69,
-   "text": "Fortinet, CrowdStrike and Palo Alto Networks are each up close to four percent, after a wave of global cyberattacks.",
+   "start": 128.27,
+   "end": 129.89,
+   "text": "Let's check the lineup.",
    "speaker": "surf"
   },
   {
-   "start": 137.97,
-   "end": 140.15,
-   "text": "That's a set worth surfing, Gus!",
+   "start": 130.17,
+   "end": 139.77,
+   "text": "Cybersecurity stocks were the one crew stoked to paddle out today, after a report that a hacker stole code for two Google A I models.",
    "speaker": "surf"
   },
   {
-   "start": 140.43,
-   "end": 141.96,
-   "text": "Here's a treat, buddy!",
+   "start": 140.05,
+   "end": 145.98,
+   "text": "Okta caught the best wave in the whole S and P five hundred, up nearly five percent.",
    "speaker": "surf"
   },
   {
-   "start": 142.24,
-   "end": 144.21,
+   "start": 146.26,
+   "end": 148.01,
+   "text": "Gus, that's worth a biscuit!",
+   "speaker": "surf"
+  },
+  {
+   "start": 148.29,
+   "end": 149.74,
+   "text": "Here you go, buddy!",
+   "speaker": "surf"
+  },
+  {
+   "start": 150.02,
+   "end": 151.99,
    "text": "Woof! Crunch, crunch, crunch.",
    "speaker": "snack"
   },
   {
-   "start": 144.49,
-   "end": 151.92,
-   "text": "Alphabet is down about half a percent, after it said a hacker stole code from two Gemini A I models.",
+   "start": 152.27,
+   "end": 156.05,
+   "text": "Rubrik hung ten to a record, up about ten percent.",
    "speaker": "surf"
   },
   {
-   "start": 152.2,
-   "end": 156.02,
-   "text": "Broadcom and A M D are bouncing about one percent.",
+   "start": 156.33,
+   "end": 161.98,
+   "text": "CrowdStrike, Fortinet and Palo Alto Networks each gained around three percent.",
    "speaker": "surf"
   },
   {
-   "start": 156.3,
-   "end": 161.63,
-   "text": "On the beach talk, a new A I chip export law has chipmakers under scrutiny.",
+   "start": 162.26,
+   "end": 168.41,
+   "text": "Abbott rose four percent after Medicare boosted its payment for a cancer screening test.",
    "speaker": "surf"
   },
   {
-   "start": 161.91,
-   "end": 165.58,
-   "text": "Airlines canceled Cuba flights after the U S strikes.",
+   "start": 168.69,
+   "end": 172.68,
+   "text": "On the wipeout side, Nvidia fell two and a half percent.",
    "speaker": "surf"
   },
   {
-   "start": 165.86,
-   "end": 170.04,
-   "text": "And China reportedly bought a big batch of U S soybeans.",
+   "start": 172.96,
+   "end": 178.76,
+   "text": "Fermi, the data center grom, gave up an early pop and sank about eighteen percent.",
    "speaker": "surf"
   },
   {
-   "start": 170.32,
-   "end": 171.98,
-   "text": "Sets to watch today.",
+   "start": 179.04,
+   "end": 185.67,
+   "text": "Skydance dropped six percent, and Lennar fell four percent to its lowest close since twenty twenty.",
    "speaker": "surf"
   },
   {
-   "start": 172.26,
-   "end": 175.63,
-   "text": "The Chicago number and oil data this morning.",
+   "start": 185.95,
+   "end": 192.61,
+   "text": "SpaceX slipped about two percent on a newspaper report about how its A I model was trained.",
    "speaker": "surf"
   },
   {
-   "start": 175.91,
-   "end": 178.13,
-   "text": "Then the Fed minutes this afternoon.",
+   "start": 192.89,
+   "end": 198.12,
+   "text": "The tide chart was empty today, with no big earnings in this holiday week.",
    "speaker": "surf"
   },
   {
-   "start": 178.41,
-   "end": 184.71,
-   "text": "Any talk of more hikes could push yields higher and make a hodad out of the Santa Claus rally.",
+   "start": 198.4,
+   "end": 206.89,
+   "text": "Beach talk: Battery maker Samsung S D I is buying Stellantis's stake in their StarPlus Energy joint venture.",
    "speaker": "surf"
   },
   {
-   "start": 184.99,
-   "end": 188.68,
-   "text": "Soul surfers, stay stoked and keep your stance loose.",
+   "start": 207.17,
+   "end": 214.23,
+   "text": "Chipmaker S K Hynix plans to spend about seven billion dollars on new machines from A S M L.",
    "speaker": "surf"
   },
   {
-   "start": 188.96,
-   "end": 190.96,
-   "text": "Want me to call a wave for you?",
+   "start": 214.51,
+   "end": 218.16,
+   "text": "And a bunch of regional banks touched fifty two week lows.",
    "speaker": "surf"
   },
   {
-   "start": 191.24,
-   "end": 200.76,
-   "text": "Look up any stock, E T F or futures contract in the Check a Wave box on the page, and Surf Daddy will call it for you.",
+   "start": 218.44,
+   "end": 222.9,
+   "text": "Tomorrow's forecast: it's New Year's Eve, with a full trading day.",
    "speaker": "surf"
   },
   {
-   "start": 201.04,
-   "end": 203.64,
+   "start": 223.18,
+   "end": 226.46,
+   "text": "Jobless claims land at seven thirty A M Central.",
+   "speaker": "surf"
+  },
+  {
+   "start": 226.74,
+   "end": 231.84,
+   "text": "Then the beach closes Friday for New Year's Day, and we paddle back out Monday.",
+   "speaker": "surf"
+  },
+  {
+   "start": 232.12,
+   "end": 236.28,
+   "text": "Don't be a kook chasing every ripple in thin holiday water.",
+   "speaker": "surf"
+  },
+  {
+   "start": 236.56,
+   "end": 240.51,
+   "text": "Soul surfers know one choppy week doesn't make a season.",
+   "speaker": "surf"
+  },
+  {
+   "start": 240.79,
+   "end": 245.22,
+   "text": "Want my call on any stock, E T F or futures contract?",
+   "speaker": "surf"
+  },
+  {
+   "start": 245.5,
+   "end": 250.45,
+   "text": "Type it into the Check a Wave box on the page and I'll call it for you.",
+   "speaker": "surf"
+  },
+  {
+   "start": 250.73,
+   "end": 253.46,
+   "text": "Catch the Dawn Patrol tomorrow morning.",
+   "speaker": "surf"
+  },
+  {
+   "start": 253.74,
+   "end": 256.35,
    "text": "This is information, not advice.",
    "speaker": "surf"
   },
   {
-   "start": 203.92,
-   "end": 209.13,
+   "start": 256.63,
+   "end": 261.83,
    "text": "This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
    "speaker": "surf"
   }
