@@ -1,117 +1,115 @@
 {
  "date": "2026-12-31",
- "title": "Market Surf Report",
- "edition": "Dawn Patrol Edition",
+ "slot": "evening",
+ "title": "Sunset Session",
+ "edition": "Sunset Session",
  "is_sample": false,
- "updated": "Dec 31, 5:55 AM CT",
+ "updated": "Dec 31, 4:55 PM CT",
  "conditions": {
   "rating": "Poor",
-  "headline": "Choppy last set of 2026 as an oil squall blows in",
-  "summary": "Stock futures are down about half a percent heading into the final session of the year, after three straight losing days. Crude oil is up more than five percent on new Gulf tensions, and Fed minutes pointed to more rate hikes in 2027."
+  "headline": "Last Wave of 2026 Wipes Out as an Oil Swell Rolls In",
+  "summary": "Stocks slid about one percent on the final day of 2026 as oil jumped on Iran strike worries and the 10-year yield climbed above 5.2%. The S&P 500 still finished the year up about 6%."
  },
  "tape": [
   {
-   "label": "S&P fut",
-   "value": "-0.4%",
+   "label": "S&P 500",
+   "value": "-0.9%",
    "dir": "down"
   },
   {
-   "label": "Nasdaq fut",
-   "value": "-0.5%",
+   "label": "Nasdaq",
+   "value": "-1.0%",
    "dir": "down"
   },
   {
-   "label": "Dow fut",
-   "value": "-0.5%",
+   "label": "Dow",
+   "value": "-0.9%",
    "dir": "down"
   },
   {
-   "label": "Russell fut",
-   "value": "-0.5%",
+   "label": "Russell 2000",
+   "value": "-0.9%",
    "dir": "down"
   },
   {
    "label": "10-yr",
-   "value": "5.14%",
-   "dir": "flat"
+   "value": "5.21%",
+   "dir": "up"
   },
   {
    "label": "Dollar",
-   "value": "106.97",
-   "dir": "flat"
+   "value": "+0.3%",
+   "dir": "up"
   },
   {
    "label": "Crude",
-   "value": "$80.58 +5.5%",
+   "value": "+5.9%",
    "dir": "up"
   },
   {
    "label": "Gold",
-   "value": "$3,565 +1.3%",
+   "value": "+1.4%",
    "dir": "up"
   },
   {
    "label": "Bitcoin",
-   "value": "~$50,850",
-   "dir": "flat"
+   "value": "~$49K",
+   "dir": "up"
   },
   {
    "label": "VIX",
-   "value": "17.59 +4.6%",
+   "value": "~18",
    "dir": "up"
   }
  ],
  "sections": [
   {
-   "id": "swell",
-   "surf": "The Swell",
-   "title": "Futures & Overnight",
+   "id": "close",
+   "surf": "The Final Set",
+   "title": "Closing Bell",
    "items": [
-    "As of about 5:35 AM ET, S&P 500 futures were down 0.42%, Nasdaq-100 futures down 0.48% and Dow futures down 0.49%; Russell 2000 futures were off about 0.5% earlier in the morning.",
-    "Wall Street fell for a third straight day on Wednesday: the S&P 500 and Nasdaq each lost 0.8% and the Dow dropped almost 1%.",
-    "Heading into the last session of 2026, the S&P 500 is up about 7.1% for the year, the Nasdaq about 6.4% and the Dow nearly 4%.",
-    "WTI crude jumped about 5.5% to roughly $80.58 and Brent about 5.3% to $89, on reports of possible new US strikes on Iran, Houthi attacks on Saudi targets, and Iranian state media saying several tankers hit mines in the Strait of Hormuz overnight.",
-    "The 10-year Treasury yield is near 5.14% and the 2-year near 4.89%; the dollar index is about flat near 106.97.",
-    "Gold is up about 1.3% near $3,565, bitcoin is around $50,850, and the VIX is up about 4.6% to 17.6.",
-    "Asia was mixed and thin, with Japan and South Korea closed for the holiday; Hong Kong and mainland China traded modestly higher, while Australia fell about 0.9%.",
-    "Europe is flat to slightly lower in a quiet year-end session; the STOXX 600 is on track for about a 12% gain for 2026, its fourth straight yearly rise, with miners and energy higher."
+    "The S&P 500 fell 0.9% to 7,265.61, the Nasdaq dropped 1.0% to 24,493.17, the Dow lost 0.9% to 49,520.78 and the Russell 2000 slipped 0.9% to 2,621.44.",
+    "For 2026 the S&P 500 gained about 6.1%, the Nasdaq 5.4%, the Russell 2000 5.6% and the Dow 3.0%, the weakest year for the big three since 2022.",
+    "Stocks ended the year on a four-day losing streak, and the S&P 500 finished December down about 1.1%.",
+    "A report that the administration is weighing new strikes on Iran sent oil sharply higher and pushed Treasury yields up, weighing on stocks.",
+    "Ten of 11 sectors fell; energy was the only gainer, while industrials, technology and real estate dropped the most."
    ]
   },
   {
    "id": "wind",
    "surf": "Wind & Weather",
-   "title": "Macro & Economic Calendar",
+   "title": "Macro & Fed",
    "items": [
-    "7:30 AM CT: Weekly initial jobless claims; last week's reading was 181,000, and the four-week average is at its lowest since 1969. A firm consensus was not available in the sources checked.",
-    "9:30 AM CT: Weekly natural gas storage report from the EIA.",
-    "Fed minutes from the December meeting showed most officials expect further rate hikes in 2027, citing sticky inflation, strong growth and price pressure from heavy AI spending.",
-    "Futures pricing points to about an 85% chance of a Fed hike at the January 27 meeting.",
-    "Main story: an oil price spike from fresh Middle East tensions is colliding with a hawkish Fed and 5%-plus 10-year yields on the last trading day of the year.",
-    "Bond and stock markets are closed Friday for New Year's Day."
-   ]
-  },
-  {
-   "id": "tide",
-   "surf": "Tide Chart",
-   "title": "Earnings",
-   "items": [
-    "It is a very quiet holiday week for earnings, with no major companies reporting before today's open.",
-    "NIP Group posted a narrower first-half loss of 9 cents a share on lower sales of about $44.9 million, and its shares were up double digits overnight.",
-    "No notable reports are expected after today's close; the earnings season picks back up in mid-January with the big banks."
+    "Initial jobless claims rose to 188,000 in Christmas week, a bit below the 190,000 economists expected; continuing claims dipped to 1.637 million.",
+    "The 10-year Treasury yield rose to about 5.21% from 5.06% on Wednesday, roughly 15 basis points, in a shortened bond session.",
+    "Minutes from the Fed's December meeting, out Wednesday, showed most officials expect more rate increases, with inflation risks tilted higher.",
+    "WTI crude settled at $80.87, up 5.9%, and Brent jumped 7.1% to $90.33 on the Iran report.",
+    "The dollar index rose about 0.3% to 107.46, capping its best year in more than a decade, while gold rose about 1.4% to near $3,594."
    ]
   },
   {
    "id": "lineup",
    "surf": "The Lineup",
-   "title": "Stocks in the News",
+   "title": "Biggest Movers",
    "items": [
-    "FCX (Freeport-McMoRan): +13% — the US announced a 15% tariff on refined copper imports starting January 1, rising to 30% in 2028, and copper prices jumped.",
-    "CAI (Caris Life Sciences): +5% — it will replace NCR Atleos in the S&P SmallCap 600 on January 5.",
-    "NET (Cloudflare): +2.3% — modest overnight gain; a filing showed a director plans to sell 30,000 shares, about $12 million worth.",
-    "DDD (3D Systems): +1% — signed a research agreement with the Department of Veterans Affairs on custom dental solutions.",
-    "NATL (NCR Atleos) and BCO (Brink's): in focus as Brink's deal to buy NCR Atleos nears closing.",
-    "Energy stocks: in focus as crude jumps more than 5%; airlines and travel names may feel the pinch from higher fuel costs.",
-    "Big tech: Nvidia, Meta and SpaceX were among the names leading Wednesday's tech slide."
+    "FCX (Freeport-McMoRan): +12.5% — copper surged after a 15% tariff on refined copper imports was announced, starting January 1.",
+    "SCCO (Southern Copper): +4.5% — also lifted by the copper tariff and a roughly 10% jump in copper futures.",
+    "JBLU (JetBlue Airways): -13.1% — airline stocks sank as higher oil prices raised fuel cost worries.",
+    "ULCC (Frontier Group): -10.3% — fuel costs hit budget airlines hard.",
+    "UAL (United Airlines): -4.2% — another airline pulled down by the oil spike.",
+    "NCLH (Norwegian Cruise Line): -5.1% — cruise lines fell on fuel costs; Carnival lost 4.0%.",
+    "MU (Micron): -2.6% — chip stocks slipped ahead of a law further limiting China's access to advanced US chips; Nvidia fell 1.3%.",
+    "ANT (Anthropic): -5.7% — extended its late-December pullback."
+   ]
+  },
+  {
+   "id": "tide",
+   "surf": "Tide Chart",
+   "title": "Earnings Today & Tonight",
+   "items": [
+    "No major companies reported earnings before the open or after the close on the final day of the year.",
+    "Earnings return next week with RPM International on Tuesday morning.",
+    "Conagra and Albertsons report Wednesday morning, with Constellation Brands and Jefferies after Wednesday's close."
    ]
   },
   {
@@ -119,76 +117,66 @@
    "surf": "Beach Talk",
    "title": "Business News",
    "items": [
-    "Global merger value topped $5.1 trillion in 2026, the second-highest total since 2002, with record numbers of deals over $5 billion and AI driving much of the action.",
-    "Bankers expect megadeals to keep the M&A boom rolling into 2027.",
-    "Google said a hacker used an employee credential flaw to copy code from two Gemini AI models over the holidays; it says no customer data was affected, and cybersecurity stocks rallied on the news Wednesday.",
-    "The new US tariff on refined copper takes effect tomorrow, sending copper prices up about 9% and lifting mining stocks in Europe and the US.",
-    "Iran warned that any new US attack would threaten the whole region, keeping shipping through the Strait of Hormuz in the spotlight."
+    "A new 15% tariff on refined copper imports takes effect January 1, helping US miners but raising costs for manufacturers.",
+    "Reports that the US is weighing new strikes on Iran drove the day's oil spike and safe-haven buying in gold.",
+    "Chip stocks were pressured by a bill that would further tighten US limits on advanced chip sales to China.",
+    "The average 30-year mortgage rate rose to 7.25% from 7.21% a week earlier, according to Freddie Mac.",
+    "The 10-year yield ended 2026 above 5%, its first year-end above that level since 2001."
    ]
   },
   {
-   "id": "watch",
-   "surf": "Sets to Watch",
-   "title": "What to Watch Today",
+   "id": "tomorrow",
+   "surf": "Tomorrow's Forecast",
+   "title": "On Deck",
    "items": [
-    "7:30 AM CT jobless claims: another very low reading would back the Fed's hawkish tone.",
-    "Crude near $80 and the 10-year near 5.1%: further jumps would keep pressure on stocks.",
-    "Year-end finish: the S&P 500 has closed lower on the last trading day of the year five years in a row; thin holiday volume can exaggerate moves."
+    "Friday, January 1: US stock and bond markets are closed for New Year's Day.",
+    "Monday, January 4: trading resumes with no major data or earnings scheduled.",
+    "Tuesday, January 5: ISM manufacturing and November job openings at 9:00 AM CT; RPM International reports before the open.",
+    "Wednesday, January 6: ADP employment at 7:15 AM CT; Conagra and Albertsons before the open, Constellation Brands and Jefferies after the close.",
+    "The December jobs report arrives Friday, January 8 at 7:30 AM CT."
    ]
   }
  ],
- "script": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Thursday, December thirty-first, twenty twenty-six, and this is your Market Surf Report. It's New Year's Eve, and my co-anchor is wearing a little party hat. Gus the wonder dog, give the crowd a New Year's howl! Okay, here's the swell for the last session of the year. It's a choppy one. Stock futures are down about half a percent. S and P five hundred futures are off about four tenths of a percent, and Nasdaq one hundred futures about half a percent, after three straight losing days. Still, the S and P five hundred is up about seven percent for the year. Now the gnarly part. Oil is surging. West Texas crude is up about five and a half percent, near eighty dollars and sixty cents a barrel, on new tension with Iran and reports of tankers hitting mines near the Strait of Hormuz. Gold is up more than one percent, and the volatility index is rising. The ten year Treasury yield sits near five point one four percent. On the weather map, the Fed minutes showed most officials expect more rate hikes next year. Markets see about an eighty five percent chance of a hike in late January. Jobless claims come out at seven thirty A M Central. Last week's number was a very low one hundred eighty one thousand. The earnings tide is basically out this week. No big names are reporting. In the lineup, Freeport McMoRan is up about thirteen percent before the bell. A new tariff on imported refined copper starts tomorrow, and copper prices jumped. Now that's a miner who caught a real wave. That calls for a treat, Gus! Here you go, buddy! Caris Life Sciences is up about five percent. On the beach, global deal making topped five trillion dollars this year, with A I leading the way. And Google says a hacker copied code from two of its Gemini A I models over the holidays. Sets to watch today: jobless claims, oil and that five percent ten year. And remember, the S and P has finished lower on the last day of the year five years in a row. Holiday volume is thin, so don't be a kook chasing every ripple. Soul surfers, enjoy the New Year. Markets are closed tomorrow. Want my take on a stock, an E T F or a futures contract? Look it up in the Check a Wave box on the page, and I'll call it for you. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
+ "script": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Thursday, December thirty-first, twenty twenty-six, and this is your Sunset Session, the full wrap of today's market, and the very last set of the year. The sun is going down over the water, the party hats are out, and I'm waxing the board for twenty twenty-seven. Gus the wonder dog is wearing a little party hat and he is ready to ring in the new year. Say happy New Year, Gus! Okay, the final set. It was a choppy one. The S and P five hundred fell about nine tenths of a percent to seven thousand two hundred sixty-five. The Nasdaq dropped about one percent to twenty-four thousand four hundred ninety-three. The Dow lost nine tenths of a percent to forty-nine thousand five hundred twenty-one. And the Russell two thousand slipped nine tenths of a percent too. That's four losing days in a row to close the year. Still, the S and P finished twenty twenty-six up about six percent. Not an epic year, but a soul surfer's year. You stayed on the board. Now the wind and weather. A report that Washington is weighing new strikes on Iran sent oil surging. W T I crude jumped almost six percent to about eighty-one dollars. Brent climbed seven percent to just over ninety. That pushed the ten-year Treasury yield up about fifteen basis points to roughly five point two one percent. That's a gnarly offshore wind for stocks. Fed minutes out yesterday showed most officials expect more rate hikes. Jobless claims rose to one hundred eighty-eight thousand, a touch below forecasts, so the job market is still holding firm. The dollar rose, capping its best year in more than a decade. Gold rose about one and a half percent. Ten of eleven sectors went down. Energy was the only one up. Industrials and tech took the biggest wipeouts. Let's check the lineup. The star of the day was copper. A new fifteen percent tariff on refined copper imports kicks in tomorrow, and copper prices jumped about ten percent. Freeport McMoRan caught that wave and hung ten all the way to the beach, up twelve and a half percent. Gus, that's worth a biscuit! Here you go, buddy! Southern Copper rose four and a half percent too. Airlines, though, got caught inside. JetBlue sank thirteen percent and Frontier fell ten percent on fuel costs. United dropped four percent, and cruise lines Norwegian and Carnival slid too. Chip stocks were kooks today, with Micron down more than two and a half percent and Nvidia down over one percent, ahead of tighter limits on chip sales to China. Anthropic slipped almost six percent. On the tide chart, the earnings beach was empty today, with no big reports. In beach talk, that copper tariff starts tomorrow, mortgage rates climbed to seven and a quarter percent, and the ten-year yield is ending a year above five percent for the first time since two thousand one. Tomorrow's forecast: the beach is closed. Markets are shut Friday for New Year's Day. Trading resumes Monday. Tuesday brings the manufacturing report and job openings at nine A M Central. Wednesday has the A D P jobs number at seven fifteen A M Central, plus Constellation Brands after the close. And next Friday is the big December jobs report. So catch the Dawn Patrol when we paddle back out next week. Got a stock, E T F or futures contract on your mind? Look it up in the Check a Wave box on the page, and Surf Daddy will call it for you. Happy New Year, Trade Wind surfers. I'm stoked you rode with us all year. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
  "sources": [
   {
-   "title": "TipRanks: Wall Street braces for final trading day of 2026",
-   "url": "https://www.tipranks.com/news/wall-street-braces-for-final-trading-day-of-2026-as-oil-prices-jump-5"
+   "title": "AP via Yahoo Finance: How major US stock indexes fared 12/31/2026",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
   },
   {
-   "title": "Benzinga: Futures fall after Fed minutes hint at more hikes",
-   "url": "https://www.benzinga.com/markets/equities/26/12/64523881/stock-market-today-dow-jones-sp-500-futures-fall-after-fed-minutes-hint-at-further-rate-hikes-fcx-net-cai-in-focus"
+   "title": "Motley Fool: Stock Market Today, Dec. 31",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
   },
   {
-   "title": "Benzinga: Stocks moving premarket",
-   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64523727/why-caris-life-sciences-shares-are-trading-higher-by-5-here-are-20-stocks-moving-premarket"
+   "title": "StockTitan: Stock Market Today Live, Dec. 31, 2026",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
   },
   {
-   "title": "Benzinga: Stocks to watch heading into Thursday",
-   "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64523541/cloudflare-caris-life-sciences-and-3-stocks-to-watch-heading-into-thursday"
+   "title": "CNBC: 10-year Treasury yield jumps to 5.2% to end 2026",
+   "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
   },
   {
-   "title": "SquawkNews: December 31 market brief",
-   "url": "https://squawknews.com/brief/livecast/2026-12-31"
+   "title": "The National: US dollar posts best year in more than a decade",
+   "url": "https://www.thenationalnews.com/business/markets/2026/12/31/us-dollar-posts-best-year-in-more-than-a-decade/"
   },
   {
-   "title": "IC Markets: Stock futures steady as Wall Street extends losses",
-   "url": "https://www.ic.com/blog/stock-futures-steady-as-wall-street-extends-losses-31th-december-2026-ic/"
+   "title": "Schwab: Markets Limp Into New Year",
+   "url": "https://www.schwab.com/learn/story/stock-market-update-open"
   },
   {
-   "title": "Reuters via WHBL: European stocks muted in year-end trade",
-   "url": "https://whbl.com/2026/12/31/european-stocks-muted-in-year-end-trade-set-for-yearly-gain/"
+   "title": "Around Prague: Dow falls as Iran worries lift oil and yields",
+   "url": "https://aroundprague.cz/en/news/us/stock-market-today-dow-falls-251-points-s-p-500-and-nasdaq-slip-as-iran-worries"
   },
   {
-   "title": "FinanceCalendar: US initial jobless claims",
-   "url": "https://www.financecalendar.com/event/us-initial-jobless-claims-december-31-2026/"
+   "title": "Bloomberg: Initial jobless claims 188,000",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-initial-jobless-claims-muted-at-188-000-in-christmas-week"
   },
   {
-   "title": "Quartz: Global merger value tops $5.1 trillion",
-   "url": "https://qz.com/global-merger-deal-value-tops-5-trillion-ai-deals-lead-122826"
-  },
-  {
-   "title": "Maryland Daily Record: Megadeals to drive M&A into 2027",
-   "url": "https://thedailyrecord.com/2026/12/31/megadeals-mergers-acquisitions-2027/"
-  },
-  {
-   "title": "Investing.com: Premarket movers, cybersecurity stocks jump",
-   "url": "https://www.investing.com/news/stock-market-news/premarket-movers-cybersecurity-stocks-jump-northrop-grumman-roper-slide-5107269"
-  },
-  {
-   "title": "SCMP: Google says hacker stole code from two Gemini models",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach"
+   "title": "PrimeXBT: 10-year yield first year-end above 5% since 2001",
+   "url": "https://primexbt.com/news/us-10-year-treasury-yield-is-on-track-for-its-first-year-end-above-5-since-2001/"
   }
  ],
- "script_source": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Thursday, December thirty-first, twenty twenty-six, and this is your Market Surf Report. It's New Year's Eve, and my co-anchor is wearing a little party hat. Gus the wonder dog, give the crowd a New Year's howl! [BARK] Okay, here's the swell for the last session of the year. It's a choppy one. Stock futures are down about half a percent. S and P five hundred futures are off about four tenths of a percent, and Nasdaq one hundred futures about half a percent, after three straight losing days. Still, the S and P five hundred is up about seven percent for the year. Now the gnarly part. Oil is surging. West Texas crude is up about five and a half percent, near eighty dollars and sixty cents a barrel, on new tension with Iran and reports of tankers hitting mines near the Strait of Hormuz. Gold is up more than one percent, and the volatility index is rising. The ten year Treasury yield sits near five point one four percent. On the weather map, the Fed minutes showed most officials expect more rate hikes next year. Markets see about an eighty five percent chance of a hike in late January. Jobless claims come out at seven thirty A M Central. Last week's number was a very low one hundred eighty one thousand. The earnings tide is basically out this week. No big names are reporting. In the lineup, Freeport McMoRan is up about thirteen percent before the bell. A new tariff on imported refined copper starts tomorrow, and copper prices jumped. Now that's a miner who caught a real wave. That calls for a treat, Gus! Here you go, buddy! [SNACK] Caris Life Sciences is up about five percent. On the beach, global deal making topped five trillion dollars this year, with A I leading the way. And Google says a hacker copied code from two of its Gemini A I models over the holidays. Sets to watch today: jobless claims, oil and that five percent ten year. And remember, the S and P has finished lower on the last day of the year five years in a row. Holiday volume is thin, so don't be a kook chasing every ripple. Soul surfers, enjoy the New Year. Markets are closed tomorrow. Want my take on a stock, an E T F or a futures contract? Look it up in the Check a Wave box on the page, and I'll call it for you. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
+ "script_source": "Cowabunga! This is Surf Daddy, your local Kahuna, live from Surfside USA to all you Trade Wind surfers from the Gulf Coast to the North Shore. It's Thursday, December thirty-first, twenty twenty-six, and this is your Sunset Session, the full wrap of today's market, and the very last set of the year. The sun is going down over the water, the party hats are out, and I'm waxing the board for twenty twenty-seven. Gus the wonder dog is wearing a little party hat and he is ready to ring in the new year. Say happy New Year, Gus! [BARK] Okay, the final set. It was a choppy one. The S and P five hundred fell about nine tenths of a percent to seven thousand two hundred sixty-five. The Nasdaq dropped about one percent to twenty-four thousand four hundred ninety-three. The Dow lost nine tenths of a percent to forty-nine thousand five hundred twenty-one. And the Russell two thousand slipped nine tenths of a percent too. That's four losing days in a row to close the year. Still, the S and P finished twenty twenty-six up about six percent. Not an epic year, but a soul surfer's year. You stayed on the board. Now the wind and weather. A report that Washington is weighing new strikes on Iran sent oil surging. W T I crude jumped almost six percent to about eighty-one dollars. Brent climbed seven percent to just over ninety. That pushed the ten-year Treasury yield up about fifteen basis points to roughly five point two one percent. That's a gnarly offshore wind for stocks. Fed minutes out yesterday showed most officials expect more rate hikes. Jobless claims rose to one hundred eighty-eight thousand, a touch below forecasts, so the job market is still holding firm. The dollar rose, capping its best year in more than a decade. Gold rose about one and a half percent. Ten of eleven sectors went down. Energy was the only one up. Industrials and tech took the biggest wipeouts. Let's check the lineup. The star of the day was copper. A new fifteen percent tariff on refined copper imports kicks in tomorrow, and copper prices jumped about ten percent. Freeport McMoRan caught that wave and hung ten all the way to the beach, up twelve and a half percent. Gus, that's worth a biscuit! Here you go, buddy! [SNACK] Southern Copper rose four and a half percent too. Airlines, though, got caught inside. JetBlue sank thirteen percent and Frontier fell ten percent on fuel costs. United dropped four percent, and cruise lines Norwegian and Carnival slid too. Chip stocks were kooks today, with Micron down more than two and a half percent and Nvidia down over one percent, ahead of tighter limits on chip sales to China. Anthropic slipped almost six percent. On the tide chart, the earnings beach was empty today, with no big reports. In beach talk, that copper tariff starts tomorrow, mortgage rates climbed to seven and a quarter percent, and the ten-year yield is ending a year above five percent for the first time since two thousand one. Tomorrow's forecast: the beach is closed. Markets are shut Friday for New Year's Day. Trading resumes Monday. Tuesday brings the manufacturing report and job openings at nine A M Central. Wednesday has the A D P jobs number at seven fifteen A M Central, plus Constellation Brands after the close. And next Friday is the big December jobs report. So catch the Dawn Patrol when we paddle back out next week. Got a stock, E T F or futures contract on your mind? Look it up in the Check a Wave box on the page, and Surf Daddy will call it for you. Happy New Year, Trade Wind surfers. I'm stoked you rode with us all year. This is information, not advice. This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
  "audio": "report.mp3",
  "captions": [
   {
@@ -205,229 +193,337 @@
   },
   {
    "start": 11.57,
-   "end": 18.03,
-   "text": "It's Thursday, December thirty-first, twenty twenty-six, and this is your Market Surf Report.",
+   "end": 22.43,
+   "text": "It's Thursday, December thirty-first, twenty twenty-six, and this is your Sunset Session, the full wrap of today's market, and the very last set of the year.",
    "speaker": "surf"
   },
   {
-   "start": 18.31,
-   "end": 22.77,
-   "text": "It's New Year's Eve, and my co-anchor is wearing a little party hat.",
+   "start": 22.71,
+   "end": 30.54,
+   "text": "The sun is going down over the water, the party hats are out, and I'm waxing the board for twenty twenty-seven.",
    "speaker": "surf"
   },
   {
-   "start": 23.05,
-   "end": 26.7,
-   "text": "Gus the wonder dog, give the crowd a New Year's howl!",
+   "start": 30.82,
+   "end": 36.68,
+   "text": "Gus the wonder dog is wearing a little party hat and he is ready to ring in the new year.",
    "speaker": "surf"
   },
   {
-   "start": 26.98,
-   "end": 27.53,
+   "start": 36.96,
+   "end": 38.73,
+   "text": "Say happy New Year, Gus!",
+   "speaker": "surf"
+  },
+  {
+   "start": 39.01,
+   "end": 39.56,
    "text": "Woof! Woof!",
    "speaker": "gus"
   },
   {
-   "start": 27.81,
-   "end": 31.09,
-   "text": "Okay, here's the swell for the last session of the year.",
+   "start": 39.84,
+   "end": 41.61,
+   "text": "Okay, the final set.",
    "speaker": "surf"
   },
   {
-   "start": 31.37,
-   "end": 33.04,
-   "text": "It's a choppy one.",
+   "start": 41.89,
+   "end": 43.6,
+   "text": "It was a choppy one.",
    "speaker": "surf"
   },
   {
-   "start": 33.32,
-   "end": 36.28,
-   "text": "Stock futures are down about half a percent.",
+   "start": 43.88,
+   "end": 51.35,
+   "text": "The S and P five hundred fell about nine tenths of a percent to seven thousand two hundred sixty-five.",
    "speaker": "surf"
   },
   {
-   "start": 36.56,
-   "end": 48.15,
-   "text": "S and P five hundred futures are off about four tenths of a percent, and Nasdaq one hundred futures about half a percent, after three straight losing days.",
+   "start": 51.63,
+   "end": 57.07,
+   "text": "The Nasdaq dropped about one percent to twenty-four thousand four hundred ninety-three.",
    "speaker": "surf"
   },
   {
-   "start": 48.43,
-   "end": 53.46,
-   "text": "Still, the S and P five hundred is up about seven percent for the year.",
+   "start": 57.35,
+   "end": 63.11,
+   "text": "The Dow lost nine tenths of a percent to forty-nine thousand five hundred twenty-one.",
    "speaker": "surf"
   },
   {
-   "start": 53.74,
-   "end": 55.49,
-   "text": "Now the gnarly part.",
+   "start": 63.39,
+   "end": 67.5,
+   "text": "And the Russell two thousand slipped nine tenths of a percent too.",
    "speaker": "surf"
   },
   {
-   "start": 55.77,
-   "end": 57.22,
-   "text": "Oil is surging.",
+   "start": 67.78,
+   "end": 71.24,
+   "text": "That's four losing days in a row to close the year.",
    "speaker": "surf"
   },
   {
-   "start": 57.5,
-   "end": 70.9,
-   "text": "West Texas crude is up about five and a half percent, near eighty dollars and sixty cents a barrel, on new tension with Iran and reports of tankers hitting mines near the Strait of Hormuz.",
+   "start": 71.52,
+   "end": 75.89,
+   "text": "Still, the S and P finished twenty twenty-six up about six percent.",
    "speaker": "surf"
   },
   {
-   "start": 71.18,
-   "end": 76.38,
-   "text": "Gold is up more than one percent, and the volatility index is rising.",
+   "start": 76.17,
+   "end": 79.14,
+   "text": "Not an epic year, but a soul surfer's year.",
    "speaker": "surf"
   },
   {
-   "start": 76.66,
-   "end": 81.38,
-   "text": "The ten year Treasury yield sits near five point one four percent.",
+   "start": 79.42,
+   "end": 81.15,
+   "text": "You stayed on the board.",
    "speaker": "surf"
   },
   {
-   "start": 81.66,
-   "end": 87.36,
-   "text": "On the weather map, the Fed minutes showed most officials expect more rate hikes next year.",
+   "start": 81.43,
+   "end": 83.2,
+   "text": "Now the wind and weather.",
    "speaker": "surf"
   },
   {
-   "start": 87.64,
-   "end": 92.71,
-   "text": "Markets see about an eighty five percent chance of a hike in late January.",
+   "start": 83.48,
+   "end": 88.64,
+   "text": "A report that Washington is weighing new strikes on Iran sent oil surging.",
    "speaker": "surf"
   },
   {
-   "start": 92.99,
-   "end": 96.45,
-   "text": "Jobless claims come out at seven thirty A M Central.",
+   "start": 88.92,
+   "end": 94.0,
+   "text": "W T I crude jumped almost six percent to about eighty-one dollars.",
    "speaker": "surf"
   },
   {
-   "start": 96.73,
-   "end": 101.55,
-   "text": "Last week's number was a very low one hundred eighty one thousand.",
+   "start": 94.28,
+   "end": 97.48,
+   "text": "Brent climbed seven percent to just over ninety.",
    "speaker": "surf"
   },
   {
-   "start": 101.83,
-   "end": 105.05,
-   "text": "The earnings tide is basically out this week.",
+   "start": 97.76,
+   "end": 105.08,
+   "text": "That pushed the ten-year Treasury yield up about fifteen basis points to roughly five point two one percent.",
    "speaker": "surf"
   },
   {
-   "start": 105.33,
-   "end": 107.44,
-   "text": "No big names are reporting.",
+   "start": 105.36,
+   "end": 108.19,
+   "text": "That's a gnarly offshore wind for stocks.",
    "speaker": "surf"
   },
   {
-   "start": 107.72,
-   "end": 113.23,
-   "text": "In the lineup, Freeport McMoRan is up about thirteen percent before the bell.",
+   "start": 108.47,
+   "end": 113.4,
+   "text": "Fed minutes out yesterday showed most officials expect more rate hikes.",
    "speaker": "surf"
   },
   {
-   "start": 113.51,
-   "end": 119.44,
-   "text": "A new tariff on imported refined copper starts tomorrow, and copper prices jumped.",
+   "start": 113.68,
+   "end": 122.68,
+   "text": "Jobless claims rose to one hundred eighty-eight thousand, a touch below forecasts, so the job market is still holding firm.",
    "speaker": "surf"
   },
   {
-   "start": 119.72,
-   "end": 122.47,
-   "text": "Now that's a miner who caught a real wave.",
+   "start": 122.96,
+   "end": 127.19,
+   "text": "The dollar rose, capping its best year in more than a decade.",
    "speaker": "surf"
   },
   {
-   "start": 122.75,
-   "end": 124.69,
-   "text": "That calls for a treat, Gus!",
+   "start": 127.47,
+   "end": 130.2,
+   "text": "Gold rose about one and a half percent.",
    "speaker": "surf"
   },
   {
-   "start": 124.97,
-   "end": 126.42,
+   "start": 130.48,
+   "end": 132.74,
+   "text": "Ten of eleven sectors went down.",
+   "speaker": "surf"
+  },
+  {
+   "start": 133.02,
+   "end": 135.22,
+   "text": "Energy was the only one up.",
+   "speaker": "surf"
+  },
+  {
+   "start": 135.5,
+   "end": 138.55,
+   "text": "Industrials and tech took the biggest wipeouts.",
+   "speaker": "surf"
+  },
+  {
+   "start": 138.83,
+   "end": 140.45,
+   "text": "Let's check the lineup.",
+   "speaker": "surf"
+  },
+  {
+   "start": 140.73,
+   "end": 142.76,
+   "text": "The star of the day was copper.",
+   "speaker": "surf"
+  },
+  {
+   "start": 143.04,
+   "end": 152.0,
+   "text": "A new fifteen percent tariff on refined copper imports kicks in tomorrow, and copper prices jumped about ten percent.",
+   "speaker": "surf"
+  },
+  {
+   "start": 152.28,
+   "end": 159.27,
+   "text": "Freeport McMoRan caught that wave and hung ten all the way to the beach, up twelve and a half percent.",
+   "speaker": "surf"
+  },
+  {
+   "start": 159.55,
+   "end": 161.3,
+   "text": "Gus, that's worth a biscuit!",
+   "speaker": "surf"
+  },
+  {
+   "start": 161.58,
+   "end": 163.03,
    "text": "Here you go, buddy!",
    "speaker": "surf"
   },
   {
-   "start": 126.7,
-   "end": 128.67,
+   "start": 163.31,
+   "end": 165.28,
    "text": "Woof! Crunch, crunch, crunch.",
    "speaker": "snack"
   },
   {
-   "start": 128.95,
-   "end": 132.39,
-   "text": "Caris Life Sciences is up about five percent.",
+   "start": 165.56,
+   "end": 168.68,
+   "text": "Southern Copper rose four and a half percent too.",
    "speaker": "surf"
   },
   {
-   "start": 132.67,
-   "end": 139.41,
-   "text": "On the beach, global deal making topped five trillion dollars this year, with A I leading the way.",
+   "start": 168.96,
+   "end": 171.28,
+   "text": "Airlines, though, got caught inside.",
    "speaker": "surf"
   },
   {
-   "start": 139.69,
-   "end": 146.32,
-   "text": "And Google says a hacker copied code from two of its Gemini A I models over the holidays.",
+   "start": 171.56,
+   "end": 176.92,
+   "text": "JetBlue sank thirteen percent and Frontier fell ten percent on fuel costs.",
    "speaker": "surf"
   },
   {
-   "start": 146.6,
-   "end": 151.94,
-   "text": "Sets to watch today: jobless claims, oil and that five percent ten year.",
+   "start": 177.2,
+   "end": 183.02,
+   "text": "United dropped four percent, and cruise lines Norwegian and Carnival slid too.",
    "speaker": "surf"
   },
   {
-   "start": 152.22,
-   "end": 158.66,
-   "text": "And remember, the S and P has finished lower on the last day of the year five years in a row.",
+   "start": 183.3,
+   "end": 194.39,
+   "text": "Chip stocks were kooks today, with Micron down more than two and a half percent and Nvidia down over one percent, ahead of tighter limits on chip sales to China.",
    "speaker": "surf"
   },
   {
-   "start": 158.94,
-   "end": 163.61,
-   "text": "Holiday volume is thin, so don't be a kook chasing every ripple.",
+   "start": 194.67,
+   "end": 197.36,
+   "text": "Anthropic slipped almost six percent.",
    "speaker": "surf"
   },
   {
-   "start": 163.89,
-   "end": 166.51,
-   "text": "Soul surfers, enjoy the New Year.",
+   "start": 197.64,
+   "end": 202.91,
+   "text": "On the tide chart, the earnings beach was empty today, with no big reports.",
    "speaker": "surf"
   },
   {
-   "start": 166.79,
-   "end": 168.86,
-   "text": "Markets are closed tomorrow.",
+   "start": 203.19,
+   "end": 216.95,
+   "text": "In beach talk, that copper tariff starts tomorrow, mortgage rates climbed to seven and a quarter percent, and the ten-year yield is ending a year above five percent for the first time since two thousand one.",
    "speaker": "surf"
   },
   {
-   "start": 169.14,
-   "end": 173.62,
-   "text": "Want my take on a stock, an E T F or a futures contract?",
+   "start": 217.23,
+   "end": 220.35,
+   "text": "Tomorrow's forecast: the beach is closed.",
    "speaker": "surf"
   },
   {
-   "start": 173.9,
-   "end": 178.7,
-   "text": "Look it up in the Check a Wave box on the page, and I'll call it for you.",
+   "start": 220.63,
+   "end": 223.38,
+   "text": "Markets are shut Friday for New Year's Day.",
    "speaker": "surf"
   },
   {
-   "start": 178.98,
-   "end": 181.59,
+   "start": 223.66,
+   "end": 225.34,
+   "text": "Trading resumes Monday.",
+   "speaker": "surf"
+  },
+  {
+   "start": 225.62,
+   "end": 231.51,
+   "text": "Tuesday brings the manufacturing report and job openings at nine A M Central.",
+   "speaker": "surf"
+  },
+  {
+   "start": 231.79,
+   "end": 239.86,
+   "text": "Wednesday has the A D P jobs number at seven fifteen A M Central, plus Constellation Brands after the close.",
+   "speaker": "surf"
+  },
+  {
+   "start": 240.14,
+   "end": 243.81,
+   "text": "And next Friday is the big December jobs report.",
+   "speaker": "surf"
+  },
+  {
+   "start": 244.09,
+   "end": 248.2,
+   "text": "So catch the Dawn Patrol when we paddle back out next week.",
+   "speaker": "surf"
+  },
+  {
+   "start": 248.48,
+   "end": 252.73,
+   "text": "Got a stock, E T F or futures contract on your mind?",
+   "speaker": "surf"
+  },
+  {
+   "start": 253.01,
+   "end": 258.66,
+   "text": "Look it up in the Check a Wave box on the page, and Surf Daddy will call it for you.",
+   "speaker": "surf"
+  },
+  {
+   "start": 258.94,
+   "end": 261.5,
+   "text": "Happy New Year, Trade Wind surfers.",
+   "speaker": "surf"
+  },
+  {
+   "start": 261.78,
+   "end": 264.15,
+   "text": "I'm stoked you rode with us all year.",
+   "speaker": "surf"
+  },
+  {
+   "start": 264.43,
+   "end": 267.03,
    "text": "This is information, not advice.",
    "speaker": "surf"
   },
   {
-   "start": 181.87,
-   "end": 187.07,
+   "start": 267.31,
+   "end": 272.52,
    "text": "This is Surf Daddy and Gus the wonder dog saying, if in doubt, paddle out!",
    "speaker": "surf"
   }
